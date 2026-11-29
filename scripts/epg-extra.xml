@@ -2,190 +2,13 @@
 <tv><channel id="plex.tv.Fubo.Sports.Network.plex">
     <display-name lang="en">Fubo Sports Network</display-name>
     <icon src="https://epg.iptvx.one/picons/fubo-sports-network-us.png" />
-    <icon src="https://metadata-static.plex.tv/6/gracenote/68a9d0203df170d7524e741685d5ebe7.jpg" />
+    <icon src="https://metadata-static.plex.tv/e/gracenote/e2324c8175d4bceaf9fb7c1e229e682b.jpg" />
     </channel>
   <channel id="plex.tv.Women`s.Sports.Network.plex">
     <display-name lang="en">Women`s Sports Network</display-name>
     <icon src="https://pbs.twimg.com/profile_images/1555245188532027394/dQu79Bb8_400x400.png" />
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/996b6b7f4bd87217/GameOnSpotlightPortrait.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/1e0a242ecb139309/GameOnSpotlightPortrait.png" />
     </channel>
-  <programme start="20261128003000 +0000" stop="20261128023000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">Bare Knuckle Fighting Championship</title>
-    <sub-title lang="en">Knucklemania 3</sub-title>
-    <desc lang="en">The biggest event yet in BKFC history features Lorenzo Hunt defending the Light Heavyweight title, the first ever bare knuckle fight from UFC's Diego Sanchez vs boxer Austin Trout, and a stacked card of exciting fights live from New Mexico.</desc>
-    <date>2023</date>
-    <category lang="en">Boxing</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/7/gracenote/77390dcb9a81df2a9eb62f626a8dda46.jpg" />
-    <episode-num system="onscreen">S1 E140</episode-num>
-  </programme>
-  <programme start="20261128023000 +0000" stop="20261128043000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">Bare Knuckle Fighting Championship</title>
-    <sub-title lang="en">BKFC 37</sub-title>
-    <desc lang="en">Jake Lindsey &amp; Connor Tierney headline BKFC 37 London. Also featuring Rico Franco, David Round &amp; more.</desc>
-    <date>2023</date>
-    <category lang="en">Boxing</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/4/gracenote/411e13bfdebeb93fcdb1911ff1d88874.jpg" />
-    <episode-num system="onscreen">S1 E27</episode-num>
-  </programme>
-  <programme start="20261128043000 +0000" stop="20261128063000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">Bare Knuckle Fighting Championship</title>
-    <sub-title lang="en">BKFC 38: Nguyen vs Straus</sub-title>
-    <desc lang="en">Don't miss the exciting BKFC 38 event featuring Nguyen vs Straus. Watch bare knuckle fighters battle it out in the ring on April 21 from Hollywood, Fla.</desc>
-    <date>2023</date>
-    <category lang="en">Boxing</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/c/gracenote/c0a5c1df48d879846ea26b571e7771bc.jpg" />
-    <episode-num system="onscreen">S1 E31</episode-num>
-  </programme>
-  <programme start="20261128063000 +0000" stop="20261128083000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">Bare Knuckle Fighting Championship</title>
-    <sub-title lang="en">BKFC 41: Perry vs Rockhold</sub-title>
-    <desc lang="en">BKFC 41 Colorado features Mike Perry vs Luke Rockhold, Chad Mendes vs Eddie Alvarez, Christine Ferea vs Bec Rawlings, and Ben Rothwell.</desc>
-    <date>2024</date>
-    <category lang="en">Boxing</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/7/gracenote/77390dcb9a81df2a9eb62f626a8dda46.jpg" />
-    <episode-num system="onscreen">S1 E94</episode-num>
-  </programme>
-  <programme start="20261128083000 +0000" stop="20261128103000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">Bare Knuckle Fighting Championship</title>
-    <sub-title lang="en">BKFC 42</sub-title>
-    <desc lang="en">In a KO heavy card, BKFC 42 does not disappoint. Tyler Goodjohn &amp; Tony Soto headline a stacked card in South Carolina.</desc>
-    <date>2023</date>
-    <category lang="en">Boxing</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/1/gracenote/124259bfa1e1b67ef3efbcde281838f7.jpg" />
-    <episode-num system="onscreen">S1 E36</episode-num>
-  </programme>
-  <programme start="20261128103000 +0000" stop="20261128110000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">Football Report</title>
-    <desc lang="en">Top level coverage of the most relevant news from the world of soccer.</desc>
-    <date>2026</date>
-    <icon src="https://metadata-static.plex.tv/a/gracenote/a66b6a01d823ddfacbfe134606047c80.jpg" />
-    <episode-num system="onscreen">S2026</episode-num>
-  </programme>
-  <programme start="20261128110000 +0000" stop="20261128120000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">World Poker Tour</title>
-    <sub-title lang="en">WPT Montreal - Part 1</sub-title>
-    <desc lang="en">Professional poker action from a series of international tournaments.</desc>
-    <date>2025</date>
-    <category lang="en">Poker</category>
-    <category lang="en">Card games</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/2/gracenote/2e47e841f19a821ba23b8b0f762a535e.jpg" />
-    <episode-num system="onscreen">S2025</episode-num>
-  </programme>
-  <programme start="20261128120000 +0000" stop="20261128130000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">World Poker Tour</title>
-    <sub-title lang="en">WPT Montreal - Part 2</sub-title>
-    <desc lang="en">Professional poker action from a series of international tournaments.</desc>
-    <date>2025</date>
-    <category lang="en">Poker</category>
-    <category lang="en">Card games</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/2/gracenote/2e47e841f19a821ba23b8b0f762a535e.jpg" />
-    <episode-num system="onscreen">S2025</episode-num>
-  </programme>
-  <programme start="20261128130000 +0000" stop="20261128133000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">The Hoops HQ Show</title>
-    <desc lang="en">In Houston's darkest hour, Sampson considered an offer to coach in the NBA; Seth and Andy learn what kept him in college and what he did next.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/b/gracenote/be28b0ac7fa4a7dd15085c1c81f19aac.jpg" />
-    <episode-num system="onscreen">S2 E11</episode-num>
-  </programme>
-  <programme start="20261128133000 +0000" stop="20261128140000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">The Hoops HQ Show</title>
-    <desc lang="en">In Houston's darkest hour, Sampson considered an offer to coach in the NBA; Seth and Andy learn what kept him in college and what he did next.</desc>
-    <date>2026</date>
-    <category lang="en">Basketball</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/b/gracenote/be28b0ac7fa4a7dd15085c1c81f19aac.jpg" />
-    <episode-num system="onscreen">S2 E11</episode-num>
-  </programme>
-  <programme start="20261128140000 +0000" stop="20261128143000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">Football Report</title>
-    <desc lang="en">Top level coverage of the most relevant news from the world of soccer.</desc>
-    <date>2026</date>
-    <icon src="https://metadata-static.plex.tv/a/gracenote/a66b6a01d823ddfacbfe134606047c80.jpg" />
-    <episode-num system="onscreen">S2026</episode-num>
-  </programme>
-  <programme start="20261128143000 +0000" stop="20261128150000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">Football Report</title>
-    <desc lang="en">Top level coverage of the most relevant news from the world of soccer.</desc>
-    <date>2026</date>
-    <icon src="https://metadata-static.plex.tv/a/gracenote/a66b6a01d823ddfacbfe134606047c80.jpg" />
-    <episode-num system="onscreen">S2026</episode-num>
-  </programme>
-  <programme start="20261128150000 +0000" stop="20261128160000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">The Fantasy Life Show</title>
-    <desc lang="en">Join Kendall Valenzuela, Pete Overzet and Fantasy Life guests to talk through everything from waivers to weekly start or sit questions.</desc>
-    <date>2026</date>
-    <category lang="en">Football</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/2/gracenote/274a10790e8ea15578982c6b4a29eae1.jpg" />
-    <episode-num system="onscreen">S3 E74</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261128160000 +0000" stop="20261128170000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">NFL Stock Exchange</title>
-    <desc lang="en">Trevor Sikkema and Connor Rogers host the NFL Stock Exchange, offering film study, draft prospect analysis and year-round NFL draft coverage.</desc>
-    <date>2026</date>
-    <category lang="en">Football</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/b/gracenote/bf865b8fe99fac7a013c21583ebcd492.jpg" />
-    <episode-num system="onscreen">S1 E12</episode-num>
-  </programme>
-  <programme start="20261128170000 +0000" stop="20261128180000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">The Fantasy Life Show</title>
-    <desc lang="en">Join Kendall Valenzuela, Pete Overzet and Fantasy Life guests to talk through everything from waivers to weekly start or sit questions.</desc>
-    <date>2026</date>
-    <category lang="en">Football</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/2/gracenote/274a10790e8ea15578982c6b4a29eae1.jpg" />
-    <episode-num system="onscreen">S3 E74</episode-num>
-  </programme>
-  <programme start="20261128180000 +0000" stop="20261128190000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">BKFC: Knuckle Up</title>
-    <date>2026</date>
-    <icon src="https://metadata-static.plex.tv/7/gracenote/71e29a30c6ec897392fdf808cfa05223.jpg" />
-    <episode-num system="onscreen">S2026</episode-num>
-  </programme>
-  <programme start="20261128190000 +0000" stop="20261128210000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">Bare Knuckle Fighting Championship</title>
-    <sub-title lang="en">BKFC 43</sub-title>
-    <desc lang="en">Houston Alexander, Jeremy Smith, Dakota Cochrane, Jade Masson-Wong, Taylor Starling &amp; more throw hands at BKFC 43.</desc>
-    <date>2023</date>
-    <category lang="en">Boxing</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/e/gracenote/e344b1aaef2c162764e427ca4ddd62c7.jpg" />
-    <episode-num system="onscreen">S1 E37</episode-num>
-  </programme>
-  <programme start="20261128210000 +0000" stop="20261128230000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">Bare Knuckle Fighting Championship</title>
-    <sub-title lang="en">BKFC 44</sub-title>
-    <desc lang="en">For the vacant featherweight title, rivals Kai Stewart &amp; Louie Lopez knuckle up on a stacked BKFC 44 in Montana.</desc>
-    <date>2023</date>
-    <category lang="en">Boxing</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/1/gracenote/11c5736ceb8aeb614b907a1258177be7.jpg" />
-    <episode-num system="onscreen">S1 E38</episode-num>
-  </programme>
-  <programme start="20261128230000 +0000" stop="20261129020000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
-    <title lang="en">Bare Knuckle Fighting Championship</title>
-    <sub-title lang="en">BKFC 48: Dodson vs Ridge</sub-title>
-    <desc lang="en">BKFC returns to Albuquerque with hometown hero John Dodson fighting JR Ridge in a battle for the first ever Men's BKFC Flyweight title.</desc>
-    <date>2023</date>
-    <category lang="en">Boxing</category>
-    <category lang="en">Sports</category>
-    <icon src="https://metadata-static.plex.tv/2/gracenote/2d701524ddc95ac269ea3a9fc097895f.jpg" />
-    <episode-num system="onscreen">S1 E43</episode-num>
-  </programme>
   <programme start="20261129020000 +0000" stop="20261129040000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
     <title lang="en">Bare Knuckle Fighting Championship</title>
     <sub-title lang="en">BKFC 49: Slaveski vs Lindsey</sub-title>
@@ -575,6 +398,17 @@
     <icon src="https://metadata-static.plex.tv/7/gracenote/71e29a30c6ec897392fdf808cfa05223.jpg" />
     <episode-num system="onscreen">S6 E6</episode-num>
   </programme>
+  <programme start="20261201020000 +0000" stop="20261201030000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">BKFC: Knuckle Up</title>
+    <sub-title lang="en">Doug Coltrane vs. Maki Pitolo &amp; More</sub-title>
+    <desc lang="en">Knuckle Up features Justin Cornell squaring off with Zach Zane in a clash built for fireworks. Then Doug Coltrane and Maki Pitolo trade bare-fisted bombs in a showdown that won't need the judges, plus more bare-knuckle action.</desc>
+    <date>2026</date>
+    <category lang="en">Boxing</category>
+    <category lang="en">Bingeworthy</category>
+    <icon src="https://metadata-static.plex.tv/7/gracenote/71e29a30c6ec897392fdf808cfa05223.jpg" />
+    <episode-num system="onscreen">S19 E1</episode-num>
+    <premiere lang="en" />
+  </programme>
   <programme start="20261201030000 +0000" stop="20261201040000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
     <title lang="en">BKFC: Knuckle Up</title>
     <sub-title lang="en">Newcastle Knuckles Up!</sub-title>
@@ -786,162 +620,175 @@
     <icon src="https://metadata-static.plex.tv/9/gracenote/901b76f0e9dae9d0341e2dd2b54e04ba.jpg" />
     <episode-num system="onscreen">S2026</episode-num>
   </programme>
-  <programme start="20261128010000 +0000" stop="20261128024900 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">Women's Football</title>
-    <desc lang="en">Chelsea FC take on A League All-Stars in a women's football friendly.</desc>
+  <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">Legacy Fighting Alliance</title>
+    <sub-title lang="en">Bartling vs. Cleveland</sub-title>
+    <desc lang="en">Two of the top heavyweight prospects in the U.S. will take center stage as Nebraska's Nyle Bartling (9-2) takes on Charlie The Reaper Cleveland (5-1) out of Indiana.</desc>
+    <date>2026</date>
+    <category lang="en">Mixed martial arts</category>
+    <category lang="en">Sports event</category>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/51256055e984ad32/ChelseaALeague_Landscape.jpg" />
-    <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/901b76f0e9dae9d0341e2dd2b54e04ba.jpg" />
+    <episode-num system="onscreen">S2026</episode-num>
   </programme>
-  <programme start="20261128024900 +0000" stop="20261128063700 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">League One Volleyball</title>
-    <desc lang="en">League One Volleyball - 2026 Championship Match 2 - Salt Lake City vs Atlanta.</desc>
+  <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">Legacy Fighting Alliance</title>
+    <sub-title lang="en">LFA 231: Lozej vs. Ibarra</sub-title>
+    <desc lang="en">Features Devon Lozej vs. Ernesto Ibarra in a featherweight bout from Prior Lake, Minn. on April 17, 2026.</desc>
+    <date>2026</date>
+    <category lang="en">Mixed martial arts</category>
+    <category lang="en">Sports event</category>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/e5494c3fcd75b24b/LeagueOneVolleyballLandscape.png" />
-    <episode-num system="onscreen">S2 E28</episode-num>
-    <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/901b76f0e9dae9d0341e2dd2b54e04ba.jpg" />
+    <episode-num system="onscreen">S2026</episode-num>
   </programme>
-  <programme start="20261128063700 +0000" stop="20261128083900 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">Women's Football</title>
-    <desc lang="en">Chelsea FC take on A League All-Stars in a women's football friendly.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/51256055e984ad32/ChelseaALeague_Landscape.jpg" />
-    <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
+  <programme start="20261202040000 +0000" stop="20261202060000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">Legacy Fighting Alliance 232: Visconde vs. Pintos</title>
+    <desc lang="en">Erick Visconde vs. Gustavo Pintos, featherweight championship; Adam Livingston vs. Kyle Pufahl; Ansar Khamzaev vs. Jordon Tague. From Foxwoods Resort Casino in Mashantucket, Conn.</desc>
+    <date>2026</date>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/b0c73498d6602bbe20cf85af298aeb81.jpg" />
+    <episode-num system="onscreen">S2026</episode-num>
   </programme>
-  <programme start="20261128083900 +0000" stop="20261128095200 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">Sail GP</title>
-    <desc lang="en">Sail GP San Francisco 2023 International Highlights.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
-    <episode-num system="onscreen">S4 E13</episode-num>
-    <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
+  <programme start="20261202060000 +0000" stop="20261202080000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">Legacy Fighting Alliance 235: Stewart vs. Havener</title>
+    <desc lang="en">Andrew Stewart (6-1) vs. Zayne Havener (5-2). Plus, co-main event: Jake Woodley (7-1) vs. David Wright (6-2). From Freedom Hall vs. Louisville, Ky.</desc>
+    <date>2026</date>
+    <icon src="https://metadata-static.plex.tv/e/gracenote/eeab17137d71881d093269f6947120d7.jpg" />
+    <episode-num system="onscreen">S2026</episode-num>
   </programme>
-  <programme start="20261128095200 +0000" stop="20261128110000 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">GAME ON: Spotlight</title>
-    <desc lang="en">GAME ON: Spotlight revisits their top interviews from the 2023 WNBA All Star Weekend, Presented by AT&amp;T.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/49e77bc0d07789be/GameOnSpotlightLandscape.png" />
-    <episode-num system="onscreen">S1 E21</episode-num>
-    <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
+  <programme start="20261202080000 +0000" stop="20261202100000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">Legacy Fighting Alliance 236: Osorbek Uulu vs. Torres</title>
+    <desc lang="en">Aziz Osorbek Uulu vs. Eduardo Torres; Chris Mecate vs. Pepe Torres. From Arizona Financial Theatre in Phoenix.</desc>
+    <date>2026</date>
+    <icon src="https://metadata-static.plex.tv/9/gracenote/90e1428f4212c930d1f9397ab888d3e1.jpg" />
+    <episode-num system="onscreen">S2026</episode-num>
   </programme>
-  <programme start="20261128110000 +0000" stop="20261128125900 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">2021 SLS Championship Tour: Lake Havasu – Women’s Prelim - Highlights</title>
-    <desc lang="en">Cutdown of the 2021 SLS Championship Tour: Lake Havasu – Women’s Prelim, including on-screen trivia and facts of the skaters at the event. Competing athletes include Gabriela Mazetto, Momiji Nishiya, Pamela Rosa, Funa Nakayama, Marina Gabriela, Rayssa Leal, Keet Oldebeuving, Candy Jacobs, Samarria Brevard, Leticia Bufoni, and Roos Zwetsloot.</desc>
+  <programme start="20261202100000 +0000" stop="20261202110000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">The Fantasy Life Show</title>
+    <desc lang="en">Join Kendall Valenzuela, Pete Overzet and Fantasy Life guests to talk through everything from waivers to weekly start or sit questions.</desc>
+    <date>2026</date>
+    <category lang="en">Football</category>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/f5bfba74af0fe61f/SLSSkateboardingLandscape.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/274a10790e8ea15578982c6b4a29eae1.jpg" />
+    <episode-num system="onscreen">S3 E76</episode-num>
   </programme>
-  <programme start="20261128125900 +0000" stop="20261128135600 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">Redefined Podcast</title>
-    <desc lang="en">Peloton Tread Specialist Becs Gentry talks running 7 marathons on 7 continents in just 7 days with the Great World Race.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/937359109dbc8dc0/RedefinedLandscape.jpg" />
+  <programme start="20261202110000 +0000" stop="20261202113000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">Heroines</title>
+    <sub-title lang="en">Leadership and Coaching</sub-title>
+    <desc lang="en">Despite worthy credentials, women continue to struggle winning key sporting appointments like head coaching roles or CEO posts. Questions remain as to why?</desc>
+    <date>2025</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">Explore</category>
+    <icon src="https://metadata-static.plex.tv/4/gracenote/41b46330be476cd71ead5e84930c9f57.jpg" />
     <episode-num system="onscreen">S1 E4</episode-num>
-    <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
   </programme>
-  <programme start="20261128135600 +0000" stop="20261128145700 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">GAME ON: Spotlight</title>
-    <sub-title lang="en">Ep 8</sub-title>
-    <desc lang="en">GAME ON: Spotlight is a breakout studio show that celebrates women’s sports for the modern sports fan.</desc>
+  <programme start="20261202113000 +0000" stop="20261202120000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">Invincible</title>
+    <sub-title lang="en">Brazil: The Beautiful Game: Golf</sub-title>
+    <desc lang="en">Periods of unrivaled domination in sport, including chapters from some of sport's greatest careers and dynasties.</desc>
+    <date>2025</date>
+    <category lang="en">Multi-sport event</category>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/49e77bc0d07789be/GameOnSpotlightLandscape.png" />
-    <episode-num system="onscreen">S1 E8</episode-num>
-    <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
+    <icon src="https://metadata-static.plex.tv/d/gracenote/d9d366bdba25ee044e3f73a1d0c771b7.jpg" />
+    <episode-num system="onscreen">S2025 E4</episode-num>
   </programme>
-  <programme start="20261128145700 +0000" stop="20261128155300 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">GAME ON: Spotlight</title>
-    <sub-title lang="en">Ep 10</sub-title>
-    <desc lang="en">GAME ON: Spotlight is a breakout studio show that celebrates women’s sports for the modern sports fan.</desc>
+  <programme start="20261202120000 +0000" stop="20261202130000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">The Fantasy Life Show</title>
+    <desc lang="en">Join Kendall Valenzuela, Pete Overzet and Fantasy Life guests to talk through everything from waivers to weekly start or sit questions.</desc>
+    <date>2026</date>
+    <category lang="en">Football</category>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/49e77bc0d07789be/GameOnSpotlightLandscape.png" />
-    <episode-num system="onscreen">S1 E10</episode-num>
-    <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/274a10790e8ea15578982c6b4a29eae1.jpg" />
+    <episode-num system="onscreen">S3 E76</episode-num>
   </programme>
-  <programme start="20261128155300 +0000" stop="20261128165000 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">Redefined Podcast</title>
-    <desc lang="en">Peloton Tread Specialist Becs Gentry talks running 7 marathons on 7 continents in just 7 days with the Great World Race.</desc>
+  <programme start="20261202130000 +0000" stop="20261202133000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">The Hoops HQ Show</title>
+    <desc lang="en">Veteran reporters Seth Davis and Andy Katz break down the news in men's and women's college basketball, providing their analysis and insights; also check out interviews with players, coaches and newsmakers.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/937359109dbc8dc0/RedefinedLandscape.jpg" />
-    <episode-num system="onscreen">S1 E4</episode-num>
-    <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/be28b0ac7fa4a7dd15085c1c81f19aac.jpg" />
+    <episode-num system="onscreen">S2 E12</episode-num>
   </programme>
-  <programme start="20261128165000 +0000" stop="20261128182000 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">2020 LPGA Marathon Classic -</title>
-    <desc lang="en">Overcoming a 5 shot deficit with 6 holes to play, Danielle Kang wins the 2020 LPGA Marathon Classic by one shot over Lydia Ko.</desc>
+  <programme start="20261202133000 +0000" stop="20261202140000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">The Hoops HQ Show</title>
+    <desc lang="en">Veteran reporters Seth Davis and Andy Katz break down the news in men's and women's college basketball, providing their analysis and insights; also check out interviews with players, coaches and newsmakers.</desc>
+    <date>2026</date>
+    <category lang="en">Basketball</category>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/6ebc9da4343e69b6/LPGAGolfLandscape.jpg" />
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/be28b0ac7fa4a7dd15085c1c81f19aac.jpg" />
+    <episode-num system="onscreen">S2 E12</episode-num>
   </programme>
-  <programme start="20261128182000 +0000" stop="20261128204000 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">Athlete's Unimited Softball</title>
-    <sub-title lang="en">Athletes Unlimited Softball</sub-title>
-    <desc lang="en">AUSL Softball: Blaze v Volts.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/787c3470a4821c23/AUSLLandscape.png" />
-    <episode-num system="onscreen">S1 E1</episode-num>
+  <programme start="20261202143000 +0000" stop="20261202150000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">Football Report</title>
+    <desc lang="en">Top level coverage of the most relevant news from the world of soccer.</desc>
+    <date>2026</date>
+    <icon src="https://metadata-static.plex.tv/a/gracenote/a66b6a01d823ddfacbfe134606047c80.jpg" />
+    <episode-num system="onscreen">S2026</episode-num>
     <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
   </programme>
-  <programme start="20261128204000 +0000" stop="20261128231100 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">Athlete's Unimited Softball</title>
-    <sub-title lang="en">Athletes Unlimited Softball</sub-title>
-    <desc lang="en">AUSL Softball: Volts v Bandits.</desc>
-    <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/787c3470a4821c23/AUSLLandscape.png" />
-    <episode-num system="onscreen">S1 E1</episode-num>
+  <programme start="20261202150000 +0000" stop="20261202160000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">Real Madrid Pass</title>
+    <desc lang="en">A weekly magazine show on the most successful and popular soccer club in the world packed with match previews, game highlights, exclusive interviews, and expert analysis.</desc>
+    <date>2026</date>
+    <icon src="https://metadata-static.plex.tv/6/gracenote/6720bb5ac87ff4ceaf9bc7d7a8f5f2e5.jpg" />
+    <episode-num system="onscreen">S2026</episode-num>
     <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
   </programme>
-  <programme start="20261128231100 +0000" stop="20261129011700 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
-    <title lang="en">Athlete's Unimited Softball</title>
-    <sub-title lang="en">Athletes Unlimited Softball</sub-title>
-    <desc lang="en">AUSL Softball: Blaze v Talons.</desc>
+  <programme start="20261202160000 +0000" stop="20261202170000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">NFL Stock Exchange</title>
+    <desc lang="en">Trevor Sikkema and Connor Rogers host the NFL Stock Exchange, offering film study, draft prospect analysis and year-round NFL draft coverage.</desc>
+    <date>2026</date>
+    <category lang="en">Football</category>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/787c3470a4821c23/AUSLLandscape.png" />
-    <episode-num system="onscreen">S1 E1</episode-num>
+    <icon src="https://metadata-static.plex.tv/b/gracenote/bf865b8fe99fac7a013c21583ebcd492.jpg" />
+    <episode-num system="onscreen">S1 E13</episode-num>
     <premiere lang="en" />
-    <rating system="US">
-      <value>PG</value>
-    </rating>
+  </programme>
+  <programme start="20261202170000 +0000" stop="20261202190000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">Lights Out Xtreme Fighting</title>
+    <sub-title lang="en">LXF 3</sub-title>
+    <desc lang="en">The next great stars of MMA compete.</desc>
+    <date>2021</date>
+    <category lang="en">Mixed martial arts</category>
+    <category lang="en">Sports</category>
+    <icon src="https://metadata-static.plex.tv/e/gracenote/eec80d1009147dc32393b3275273595a.jpg" />
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20261202190000 +0000" stop="20261202200000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">KOTC Cage Girl No Survivors</title>
+    <desc lang="en">MMA's hottest female warrior matches, including Glena Avila vs. Katie Howard (Strawweight Division, Challenger), Melissa Karagianis vs. (Champion) Andy Nguyen (Atomweight Championship), and Kelly Vilarino vs. Katie Saull (Atomweight Division).</desc>
+    <date>2026</date>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/26fe95894684e6f381c516406255d5b5.jpg" />
+    <episode-num system="onscreen">S2026</episode-num>
+  </programme>
+  <programme start="20261202200000 +0000" stop="20261202210000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">KOTC Cage Girls: Destruction</title>
+    <desc lang="en">The main event of the night features Cynthia Arceo vs. Cassie Robb of the Strawweight Division.</desc>
+    <date>2026</date>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/2fc54d5f8915a60c080c7c0687e4d7c6.jpg" />
+    <episode-num system="onscreen">S2026</episode-num>
+  </programme>
+  <programme start="20261202210000 +0000" stop="20261202220000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">KOTC Cage Girls: Cage Killas</title>
+    <desc lang="en">KOTC Cage Girls - Cage Killas delivers the most intense female MMA bouts; the main event of the night features Loveth Young vs. Valerie Wong of the Strawweight Division.</desc>
+    <date>2026</date>
+    <icon src="https://metadata-static.plex.tv/1/gracenote/1296c90f9299ece71e9a72f575ff3836.jpg" />
+    <episode-num system="onscreen">S2026</episode-num>
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">KOTC Cage Girls: Female Battles</title>
+    <desc lang="en">Featuring the most intense and bloodthirsty female MMA bouts; the main event of the night features Lindsey VanZandt vs. Bi Nguyen.</desc>
+    <date>2026</date>
+    <icon src="https://metadata-static.plex.tv/2/gracenote/2d8274e20e16f295ddbb0a58d870b33e.jpg" />
+    <episode-num system="onscreen">S2026</episode-num>
+  </programme>
+  <programme start="20261202230000 +0000" stop="20261203000000 +0000" channel="plex.tv.Fubo.Sports.Network.plex">
+    <title lang="en">KOTC Cage Girls: Hot Wars</title>
+    <desc lang="en">MMA's female fighters; the main event of the night features Jayme Hinshaw vs Melissa Karagianis.</desc>
+    <date>2026</date>
+    <icon src="https://metadata-static.plex.tv/d/gracenote/dba21d551901152f406f1a3baa39352d.jpg" />
+    <episode-num system="onscreen">S2026</episode-num>
   </programme>
   <programme start="20261129011700 +0000" stop="20261129034100 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
     <title lang="en">2025 Red Bull Rampage</title>
@@ -958,7 +805,7 @@
     <sub-title lang="en">The Soccer Girl Podcast</sub-title>
     <desc lang="en">San Diego Wave star and five year NWSL veteran Kiki Pickettt talks about her career and the unknown of signing with a new team.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/73e3de2fc77a90e3/SoccerGirlLandscape.jpg" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/d78dbc3dd25d9209/SoccerGirlLandscape.jpg" />
     <episode-num system="onscreen">S9 E1</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -990,7 +837,7 @@
     <sub-title lang="en">The Soccer Girl Podcast</sub-title>
     <desc lang="en">San Diego Wave star and five year NWSL veteran Kiki Pickettt talks about her career and the unknown of signing with a new team.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/73e3de2fc77a90e3/SoccerGirlLandscape.jpg" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/d78dbc3dd25d9209/SoccerGirlLandscape.jpg" />
     <episode-num system="onscreen">S9 E1</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1012,7 +859,7 @@
     <sub-title lang="en">The Soccer Girl Podcast</sub-title>
     <desc lang="en">This week, Duke soccer alum Casey Martinez explains her decision to NOT go pro, balancing soccer with being a student-athlete and her transition into sports medicine.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/73e3de2fc77a90e3/SoccerGirlLandscape.jpg" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/d78dbc3dd25d9209/SoccerGirlLandscape.jpg" />
     <episode-num system="onscreen">S1 E10</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1024,7 +871,7 @@
     <sub-title lang="en">Ep 10</sub-title>
     <desc lang="en">GAME ON: Spotlight is a breakout studio show that celebrates women’s sports for the modern sports fan.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/49e77bc0d07789be/GameOnSpotlightLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/04519d069c6266d8/GameOnSpotlightLandscape.png" />
     <episode-num system="onscreen">S1 E10</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1035,7 +882,7 @@
     <title lang="en">GAME ON: Spotlight</title>
     <desc lang="en">GAME ON: Spotlight revisits their top interviews from the 2023 WNBA All Star Weekend, Presented by AT&amp;T.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/49e77bc0d07789be/GameOnSpotlightLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/04519d069c6266d8/GameOnSpotlightLandscape.png" />
     <episode-num system="onscreen">S1 E21</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1047,7 +894,7 @@
     <sub-title lang="en">The Soccer Girl Podcast</sub-title>
     <desc lang="en">San Diego Wave star and five year NWSL veteran Kiki Pickettt talks about her career and the unknown of signing with a new team.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/73e3de2fc77a90e3/SoccerGirlLandscape.jpg" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/d78dbc3dd25d9209/SoccerGirlLandscape.jpg" />
     <episode-num system="onscreen">S9 E1</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1059,7 +906,7 @@
     <sub-title lang="en">The Soccer Girl Podcast</sub-title>
     <desc lang="en">Former NWSL goalkeeper turned social media star Brittany Isenhour talks pivoting from soccer pro to content creation!</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/73e3de2fc77a90e3/SoccerGirlLandscape.jpg" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/d78dbc3dd25d9209/SoccerGirlLandscape.jpg" />
     <episode-num system="onscreen">S1 E8</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1071,7 +918,7 @@
     <sub-title lang="en">The Soccer Girl Podcast</sub-title>
     <desc lang="en">This week, physical therapist Kate Sneddon joins to talk about ACL injury recovery and navigating the journey as a young soccer player.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/73e3de2fc77a90e3/SoccerGirlLandscape.jpg" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/d78dbc3dd25d9209/SoccerGirlLandscape.jpg" />
     <episode-num system="onscreen">S1 E7</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1104,7 +951,7 @@
     <title lang="en">Redefined Podcast</title>
     <desc lang="en">From building Angel City FC to the Golden State Valkyries, Jess Smith has been at the forefront revolutionizing women's sports.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/937359109dbc8dc0/RedefinedLandscape.jpg" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/0dab8980c0901b44/RedefinedLandscape.jpg" />
     <episode-num system="onscreen">S1 E3</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1127,7 +974,7 @@
     <title lang="en">GAME ON: Spotlight</title>
     <desc lang="en">GAME ON: Spotlight is a breakout studio show that celebrates women’s sports for the modern sports fan Ep 20.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/49e77bc0d07789be/GameOnSpotlightLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/04519d069c6266d8/GameOnSpotlightLandscape.png" />
     <episode-num system="onscreen">S1 E20</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1139,7 +986,7 @@
     <sub-title lang="en">Racing on the Edge</sub-title>
     <desc lang="en">"Work In Progress" This episode is about the first female driving an F50 in SailGP representing her country Brazil.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S1 E1</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1150,7 +997,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP Sydney 2023 International Highlights.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S4 E8</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1161,7 +1008,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP Christchurch 2023 International Highlights.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S4 E9</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1172,7 +1019,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP 2025 - Abu Dhabi - Day 2.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S5 E2</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1183,7 +1030,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP2025 - New York - Day 1.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S5 E3</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1194,7 +1041,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP New York2023 International Highlights.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S4 E12</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1205,7 +1052,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP San Francisco 2023 International Highlights.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S4 E13</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1216,7 +1063,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP Dubai 2022 International Highlights.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S3 E6</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1227,7 +1074,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP Plymouth 2022 International Highlights.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S3 E7</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1238,7 +1085,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP Saint-Tropez 2022 International Highlights.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S3 E8</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1249,7 +1096,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP San Francisco 2023 International Highlights.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S3 E9</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1260,7 +1107,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP Singapore 2023 International Highlights.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S3 E10</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1271,7 +1118,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP Sydney 2023 International Highlights.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S3 E11</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1283,7 +1130,7 @@
     <sub-title lang="en">Racing on the Edge</sub-title>
     <desc lang="en">"Work In Progress" This episode is about the first female driving an F50 in SailGP representing her country Brazil.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S1 E1</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1294,7 +1141,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP2025 - Abu Dhabi - Day 1.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S5 E1</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1306,7 +1153,7 @@
     <sub-title lang="en">Ep 10</sub-title>
     <desc lang="en">GAME ON: Spotlight is a breakout studio show that celebrates women’s sports for the modern sports fan.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/49e77bc0d07789be/GameOnSpotlightLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/04519d069c6266d8/GameOnSpotlightLandscape.png" />
     <episode-num system="onscreen">S1 E10</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1337,7 +1184,7 @@
     <title lang="en">League One Volleyball</title>
     <desc lang="en">League One Volleyball - 2026 Championship Match 1 - Salt Lake City vs Atlanta.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/e5494c3fcd75b24b/LeagueOneVolleyballLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/b730b41c9faa0625/LeagueOneVolleyballLandscape.png" />
     <episode-num system="onscreen">S2 E27</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1348,7 +1195,7 @@
     <title lang="en">League One Volleyball</title>
     <desc lang="en">League One Volleyball - 2026 Championship Match 2 - Salt Lake City vs Atlanta.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/e5494c3fcd75b24b/LeagueOneVolleyballLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/b730b41c9faa0625/LeagueOneVolleyballLandscape.png" />
     <episode-num system="onscreen">S2 E28</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1359,7 +1206,7 @@
     <title lang="en">GAME ON: Spotlight</title>
     <desc lang="en">GAME ON: Spotlight is a breakout studio show that celebrates women’s sports for the modern sports fan. Ep 1.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/49e77bc0d07789be/GameOnSpotlightLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/04519d069c6266d8/GameOnSpotlightLandscape.png" />
     <episode-num system="onscreen">S1 E1</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1426,7 +1273,7 @@
     <title lang="en">Sail GP</title>
     <desc lang="en">Sail GP New York2023 International Highlights.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/9d77088fd27cf3ce/SailGPLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
     <episode-num system="onscreen">S4 E12</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1437,7 +1284,7 @@
     <title lang="en">GAME ON: Spotlight</title>
     <desc lang="en">GAME ON: Spotlight revisits their top interviews from the 2023 WNBA All Star Weekend, Presented by AT&amp;T.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/49e77bc0d07789be/GameOnSpotlightLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/04519d069c6266d8/GameOnSpotlightLandscape.png" />
     <episode-num system="onscreen">S1 E21</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1454,12 +1301,22 @@
       <value>PG</value>
     </rating>
   </programme>
+  <programme start="20261201154200 +0000" stop="20261201161400 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">The World According to Sage</title>
+    <desc lang="en">Sage takes us to Margret River, Australia, and introduces us to some local charities, eats and wineries.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/2b9c919ddabb7696/WATSageLandscape.jpg" />
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
   <programme start="20261201161400 +0000" stop="20261201164700 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
     <title lang="en">The SoccerGirl Podcast</title>
     <sub-title lang="en">The Soccer Girl Podcast</sub-title>
     <desc lang="en">This week, Duke soccer alum Casey Martinez explains her decision to NOT go pro, balancing soccer with being a student-athlete and her transition into sports medicine.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/73e3de2fc77a90e3/SoccerGirlLandscape.jpg" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/d78dbc3dd25d9209/SoccerGirlLandscape.jpg" />
     <episode-num system="onscreen">S1 E10</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1470,7 +1327,7 @@
     <title lang="en">League One Volleyball</title>
     <desc lang="en">League One Volleyball - Atlanta v Nebraska.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/e5494c3fcd75b24b/LeagueOneVolleyballLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/b730b41c9faa0625/LeagueOneVolleyballLandscape.png" />
     <episode-num system="onscreen">S2 E24</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1481,7 +1338,7 @@
     <title lang="en">GAME ON: Spotlight</title>
     <desc lang="en">GAME ON: Spotlight is a breakout studio show that celebrates women’s sports for the modern sports fan Ep 12.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/49e77bc0d07789be/GameOnSpotlightLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/04519d069c6266d8/GameOnSpotlightLandscape.png" />
     <episode-num system="onscreen">S1 E12</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1492,7 +1349,7 @@
     <title lang="en">GAME ON: Spotlight</title>
     <desc lang="en">GAME ON: Spotlight is a breakout studio show that celebrates women’s sports for the modern sports fan Ep 5.</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/49e77bc0d07789be/GameOnSpotlightLandscape.png" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/04519d069c6266d8/GameOnSpotlightLandscape.png" />
     <episode-num system="onscreen">S1 E5</episode-num>
     <premiere lang="en" />
     <rating system="US">
@@ -1515,8 +1372,212 @@
     <sub-title lang="en">The Soccer Girl Podcast</sub-title>
     <desc lang="en">Former NWSL goalkeeper turned social media star Brittany Isenhour talks pivoting from soccer pro to content creation!</desc>
     <category lang="en">Sports</category>
-    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/73e3de2fc77a90e3/SoccerGirlLandscape.jpg" />
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/d78dbc3dd25d9209/SoccerGirlLandscape.jpg" />
     <episode-num system="onscreen">S1 E8</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202020200 +0000" stop="20261202024300 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">Sail GP</title>
+    <desc lang="en">Sail GP Singapore 2023 International Highlights.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
+    <episode-num system="onscreen">S3 E10</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202024300 +0000" stop="20261202031500 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">The World According to Sage</title>
+    <desc lang="en">Sage takes us to Bells Beach, Australia, and introduces us to some local charities, eats and wineries.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/2b3fc46f02643c46/WATSageLandscape.jpg" />
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202031500 +0000" stop="20261202034700 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">The World According to Sage</title>
+    <desc lang="en">Sage takes us to Margret River, Australia, and introduces us to some local charities, eats and wineries.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/2b9c919ddabb7696/WATSageLandscape.jpg" />
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202034700 +0000" stop="20261202051800 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">The SoccerGirl Podcast</title>
+    <sub-title lang="en">The Soccer Girl Podcast</sub-title>
+    <desc lang="en">This week, Duke soccer alum Casey Martinez explains her decision to NOT go pro, balancing soccer with being a student-athlete and her transition into sports medicine.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/d78dbc3dd25d9209/SoccerGirlLandscape.jpg" />
+    <episode-num system="onscreen">S1 E10</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202051800 +0000" stop="20261202055100 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">The SoccerGirl Podcast</title>
+    <sub-title lang="en">The Soccer Girl Podcast</sub-title>
+    <desc lang="en">San Diego Wave star and five year NWSL veteran Kiki Pickettt talks about her career and the unknown of signing with a new team.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/d78dbc3dd25d9209/SoccerGirlLandscape.jpg" />
+    <episode-num system="onscreen">S9 E1</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202055100 +0000" stop="20261202062300 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">The World According to Sage</title>
+    <desc lang="en">Sage takes us to Keramas in Bali, G-Land in East Java, and Tahiti's Teahupo'o.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/5b8dbd446702bc4b/WATSageLandscape.jpg" />
+    <episode-num system="onscreen">S1 E5</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202062300 +0000" stop="20261202065500 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">The World According to Sage</title>
+    <desc lang="en">It's rainbows and rippable surf spots on this visit to the Hawaiian Islands.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/5b8dbd446702bc4b/WATSageLandscape.jpg" />
+    <episode-num system="onscreen">S1 E6</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202065500 +0000" stop="20261202082900 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">NWSL Soccer</title>
+    <sub-title lang="en">NWSL Teal Rising Cup</sub-title>
+    <desc lang="en">Third Place (Palmeiras vs CHI).</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/eb4bc05540720d8b/WSNNWSL.png" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202082900 +0000" stop="20261202110000 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">NWSL Soccer</title>
+    <sub-title lang="en">NWSL Teal Rising Cup</sub-title>
+    <desc lang="en">Championship (KC vs Corinthians).</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/eb4bc05540720d8b/WSNNWSL.png" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202110000 +0000" stop="20261202113800 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">Sail GP</title>
+    <desc lang="en">Sail GP Dubai 2022 International Highlights.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/4c3e5246abe21650/SailGPLandscape.png" />
+    <episode-num system="onscreen">S3 E6</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202113800 +0000" stop="20261202134200 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">LPGA Golf</title>
+    <sub-title lang="en">2021 Bank of Hope LPGA Match Play</sub-title>
+    <desc lang="en">Ally Ewing wins her 2nd LPGA tour event in the LPGA’s inaugural match play event at the world famous Shadow Creek golf course in Las Vegas.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/72a2804f67526740/LPGAGolfLandscape.jpg" />
+    <episode-num system="onscreen">S1 E11</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202134200 +0000" stop="20261202151300 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">2022 Gainbridge LPGA at Boca Rio</title>
+    <desc lang="en">Lydia Ko becomes the 2nd woman in LPGA history (Nancy Lopez) to win 17 titles before the age of 25 as she holds on down the stretch for the win.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/f4fbc18f006d30f2/LPGAGolfLandscape.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202151300 +0000" stop="20261202161300 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">Best of LPGA Kia Classic</title>
+    <sub-title lang="en">2018-2022 LPGA Kia Classic</sub-title>
+    <desc lang="en">From beautiful Carlsbad, California we take a look at some of the greatest moments of the last few LPGA Kia Classic Championships. The competition is fierce and the showdowns are epic at this esteemed tournament.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/3d4ee9cf18763f61/LPGAGolfLandscape.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202161300 +0000" stop="20261202171800 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">GAME ON: Spotlight</title>
+    <desc lang="en">GAME ON: Spotlight revisits their top interviews from the 2023 WNBA All Star Weekend, Presented by AT&amp;T.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/04519d069c6266d8/GameOnSpotlightLandscape.png" />
+    <episode-num system="onscreen">S1 E21</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202171800 +0000" stop="20261202191800 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">GAME ON: Spotlight</title>
+    <sub-title lang="en">Ep 15</sub-title>
+    <desc lang="en">GAME ON: Spotlight is a breakout studio show that celebrates women’s sports for the modern sports fan.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/04519d069c6266d8/GameOnSpotlightLandscape.png" />
+    <episode-num system="onscreen">S1 E15</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202191800 +0000" stop="20261202202100 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">GAME ON: Spotlight</title>
+    <desc lang="en">GAME ON: Spotlight is a breakout studio show that celebrates women’s sports for the modern sports fan Ep 20.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/04519d069c6266d8/GameOnSpotlightLandscape.png" />
+    <episode-num system="onscreen">S1 E20</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202202100 +0000" stop="20261202212400 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">GAME ON: Spotlight</title>
+    <desc lang="en">GAME ON: Spotlight is a breakout studio show that celebrates women’s sports for the modern sports fan Ep 18.</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/04519d069c6266d8/GameOnSpotlightLandscape.png" />
+    <episode-num system="onscreen">S1 E18</episode-num>
+    <premiere lang="en" />
+    <rating system="US">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261202232300 +0000" stop="20261203005700 +0000" channel="plex.tv.Women`s.Sports.Network.plex">
+    <title lang="en">NWSL Soccer</title>
+    <sub-title lang="en">NWSL Teal Rising Cup</sub-title>
+    <desc lang="en">Championship (KC vs Corinthians).</desc>
+    <category lang="en">Sports</category>
+    <icon src="https://d31l2nn7dlh4li.cloudfront.net/amg01416/asset_artifacts/image/fetch_media/eb4bc05540720d8b/WSNNWSL.png" />
+    <episode-num system="onscreen">S1 E1</episode-num>
     <premiere lang="en" />
     <rating system="US">
       <value>PG</value>
