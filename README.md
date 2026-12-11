@@ -1,4 +1,4 @@
-- **Total Checked:** 107
-- **Online:** 78
-- **Offline / Failed:** 29
-- **Last Checked:** 2026-12-10 08:56:20 UTC
+- **Total Checked:** 78
+- **Online:** 72
+- **Offline / Failed:** 6
+- **Last Checked:** 2026-12-11 07:12:39 UTC
