@@ -1,169 +1,533 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/keramatai/vivatvsports/refs/heads/default/scripts/epg.xml"
-#EXTINF:-1 tvg-chno="1" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] Sharjah Warriors vs MI Emirate (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] Sharjah Warriors vs MI Emirate (CDNLIVE)
+#EXTINF:-1 tvg-chno="1" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] Abu Dhabi Knight Riders vs Desert Viper (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] Abu Dhabi Knight Riders vs Desert Viper (CDNLIVE)
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf58/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU4OjE3OTcwMTc4NDg1OTc6Y2RubGl2ZXR2LnR2OjNjMzY5ZmQyN2FlNDY0OGYuMzUzNzFkMjc3MTcyYTZkYjI4Njg4MmVjZDU1OThlOTVmYjliNjYzMWU4NTIyOGY3MmI5NmU4NTYzYjhjMmIzOA
-#EXTINF:-1 tvg-chno="2" tvg-id="Darts.Dummy.us" tvg-name="[Darts]  (CDNLIVE)" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png" group-title="▷ Sukan 2",[Darts]  (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Arena%20HD%20UK&code=&user=cdnlivetv&plan=free
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf58/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU4OjE3OTcwNzY3NDE2Mzk6Y2RubGl2ZXR2LnR2OjVjNjg1Yjc2OTE2YjZiNTcuMzZhYjI5N2UzZWVhYTk1MDM5MDdiN2QxYmQ5ZjhkNmRjODNmMmJlYThhMjcyNDgyZjY2YWE5YmYwODk0ZWJjYg
+#EXTINF:-1 tvg-chno="2" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] Melbourne Renegades vs Perth Scorcher (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] Melbourne Renegades vs Perth Scorcher (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c869/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY5OjE3OTcwMTc4NDg3NzA6Y2RubGl2ZXR2LnR2OmZhYjU0ODk1OWEwZTExMGMuY2Y4OTcyNmQ2Y2E5OTMzNmQ0ZmY2ZWRkZTk0ZDM2OTZmYzBjYzBjNjI2YjNhMmI4OGVkOGQyYjVjNGNkOTFjYg
-#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Football]  (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football]  (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%202%20FR%20FHD&code=fr&user=cdnlivetv&plan=free
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf58/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU4OjE3OTcwNzY3NDEzNDg6Y2RubGl2ZXR2LnR2OmIxZWMyZTkwMzNiZWIzOTIuYjYyNDk0OGZmMTMxZmFlYWU5YzE5MDZjMGJjMjFmM2ExY2YwOGRlN2I3OGE1YzlmOGE4Y2U1MWNlOGEyODQ0MQ
+#EXTINF:-1 tvg-chno="3" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] South Africa W vs India W (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] South Africa W vs India W (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20Extra%20FHD%20US&code=us&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363df33/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNkZjMzOjE3OTcwMTc4MzkwOTU6Y2RubGl2ZXR2LnR2OjJiNTNkMGZiNGQ0N2FlYWYuZjZmNDRjNjBhNjZjOTg1MmFjMTc4YjljZGY3YjhhOWYzMzVlNGFjNjFkYWUwM2Q2NjU2NTQzNzIzODk3YWVhNg
-#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Football] AZ II vs NAC Breda (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] AZ II vs NAC Breda (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf57/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU3OjE3OTcwNzY3NDEyMDQ6Y2RubGl2ZXR2LnR2OjE5Yzg0OTQ5MjIzYmMyMTEuNWQxNDk5NWFhODAzOWUyZDNjYmM3MDNiNTI1M2M4ZjgxYjAzYTQ4ZTNlNTY2YWE1OWI3NDI4MmViNTQ5ODdkNg
+#EXTINF:-1 tvg-chno="4" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] South Africa vs Bangladesh (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] South Africa vs Bangladesh (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f7d7/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmN2Q3OjE3OTcwMTc4NDA5NTA6Y2RubGl2ZXR2LnR2OjNiMGI1YjdkMjdjY2U4MmQuMWE1ZTY4YWQ0MzMzNjMyMzA4MjA0MjhjOGUyZDYzMWZmM2IyMmUwNGQ4ZDg2MTNkMWIyZWM0YTEyY2E2OWQ4ZA
-#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Academico Viseu vs Arouca (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Academico Viseu vs Arouca (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%201%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf58/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU4OjE3OTcwNzY3NDE0OTQ6Y2RubGl2ZXR2LnR2OjRlZTVhMDQ3MWFkNDE5ZWUuZmViNmIxNjYxZjI5ODJiNmNiNTM0YzE4OWZkYzFkMDgwODc0ZGNkODA2ODA2YTFkNGE0NTQ0NzMwMmMxMjJjOA
+#EXTINF:-1 tvg-chno="5" tvg-id="Darts.Dummy.us" tvg-name="[Darts]  (CDNLIVE)" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png" group-title="▷ Sukan 2",[Darts]  (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Action%20HD%20UK&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363fa6f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYTZmOjE3OTcwMTc4NDMyMjY6Y2RubGl2ZXR2LnR2OjAwYjBjMmI5ZmQwMzgxMjIuMjcxNjUzMDkwNjRiYmIwZjQzMjVkNzQwMTYzYjcxYjVmY2Y2ZDU3NzYwZjNjZThlNTFjYzRiNjhhOWYyZjE5NA
-#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Ajax II vs MVV (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Ajax II vs MVV (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%204%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c86c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODZjOjE3OTcwNzY3NDE3ODM6Y2RubGl2ZXR2LnR2Ojc4Yzg1NTBlZGIzODUyOTMuZjI2ZThiMTAzZGIxMGU4ODk4ODhmODE1ZTU1YTdmZmY5ZWY1YTg5MzFiODM1ZjYzNThjMTMyZjE5Yzg4ZDQzNA
+#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Football]  (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football]  (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%2B%201%20HD%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f7d2/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmN2QyOjE3OTcwMTc4NDA3NzE6Y2RubGl2ZXR2LnR2OjMxZWZhNDAzMWE3YTM3OGIuNGZmZjE4NjdkMGQ4YTUwYTAxZDY2NDBiNjMyZTIwYTMwNGNkOTZkZDM0NTQxZDQ5MGI3YjZmMmQwMjlmMjUwYQ
-#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Al Ittihad vs Al-Ahli (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Al Ittihad vs Al-Ahli (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Soccer%20Plus%20HD%20US&code=&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf22/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjIyOjE3OTcwMTc4MzgzNzM6Y2RubGl2ZXR2LnR2OmM4NDQ4NzE2YzI5ZWQ3ZmMuNjk0M2VlYWU5ZTk0YTUyYjU1MjIwZWFkMzJkNTZkNmMxMjE2OGFiNjRlOTE2NjM5OGYyOGY2ZGU4YzRkMjY3Yw
-#EXTINF:-1 tvg-chno="8" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Al Kholood vs Al Hilal (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Al Kholood vs Al Hilal (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%20FHD&code=de&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f236/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmMjM2OjE3OTcwMTc4MzYzODU6Y2RubGl2ZXR2LnR2Ojk2M2I0ZDU0ZWMwN2RhMDMuYzEwMDM0NDNhZTg0Njc4ZThhZDhiZGE3MGRkOWIwMWZkYzk3MWQ4NDRkM2JlMGY4NmMxY2MzNWRjM2VkYTI1Ng
-#EXTINF:-1 tvg-chno="9" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Almería vs Albacete (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Almería vs Albacete (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Match%20Football%203%20RU&code=ru&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363e8eb/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNlOGViOjE3OTcwMTc4NDE5MDM6Y2RubGl2ZXR2LnR2OmNhMzYzNzkxMDhhMzFkYWQuN2JiNTZmNDRhYTc5ZDM4NTZmNzFhMTcyOTEzODRkMTIwN2IzNjU4ZWU1Zjk0NDVlNjhkMDZiNzNiNmQzZmZkOA
-#EXTINF:-1 tvg-chno="10" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Antalyaspor vs Manisa BBSK (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Antalyaspor vs Manisa BBSK (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TRT%20Spor%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f5d2/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNWQyOjE3OTcwMTc4Mzc2ODY6Y2RubGl2ZXR2LnR2OmYyZTVmZmYxZGQ1YWNhYzguNTg5NDc0ZTE2MGQ2NDU3ZmFlMTNkNWUxODIwZjUwOTcxOGQzNzcxMGEwNDFiZDBmY2E2NDExYWFhMGFmZTQ2MQ
-#EXTINF:-1 tvg-chno="11" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Arbroath 󠁧󠁢󠁳󠁣󠁴󠁿 vs Partick Thistle 󠁧󠁢󠁳󠁣󠁴󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Arbroath 󠁧󠁢󠁳󠁣󠁴󠁿 vs Partick Thistle 󠁧󠁢󠁳󠁣󠁴󠁿 (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=BBC%20Scotland%20FHD%20UK&code=&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c929/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOTI5OjE3OTcwMTc4NDExMzg6Y2RubGl2ZXR2LnR2OmI2ZDdlMWRiNjAyYWU0ZDUuN2RmYTEyYjk3MmY0YmM2OThmMzc4ZDIzYmI2NWNkNzkzODJmOTI5Mzg5NDk2NjU0MDA1NzAxMmVkMDIzMWE0MQ
-#EXTINF:-1 tvg-chno="12" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Arda vs Hebar 1918 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Arda vs Hebar 1918 (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e07364119c/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMTljOjE3OTcwMTc4MzY5NDI6Y2RubGl2ZXR2LnR2OjdiNTQyYzkwN2ZmN2MxZWEuNzQ2ZjI2NjhmY2MyY2QyZDcwNTljZDg4NzVjNWQyZGJmZWQ4Y2E4MDg3ZWYxN2U1MDdkNjA0M2IzYWUxNDU3Nw
-#EXTINF:-1 tvg-chno="13" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Arka Gdynia vs Odra Opole (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Arka Gdynia vs Odra Opole (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TVP%20Sport%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f4c5/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNGM1OjE3OTcwMTc4NDEzMjM6Y2RubGl2ZXR2LnR2OmY3Yzg4ZjY1ZDM2MDc5MjMuYjVkMzRlOWE4MmY5MmYzZTJjMGI2ODMyOTE0ZTEwMWYzYjI4MTc2ODU3YjMyYjlmNjYwYmQ1MmE5ODBhOGNkOQ
-#EXTINF:-1 tvg-chno="14" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Arminia Bielefeld vs Kaiserslautern (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Arminia Bielefeld vs Kaiserslautern (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%203%20FHD%20DE&code=&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzliOjE3OTcwMTc4Mzc4NTg6Y2RubGl2ZXR2LnR2OjMwMjBhNzE5NjcxOTgwOGEuNmMzNGRkYjkwNDczNzFiM2Q0ODc2NWRhZWJkZmIzOTgyYzBkZTRiOWNmYTQxNGQyNWZhODEwMTQwMmM2OGZkOA
-#EXTINF:-1 tvg-chno="15" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Austria Lustenau vs Hartberg (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Austria Lustenau vs Hartberg (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%201%20FHD%20AT&code=at&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c800/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODAwOjE3OTcwMTc4Mzg5MDA6Y2RubGl2ZXR2LnR2OjdmZjVjZjNhYmUyYThiZGEuMDA0M2UwMjlhOWRiZWNkMjZlODEwODM4YjRkNWMxMjUwOTU3ZWE3Mjc5YWYzMmNmYjUyOTk3NmQ4ODBjMWQ2OQ
-#EXTINF:-1 tvg-chno="16" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Auxerre vs Toulouse (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Auxerre vs Toulouse (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20HD%20US&code=us&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceea/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWVhOjE3OTcwMTc4NDIwOTM6Y2RubGl2ZXR2LnR2OmY5MGZhYTUzZmQ5NTQ4N2QuYTVlZTNhNWMzNTE5OTBmNjA0ZDUyYzQxZTk4YTgzMDYyMjljZDExZGYyNGQxOTJhYWYzYzJiOGIxYThmZDk4MQ
-#EXTINF:-1 tvg-chno="17" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Bayern vs Nürnberg (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Bayern vs Nürnberg (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%201%20FHD%20DE&code=de&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9b1/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWIxOjE3OTcwMTc4MzgxOTY6Y2RubGl2ZXR2LnR2OjA1ZmUzM2FjMWM5ZjY5ZWIuNjA2YjJiMGE5NGNjMjM4YTFhNDhkYTg3MjI3NGE4MDQyOTM1ZjQ0NjdjZDIxOWRkNTFjNDViNzA0MDIxYzc4Mg
-#EXTINF:-1 tvg-chno="18" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Bolton Wanderers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Wrexham 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Bolton Wanderers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Wrexham 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Premier%20League%20FHD%20DE&code=de&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c7c9/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjN2M5OjE3OTcwMTc4NDMwMjk6Y2RubGl2ZXR2LnR2OjhjZjFjN2Y5YTFiY2U4NjAuMzY0ZjM3MzRlZTViMjZhZGRkOGI0YmFjNDk2YjFjNzhjNWNlN2ZlZGE2NGJkZDc5MzVlNTA2ODJiMWYwZjcxMA
-#EXTINF:-1 tvg-chno="19" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Boulogne vs Rodez (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Boulogne vs Rodez (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%206%20HD%20FR&code=fr&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363feff/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZWZmOjE3OTcwMTc4MzkzMDk6Y2RubGl2ZXR2LnR2OjdmZGFkZDQxOWI2ZjI4OWEuYWI1NTdlYmY4MWQ1OTYyNTYxY2ZiYWIzM2QwMjBiMjUwZDQ4YTRmMzA5NTQyOGUwYjk0MTgwNzkyOTM3YzQ1Mw
-#EXTINF:-1 tvg-chno="20" tvg-id="Soccer.Dummy.us" tvg-name="[Football] CS Dinamo București vs Cetatea Suceava (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] CS Dinamo București vs Cetatea Suceava (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363fd77/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZDc3OjE3OTcwMTc4MzY1Njk6Y2RubGl2ZXR2LnR2OmY4N2M0MDQwMWE0YTY0ZmEuMzczZTNkYzkyODE2YTZhZDczMTU1OTBkZjQwZmNiOThjYjMyY2NhMTRiN2NlNGM2MzgxOWIyMmQyMmZhOTc4Ng
-#EXTINF:-1 tvg-chno="21" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Doxa vs Ethnikos Achna (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Doxa vs Ethnikos Achna (CDNLIVE)
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff11/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjExOjE3OTcwNzY3MzE1OTc6Y2RubGl2ZXR2LnR2OjMwNjc0NTU0NTBjMDAyZWIuMTAxYWYyZjk3ZGY2NjJkMjhhZGZjN2I1MmYzZmViNTMzZDFlY2E2ZmMwMjJkMDVlY2M5MGUzOWU4NzAwZDcyZg
+#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[Football] ASIL Lysi vs Polemidion (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] ASIL Lysi vs Polemidion (CDNLIVE)
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%201%20HD%20CY&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e0736412c8/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMmM4OjE3OTcwMTc4MzcxMzA6Y2RubGl2ZXR2LnR2OjY1YTU2YzlmY2NiMmIzMGYuZDdkNmQ3YjNiNDAyNTBkNTk4ZDIwNTgwNTgxNGExOTUzMzU0NTZhMTg4NDAxNmM1MjZjZjMzZTc0OGVjYmJmNw
-#EXTINF:-1 tvg-chno="22" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Elche vs Sevilla (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Elche vs Sevilla (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20Deportes%20US&code=&user=cdnlivetv&plan=free
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e0736412c8/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMmM4OjE3OTcwNzY3MTY2ODY6Y2RubGl2ZXR2LnR2OmI5OGZkMmYwYmI0ZjQwN2IuOTk5NWEyOTI2N2U1ZGJjZGI5ZTI5NDE4YWRmNmUzZTg3NTIzMzI3NjY3YTVmNmNjM2VmMjIzODA5M2ZmNGUzZQ
+#EXTINF:-1 tvg-chno="8" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Al Nassr vs Al Shabab (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Al Nassr vs Al Shabab (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Soccer%20Plus%20HD%20US&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d2cb/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkMmNiOjE3OTcwMTc4NDI4NTM6Y2RubGl2ZXR2LnR2OjMzZjYxZWEwZjViYTk3NzguMTIzNjZiNmVjNjE3MjgxMGI0Zjc1ZWY4YWZhMTJjOTM1MjAwYzhkY2I0MmM3YjI0OTEzMmM2ZTc3YTEwYTNiNQ
-#EXTINF:-1 tvg-chno="23" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Everton W 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal W 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Everton W 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal W 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Premier%20League%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf22/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjIyOjE3OTcwNzY3Mjk0NDE6Y2RubGl2ZXR2LnR2OmE0M2RkNmU3MGFhYzhmZDkuMmQ0YzA4MGEyNzYwMjA5NjU2MWMzYmMzNThjM2Q4NDI5MjEwYTdkOTNkNjMyNzg2NjMwYzYzNzgzZjNiMzEzNA
+#EXTINF:-1 tvg-chno="9" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Al Salmiyah vs Al Qadsia (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Al Salmiyah vs Al Qadsia (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=KTV%20Sport&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c888/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODg4OjE3OTcwMTc4NDAyNDU6Y2RubGl2ZXR2LnR2OmEyZjljMTQ4NmIwODBiZmMuMGM0YTljNzg2MTc1MzI2MjNjZDJmYzg5M2Q1ZTgzOGRmNDNjZWRiMjY3OTE3M2UyMDUwOTA2YWNmMTYyYjRhMw
-#EXTINF:-1 tvg-chno="24" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Guingamp vs Dijon (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Guingamp vs Dijon (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%204%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363e6f5/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNlNmY1OjE3OTcwNzY3Mjc5MjM6Y2RubGl2ZXR2LnR2OmJiNzlkYzljNGVlNWIzYmEuOGM3YWJkZjhjZWJjZGE5MGU1ODUxMzYxMWEyNDY4MDUyMWVmMDYwNWI5MTBlNDMxODVkMTExMjI5MDU1NWI0Mw
+#EXTINF:-1 tvg-chno="10" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Al Shabab vs Al Arabi (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Al Shabab vs Al Arabi (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=KTV%20Sport&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363fef5/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZWY1OjE3OTcwMTc4Mzk0ODc6Y2RubGl2ZXR2LnR2OjdmNjI1OTdlNmZmOTQ1OWYuNWMwNDY1NTVmZWNkNDhkYzdiMTU5ZDY2MmMyNzY2YTY3YmY1MGZiMTA1ZDQyYjM0NGFmNGZhYWEwM2I5NTc3ZQ
-#EXTINF:-1 tvg-chno="25" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Hamburger SV vs Schalke 04 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Hamburger SV vs Schalke 04 (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%201%20HD%20DE&code=&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9bb/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWJiOjE3OTcwMTc4NDE0OTI6Y2RubGl2ZXR2LnR2Ojc4ZjEzNTg4YmU0MjEyMjUuZWE0NzQ2YTI3ODhkN2RlZmE5YmViMmQ3ZDQxZmEyYjM0NTFhNzY3NTVhYzliNjQ4MGM0NDc5YTdiZWU1NmE4Nw
-#EXTINF:-1 tvg-chno="26" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Hapoel Kfar Saba vs Hapoel Rishon LeZion (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Hapoel Kfar Saba vs Hapoel Rishon LeZion (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%205%20HD%20IL&code=il&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e07364135a/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMzVhOjE3OTcwMTc4MzYyMDQ6Y2RubGl2ZXR2LnR2OmE5NGQzNDFlNzhjMDU3ZjAuMjdhYzJjYTg0ZTNjNWUwOWFkNzk2NjU5MTM1YTMyNDI1NTYwMzU3ZWE0YzUxOTMxNmFiZDRiZTM1ZGRkZDA0Nw
-#EXTINF:-1 tvg-chno="27" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Heracles vs Volendam (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Heracles vs Volendam (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%203%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f7d5/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmN2Q1OjE3OTcwMTc4NDA1OTQ6Y2RubGl2ZXR2LnR2OmJiNmU5NjBkNDY3M2E0NDUuZjE4Y2ZiYTJjY2E3ZmU3ODVhZTljMGE5MGVlZDE3ZGRmOGQ2ZmIxNWI0ZGM2MTk0MWIzNzIzNzFlY2ZiNjJjNw
-#EXTINF:-1 tvg-chno="28" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Kawkab Marrakech vs Moghreb Tétouan (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Kawkab Marrakech vs Moghreb Tétouan (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Arryadia%20HD&code=&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363e7b4/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNlN2I0OjE3OTcwMTc4Mzg1NDg6Y2RubGl2ZXR2LnR2OmNkMTBiYzZkODU5OTdmMGQuNmFjYjE4NWFjOTMzY2Y1YzUzYzNlOGMyNmVkMTM4NTc0MTA1OTI3MzQ5NGI5M2JlMmQ5YzgxZWI4MzMwYjg5Ng
-#EXTINF:-1 tvg-chno="29" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Laval vs Dunkerque (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Laval vs Dunkerque (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%208%20HD%20FR&code=fr&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff05/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjA1OjE3OTcwMTc4Mzk2ODM6Y2RubGl2ZXR2LnR2Ojc2NmFmMjZhNzc1YWU4NzAuY2U2ZjFiMzFiMjAwMDRkZTFmMjI1MTkwNzIyZDRkMGE3MGQ1NGVlOTg1NGY3YWJlNmM5ZDU5YmRkM2Y3ZDJkZQ
-#EXTINF:-1 tvg-chno="30" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Legia Warszawa vs Pogoń Szczecin (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Legia Warszawa vs Pogoń Szczecin (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%203%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f415/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNDE1OjE3OTcwMTc4NDE2OTE6Y2RubGl2ZXR2LnR2OjdmNGI1ZTEyMTIzODVlNDcuZjQ4YjRiNGI0NDY1MzA1NTQ5NGUxN2U2MzdiMjk3NWM4MTMxNjBhOWQ0NTYxNzg1Yzc3ZGJmMDhmMjA5ZDM4MQ
-#EXTINF:-1 tvg-chno="31" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Magdeburg vs Nürnberg (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Magdeburg vs Nürnberg (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%204%20FHD%20DE&code=&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79d/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzlkOjE3OTcwMTc4MzgwMjc6Y2RubGl2ZXR2LnR2OjM3MTQwNTc1YjY1ZjU3NGYuMzM4ZmE1ZmRmMzdkMWZhODg5NDBkMDc0NWM3NzE4NGY3YjNkNDRhZmI3NTA1OTQxMjcyZGRlYjU2YTUyYjk2OQ
-#EXTINF:-1 tvg-chno="32" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Marshall vs Cornell (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Marshall vs Cornell (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20U%20FHD%20US&code=us&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceff/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWZmOjE3OTcwMTc4NDM2MTA6Y2RubGl2ZXR2LnR2Ojk0NTBmODU4YWQwZjFkY2QuMjdmMGI2Y2EwZTgzY2Q2MzIwZWExZGQ1OTdkYzkwM2U3YmZmZDFhNjk3NmZiOWNjMTExNjJlNWJiZTY3N2NiNg
-#EXTINF:-1 tvg-chno="33" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Nancy vs Clermont (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Nancy vs Clermont (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%205%20HD%20FR&code=fr&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363fef9/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZWY5OjE3OTcwMTc4Mzk4NjM6Y2RubGl2ZXR2LnR2OmE1MDA2MmM2NDgyMDFlZDMuY2IyMDBlYWM5ZDBhM2YyZDljN2Q2NDdjYTI3ZGU2YmM1NzE5MjYxZmIxOTcxZmMwMWU2MDdkYTJhZDc2NTAyNA
-#EXTINF:-1 tvg-chno="34" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Nantes vs Annecy (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Nantes vs Annecy (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%207%20HD%20FR&code=fr&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff02/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjAyOjE3OTcwMTc4NDAwNTc6Y2RubGl2ZXR2LnR2OmMyNzc5ODRkODkyM2I0NmYuNzM5NDE0N2JkOGNkYmFjMzE2NWE1Y2U4NDBlZWVmYzE0ZmEzODFmY2MwNThkYzFlOTQ0NzcyMmNlZmE4N2NlZA
-#EXTINF:-1 tvg-chno="35" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Paris FC W vs Olympique Marseille W (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Paris FC W vs Olympique Marseille W (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Foot%20HD%20FR&code=fr&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363feac/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZWFjOjE3OTcwMTc4NDI0OTQ6Y2RubGl2ZXR2LnR2OmQyMjg0ZmVjYzg1NGZiMTQuMTgyNzQ0MjhmMTc2ZWYxYmEwMjY2NmUwOTRkOThiNWU2M2IwNjBjODUwNTYxYzllMDk4NzI0ZjEzMGExZDhiMQ
-#EXTINF:-1 tvg-chno="36" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Torreense vs Rio Ave (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Torreense vs Rio Ave (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2011%20PT&code=pt&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363faa0/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYWEwOjE3OTcwMTc4NDM0MjM6Y2RubGl2ZXR2LnR2OjMzYzhmNTlmYTExOTViOWEuNWJkNThhYmRiNzhlNzVkMjc2ZTVlMGIxY2MzOGI3YTZkZWRjZmJjMGM1NWRjYTk5YzVlNGZjYWM5NjIyZGQ4Ng
-#EXTINF:-1 tvg-chno="37" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Tottenham Hotspur W 󠁧󠁢󠁥󠁮󠁧󠁿 vs Charlton Athletic W 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Tottenham Hotspur W 󠁧󠁢󠁥󠁮󠁧󠁿 vs Charlton Athletic W 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Mix%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c873/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODczOjE3OTcwMTc4NDA0MTM6Y2RubGl2ZXR2LnR2OmE5YTIwZWY4MTA0YmY4YzUuZDM0ZTQ1ZDZlOWFjZmU2Zjc2NjBhMjhmNDA4MDgwYmExOThlYzZlYzRkNDEyNzNjOTBkNWJkMDhjOGY3NDQwZg
-#EXTINF:-1 tvg-chno="38" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Udinese vs Frosinone (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Udinese vs Frosinone (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%202%20FHD%20DE&code=de&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9b4/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWI0OjE3OTcwMTc4NDIyNzE6Y2RubGl2ZXR2LnR2OmYzMmM5NDUyNzE5ODkyOTcuMmIzZmYxNjgwZGZmZDk4M2Q5YjYxODgwZDljMDVhYTQ2N2E2ZDI2NmEwYmU1MmU1MWNkMzA2NzAwYzhlNzQ4Nw
-#EXTINF:-1 tvg-chno="39" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Universitatea Cluj vs CFR Cluj (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Universitatea Cluj vs CFR Cluj (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363fd77/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZDc3OjE3OTcwMTc4Mzg3MzE6Y2RubGl2ZXR2LnR2OjgyNGQwNWFhMzIzZGI5YTcuMzI4NTMxMDkwNDk4OTJjN2Y4ODMzYzNjN2ZjMDE0MWIyN2RlMDFjNjlhOGVhNmY5YTNkODQ4OWRkYmUzYWViYg
-#EXTINF:-1 tvg-chno="40" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Widad Témara vs FUS Rabat (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Widad Témara vs FUS Rabat (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Arryadia%20HD&code=&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363e7b4/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNlN2I0OjE3OTcwMTc4NDI2ODQ6Y2RubGl2ZXR2LnR2OjczMzNhOWI0N2UyOTg0MmEuY2QzMjM4M2ZjYTQxMzg0MjdmZjY4ODk1MDkyZTQ1MWM4ZTZhZjNiZDFmOTY0YjAwMGY3ZjFiNjMxYjBkYjc1NA
-#EXTINF:-1 tvg-chno="41" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Wisła Płock vs Raków Częstochowa (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Wisła Płock vs Raków Częstochowa (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%203%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f415/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNDE1OjE3OTcwMTc4MzczMDk6Y2RubGl2ZXR2LnR2OjI4NzRiOGRhYWVkOTAyYTcuM2Q3M2U3NDMyNDdmNDQyNWUyYjNjYzQwOGMxMDJhZjkwZWJiMjRjMjIyNDMwMzJhN2JiOGI3ZjEwODczZWM4OQ
-#EXTINF:-1 tvg-chno="42" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Çorum Belediyespor vs Amed SK (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Çorum Belediyespor vs Amed SK (CDNLIVE)
+https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363e6f5/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNlNmY1OjE3OTcwNzY3MjA0NjU6Y2RubGl2ZXR2LnR2OjgxYjhkZTczZDMwNGM2ZjYuYTgyNWZlOWFiMzA0NWViNjZhNmY3YTQ4MjdhN2RjMmMwZWJjY2NlYzU3OWYyODkwMTg0NThjZDhkMTljMTdjZA
+#EXTINF:-1 tvg-chno="11" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Alanyaspor vs Samsunspor (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Alanyaspor vs Samsunspor (CDNLIVE)
 #EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f588/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNTg4OjE3OTcwMTc4Mzc0OTg6Y2RubGl2ZXR2LnR2OjNkYmFmZGNjMDgxNmE5YTUuNmU4NzRiY2RlZDRjMmE5ODhmZTMwZDJjZDEzY2EzNzg5M2QzOGRiMzk4Y2I1ZTA5MzgzYjQxNjk0NzA5YzQ5Mg
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f588/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNTg4OjE3OTcwNzY3MTcxNTE6Y2RubGl2ZXR2LnR2Ojc0Y2FhNGYxNTY1NWM4OTUuZTI3NzE4ZGU4NDRiYzY5ZmVkZmU1OTk0M2MyYmRkNzE1MWMwNTdkZGMyMjk3Y2QxMzgwNTBjOWQwNmM2NzAyMQ
+#EXTINF:-1 tvg-chno="12" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Amiens SC vs Paris 13 Atletico (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Amiens SC vs Paris 13 Atletico (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%2B%205%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff1c/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjFjOjE3OTcwNzY3MTg0MDY6Y2RubGl2ZXR2LnR2OjQzZWViMGU2ZTU2MzJjYWQuZTRhYjhkYzJhNTc4MTU5MjFjMjJmZDQ1Njk1ODIxYTIyOWNkNTFhMTkzMzhhYjRhODI0ZTFhMDgwYTgwMGYxZQ
+#EXTINF:-1 tvg-chno="13" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Angers SCO vs Strasbourg (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Angers SCO vs Strasbourg (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%2B%204%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff1a/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjFhOjE3OTcwNzY3MzIyMTk6Y2RubGl2ZXR2LnR2OjJkYjJlZmRkMTAzNzYzYzUuNGE3MDg3ZmFhYjA4ZGMwYTVjZTAzNzQyNGMxMzMxNDA4NjFhN2U3OTM2ODMwOGJhYmRmZDI0MzliYmFlOTUzNw
+#EXTINF:-1 tvg-chno="14" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Asteras Tripolis II vs Marko (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Asteras Tripolis II vs Marko (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=ERT%202%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e07364127d/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMjdkOjE3OTcwNzY3MTY5OTY6Y2RubGl2ZXR2LnR2OjJmOTMwNGRiNDExZTFmNTEuZTg5ODFjMjRkMjk1ZTBjNjlmY2NmYTY3N2QwMTM3MjQ5ZWUxZWUwYmU4NzY5ZTQwNzViN2ViZGQ0OWM5YWViYQ
+#EXTINF:-1 tvg-chno="15" tvg-id="Soccer.Dummy.us" tvg-name="[Football] BB Erzurumspor vs Kasımpaşa (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] BB Erzurumspor vs Kasımpaşa (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f588/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNTg4OjE3OTcwNzY3MTM1MjE6Y2RubGl2ZXR2LnR2Ojg3MjBiYTdmZWNkN2Q1OTkuYTRjMzRkZjcwMzUzMTYyMGZkOWU3NjcxYmZiYWQ3MmVhODFjZGQ5MDBkYTc5ZDVmN2IzOTUwYWM2YzI0N2IwYg
+#EXTINF:-1 tvg-chno="16" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Barnet 󠁧󠁢󠁥󠁮󠁧󠁿 vs Northampton Town 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Barnet 󠁧󠁢󠁥󠁮󠁧󠁿 vs Northampton Town 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjUyNzM6Y2RubGl2ZXR2LnR2OjcxNThhY2NkNWFhNWRlN2EuMjcxMzdiMTNkZjAzZWE5ZWRmZDIwMWIyNWIxMmJjYTFjYTZlOTlkMmU1ZTMwMDZmZmVhYjA0NzhhYjNlOGNjMA
+#EXTINF:-1 tvg-chno="17" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Bastia vs Valencienne (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Bastia vs Valencienne (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%2B%204%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff1a/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjFhOjE3OTcwNzY3MTg1NzM6Y2RubGl2ZXR2LnR2OjI3ZWYzZDA1Njg3NzJmMzQuYTZhNmU1YjZlYjY5ZWNiOTFkMTFmNDQ2OGU2ZGY5ZWNlMTBiMWI1Yzk3OTI1Yjc4MWI1ZDMxMWUxZjc0NTI4Nw
+#EXTINF:-1 tvg-chno="18" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Blackburn Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Derby County 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Blackburn Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Derby County 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjIzNzY6Y2RubGl2ZXR2LnR2OjNlN2Y3YzlmMGEwZTdlN2EuODYwMzg2ZDA3MGIyN2JhYzcyNGU2Y2IwOGUyODI2OGMzYzExZGU1MWJlMmFiMjhiNzlkOTgxMTZjMGE2YjZhMw
+#EXTINF:-1 tvg-chno="19" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Bnei Sakhnin vs Maccabi Netanya (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Bnei Sakhnin vs Maccabi Netanya (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%204%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641357/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMzU3OjE3OTcwNzY3MTc0NzQ6Y2RubGl2ZXR2LnR2OjliMDNiNjNjYzgyYzgzZGMuYzc3NGE3MTA4NjFiZTc5MWY2MjQwZDk0ZTllMDM1ZDc5MTMzMWJlNGNhMDVkYWU3NmM0MzI2Yzg3MTAyMTE3ZA
+#EXTINF:-1 tvg-chno="20" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Bodrum FK vs 76 Igdir Belediyespor (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Bodrum FK vs 76 Igdir Belediyespor (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TRT%20Spor%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f5d2/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNWQyOjE3OTcwNzY3MjcxNTY6Y2RubGl2ZXR2LnR2OmY1NzgzMzdhZWY0Yzg3YTguYTkyYzJlNTE1YWJmM2M4YThhNWVmMTExMGEzNWI2YmMwNThiN2I4YTUwMjBhMzVlNGZkODJmYzU1Mzk2NGZjNQ
+#EXTINF:-1 tvg-chno="21" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Borussia Dortmund vs Augsburg (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Borussia Dortmund vs Augsburg (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Bundesliga%3A%20Borussia%20Dortmund%20vs%20Augsburg%20%40%20Dec%2012%209%3A00%20AM%20%3ANbc%20Sports%20%2007&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add8cd42d4a99e07393feb8/playlist.m3u8?token=NmFkZDhjZDQyZDRhOTllMDczOTNmZWI4OjE3OTcwNzY3MjE1MTA6Y2RubGl2ZXR2LnR2OjdkYmFmOGVmMTdhNDAxYTEuZGZjNGVkZTM0NmYzMTQ0OTBjOTMwN2JmMGU0MTU1YzY1OTgzMTAxMjk0YTdiNTMyYWNjODg1YzgwZmY3NjRkOQ
+#EXTINF:-1 tvg-chno="22" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Borussia M'gladbach vs Eintracht Frankfurt (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Borussia M'gladbach vs Eintracht Frankfurt (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%201%20HD%20DE&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9bb/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWJiOjE3OTcwNzY3MjkwMDY6Y2RubGl2ZXR2LnR2OmZlMDZiZjU4ZDIxMDg2NWEuNjI5NjFiZTU3MjI0ZjYwNjMxOTA1ZjdkMTkzYzI2ZjQ1OGUyOWI0MDM3NTYxMjA3NWZjYjY1NGVkNjNmNzdiOQ
+#EXTINF:-1 tvg-chno="23" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Bradford City 󠁧󠁢󠁥󠁮󠁧󠁿 vs AFC Wimbledon 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Bradford City 󠁧󠁢󠁥󠁮󠁧󠁿 vs AFC Wimbledon 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjI2Njk6Y2RubGl2ZXR2LnR2OjA5ZWJkYWExZjJmMWNiZmQuYTFmNjU4NTM1NjhiOGY3NGJiMTYwMDNlMzUwZjkxYzdjOGU3NmNhNWZkNzQ2ODJiNDAzNjE0OWNiMDBiNDZmOA
+#EXTINF:-1 tvg-chno="24" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Brest vs Troye (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Brest vs Troye (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%2B%205%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff1c/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjFjOjE3OTcwNzY3MzE3NTI6Y2RubGl2ZXR2LnR2OmY4YWI1MmI3NDMyNDk0MjYuN2Y3YzVmMzYxNTVlYzdlYTI1MzBiNjk2MTMxZWI3ZWI3MTZhMDlhZGU1MDMyYmRjOTliOTkxYjAxN2UwMzk2ZA
+#EXTINF:-1 tvg-chno="25" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Bristol Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Accrington Stanley 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Bristol Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Accrington Stanley 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjM5Njk6Y2RubGl2ZXR2LnR2OmM3YTQ4OTU3ZDZmMmJlMzkuODdmODQ2NjU2Y2QwYmRhOTRlNTdjZmIxOWUxM2EyMDM3OGYyYzVlMmVkMDgxZGYzOTMxMWE4OWQ3NjVhMmUyNg
+#EXTINF:-1 tvg-chno="26" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Brøndby vs Nykøbing (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Brøndby vs Nykøbing (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sport%20News%20HD%20DK&code=dk&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c447/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNDQ3OjE3OTcwNzY3MjU4OTE6Y2RubGl2ZXR2LnR2OmM4MmNkNjU1N2I3YmJhNmMuM2ZjODE5NjY4NDlmZjg5Yjg2ZGU5OGE4MWU5NDE4YTEyNDgyZjMzZGY5NmZhMGExYWMwYzFiYjM2MzYwOGQ3Yw
+#EXTINF:-1 tvg-chno="27" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Burton Albion 󠁧󠁢󠁥󠁮󠁧󠁿 vs Reading 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Burton Albion 󠁧󠁢󠁥󠁮󠁧󠁿 vs Reading 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MTU2MzM6Y2RubGl2ZXR2LnR2OmJhYTliZmQ1N2JlN2ZlMDMuZTBmOTZmODkwNTQ0MjhjN2EzYjhjNTAxM2ZiNmU1ZDZmNzQ4N2M4MDE1NGZmZDQ5Njk1ZmJjYTkxNWViZjM1NQ
+#EXTINF:-1 tvg-chno="28" tvg-id="Soccer.Dummy.us" tvg-name="[Football] CR Belouizdad vs Red Arrow (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] CR Belouizdad vs Red Arrow (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%208%20FHD&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363df21/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNkZjIxOjE3OTcwNzY3MzA4MjM6Y2RubGl2ZXR2LnR2OjhjNzE3MDIwMDQ2YjQxMTMuYTU2ODMxYmM1NTE2OTQ0NWQ4MjQ0ZGUzNTg1OWU3MWM1YmQwZGJhY2IxMjMxZGQ0NTY2ZmNjOTQxNmYxYjlmYQ
+#EXTINF:-1 tvg-chno="29" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Cagliari vs Venezia (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Cagliari vs Venezia (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%202%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363fa72/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYTcyOjE3OTcwNzY3MTk4NTU6Y2RubGl2ZXR2LnR2OjY4ZGNmNmIzMzljYzFlNjguZmI4Njk3OGQxNzg3MmZlMmRiNzRjZDVhNDhlYjgyM2FlNjkxZDNmMDc5YjU5ZTMxZTJjOTUzNmJhOWVlMGZjOA
+#EXTINF:-1 tvg-chno="30" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Canberra United W vs Wellington Phoenix W (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Canberra United W vs Wellington Phoenix W (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%203%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODk3OjE3OTcwNzY3MTI3Njg6Y2RubGl2ZXR2LnR2OjhlZjEyMzU1OTg3NmVkMWQuODdkOWIyZmE3NGYwMTVmMWFmYjhhYjMxMDY5NTJlNmE5MTgwNmRhNmU4OTIxMzJkNWUzMjRhMjNkYzk2NTMxOQ
+#EXTINF:-1 tvg-chno="31" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Cannes vs Bourg en Bresse (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Cannes vs Bourg en Bresse (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%2B%206%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff1e/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjFlOjE3OTcwNzY3MTg3MzM6Y2RubGl2ZXR2LnR2OjVmNmUzNDY4ODI3ZDcxYzEuYTQ4OTk5ZTM1ZDliYzA0MjA3YmVjNDk4OGIwNDQzN2RjMjVmZDg5YTVkNTBiOTA0MGU1MWMyZWE0MTRjYjg2Yg
+#EXTINF:-1 tvg-chno="32" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Cardiff City 󠁧󠁢󠁷󠁬󠁳󠁿 vs Southampton 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Cardiff City 󠁧󠁢󠁷󠁬󠁳󠁿 vs Southampton 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjI1MjQ6Y2RubGl2ZXR2LnR2OmQ5ZjNjZDZjNTUxNTY4OGEuZWQ5MGJhMGI4ZjAwNGU4Nzc4MDg4ZjU4YTYxODllOTBhNjJhYTRjYWI5ODRhMWZiM2Y1Y2MyODFlMDI4NjdiYg
+#EXTINF:-1 tvg-chno="33" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Central Coast Mariners vs Brisbane Roar (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Central Coast Mariners vs Brisbane Roar (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%202%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODkyOjE3OTcwNzY3MTI5MTM6Y2RubGl2ZXR2LnR2OjNiNzdmMzE1YTYxMDRmOGUuZGNmYTgzZGI4NGNmYjM3MDViMTI2MzE5NDA5NGQyODEzZWQ4YzdhNzk0YjgyYTVjMzNlZWI1NzcwMmFhY2EwNA
+#EXTINF:-1 tvg-chno="34" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Charlton Athletic 󠁧󠁢󠁥󠁮󠁧󠁿 vs Swansea City 󠁧󠁢󠁷󠁬󠁳󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Charlton Athletic 󠁧󠁢󠁥󠁮󠁧󠁿 vs Swansea City 󠁧󠁢󠁷󠁬󠁳󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjIwODc6Y2RubGl2ZXR2LnR2OjM0ODFjMjI3MjVhZmIxOTcuYTUzZWU5OWFiNjYwYzg2ZTJiMDQxOWJlZWY4NTdkMGRkN2I5MDFjM2UxMzliYWM0OTg3YWI1OGI5NzQ0YzU3ZQ
+#EXTINF:-1 tvg-chno="35" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Chelsea FC W 󠁧󠁢󠁥󠁮󠁧󠁿 vs London City Lionesses W 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Chelsea FC W 󠁧󠁢󠁥󠁮󠁧󠁿 vs London City Lionesses W 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=BBC%20One%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8ca/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGNhOjE3OTcwNzY3MTY4MzA6Y2RubGl2ZXR2LnR2OmY2OWNkZWUwODEzYTFkZGEuMTMzYjliZjU5NzY5YmMzNzIwNzcwYTEzYWU3NzAwYjYxMzYzMzkzNTkwYTQ3ZDc1ODY1MWRmZjAxNjNlZjEzZA
+#EXTINF:-1 tvg-chno="36" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Cheltenham Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Crewe Alexandra 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Cheltenham Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Crewe Alexandra 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjUxMzA6Y2RubGl2ZXR2LnR2Ojc4YTM1ODM2NTgzNDJmMWYuN2JjNjc0N2M0MTI5YTI1ZjA4ZTcxYjdiYWI3NzIyY2VlNDA1NjRjZWY0NTAwMDE1MWZiZDQ5NGQ0NzBkZTM5YQ
+#EXTINF:-1 tvg-chno="37" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Cherno More vs Lokomotiv Plovdi (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Cherno More vs Lokomotiv Plovdi (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%204%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e0736411e0/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMWUwOjE3OTcwNzY3MjA2MjQ6Y2RubGl2ZXR2LnR2OmU3ODUwYzVkNzY1NzlhMjIuZjA5NDM0MDJjOGM4ZDcwYzg3ZjYwYmNhN2M4YzA0ZDcyMTgyZTM4ZDBlNjgzZWUyMmVkZDZiNGQ2YWNmYzFjOA
+#EXTINF:-1 tvg-chno="38" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Chesterfield 󠁧󠁢󠁥󠁮󠁧󠁿 vs Grimsby Town 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Chesterfield 󠁧󠁢󠁥󠁮󠁧󠁿 vs Grimsby Town 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MTU5MjU6Y2RubGl2ZXR2LnR2OjNmMjZhMTVkOTMwZDMyYTUuNDk0YjJhZDEzZDQ5ZjgzNjU3OTNlYjIxMzM0NmI2OTY1ZjdmMTZkY2E0YTE4ODVhMGQwNzE1YzMwZDkzYTBkYw
+#EXTINF:-1 tvg-chno="39" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Como vs Bologna (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Como vs Bologna (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Serie%20A%3A%20Como%20vs%20Bologna%20%40%20Dec%2012%202%3A30%20PM%20%3ANbc%20Sports%20%2011&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add8cd42d4a99e07393febc/playlist.m3u8?token=NmFkZDhjZDQyZDRhOTllMDczOTNmZWJjOjE3OTcwNzY3MzI1NzQ6Y2RubGl2ZXR2LnR2OmNmZjdiZDQ4NDhkNjY5MjkuYzk0ZTM2ZmUzMmI5Yjc3MzI5NDZkYjM1ZmQ5MGYzMjBlNjZiNTkwNjRjM2QyNDQ0OGYyMzY3NmMwNWE3ZDhjNQ
+#EXTINF:-1 tvg-chno="40" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Corvinul Hunedoara vs Botoşani (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Corvinul Hunedoara vs Botoşani (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363fd7d/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZDdkOjE3OTcwNzY3MjYwNTI6Y2RubGl2ZXR2LnR2OjRmNjZlNGY1ZWY0NTg5M2YuNDQxYjg2MGUzYmM5NTI0ZmMxM2VkZTVlYWZiZThkNTM2OTg2MzM0ZDliYmZkMWFhYzQ4ZDlmM2FhYWU2ODQxMQ
+#EXTINF:-1 tvg-chno="41" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Crawley Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Newport County 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Crawley Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Newport County 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjQ5ODU6Y2RubGl2ZXR2LnR2OjE1NGJjMWIxODBhMDllMjguZmM0Y2JjZWQ4ZGJhNTExY2NjMWI4NjViOTgyNTBhZjEzMmZiZmZhYmVjMTZhY2E2NWVhYzBjZDUwYWJlMjJjNA
+#EXTINF:-1 tvg-chno="42" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Csikszereda vs Farul Constanța (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Csikszereda vs Farul Constanța (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363fd7d/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZDdkOjE3OTcwNzY3MTY1MjA6Y2RubGl2ZXR2LnR2OmIxZjdmZGI0ZmVkMzczMWQuZWUyMTM4YjhjNzczYWVlNTVlZGM2YzRmNjBlN2NlYzMwMTA1MThiNGIzZmQyN2ZhNGFmMTdmM2EyZmJhNjRiNg
+#EXTINF:-1 tvg-chno="43" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Doncaster Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Bromley 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Doncaster Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Bromley 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjI4MTM6Y2RubGl2ZXR2LnR2OmZkYTQzNjc0MTUwOGVmOTMuZWU5MzA3YzE1OGFkY2RhMDgyODUwNjY2Zjc3NjYxZWI2ZDc0ZDU1OTBiMDJlMmQ3M2YyMWMyNDJlZTEwMzAwMA
+#EXTINF:-1 tvg-chno="44" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Dunav 2010 vs Lokomotiv Sofia 1929 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Dunav 2010 vs Lokomotiv Sofia 1929 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%204%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e0736411e0/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMWUwOjE3OTcwNzY3MTQ0NTI6Y2RubGl2ZXR2LnR2OmYxZWY5NTIxMDMwM2Y5NmEuYjQyZmU5YzEwZDg3NTQwNmViZGI0MWZhMTAwZTYzNzM0MGFhOTFhNmZjMTlkMTgzNzQ4YmRjNGNjNjBmYjNhNg
+#EXTINF:-1 tvg-chno="45" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Dynamo Dresden vs Energie Cottbu (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Dynamo Dresden vs Energie Cottbu (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%202%20FHD%20DE&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9bd/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWJkOjE3OTcwNzY3MzExMjE6Y2RubGl2ZXR2LnR2OmUzNDJiNGNiZWMwMTNmNDAuZGQ4M2M4YzFkNDgwNGQ3NjExMzliM2JlNjcwMmY0MDQyNzcxNjA3NjM2OTIzNDU4MzQ5OWU3MTEyMDgxNjg3Yg
+#EXTINF:-1 tvg-chno="46" tvg-id="Soccer.Dummy.us" tvg-name="[Football] East Kilbride 󠁧󠁢󠁳󠁣󠁴󠁿 vs East Fife 󠁧󠁢󠁳󠁣󠁴󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] East Kilbride 󠁧󠁢󠁳󠁣󠁴󠁿 vs East Fife 󠁧󠁢󠁳󠁣󠁴󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=BBC%20Alba%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c92b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOTJiOjE3OTcwNzY3MjkxNDk6Y2RubGl2ZXR2LnR2OmM2MTYxNjRmYjcyNTNmOTQuMGExMDQwOTdhNDlmODhhNjUzY2ZjNTc3MDdhNWE5OGU4MDc1MTZjYjAzNWY3MWE2NGJlZTNjMWY2NzkxYzEwNw
+#EXTINF:-1 tvg-chno="47" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Eintracht Braunschweig vs Karlsruher SC (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Eintracht Braunschweig vs Karlsruher SC (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%205%20FHD%20DE&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzlmOjE3OTcwNzY3MTQ1OTU6Y2RubGl2ZXR2LnR2OjkwOTMzZWIxNjM3ZTkwZmUuNzUxMWFjMWY0Y2IwODBlZWNlNzNhZWJiZTRmODJjMDVjNDhiMGQ1MTcwNThjY2E2M2NjN2NmOWYxOGNkODc4MQ
+#EXTINF:-1 tvg-chno="48" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Estoril vs Santa Clara (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Estoril vs Santa Clara (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%201%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363fa6f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYTZmOjE3OTcwNzY3MjY4NDA6Y2RubGl2ZXR2LnR2OmZjZTY4NTM5NjU1N2Q2NGYuYjdhN2NlNmI1NTRiMDIzZTUzNDM5MDg0YWRkMWMwYjE1MzQzOWFmZTQ1ZTBmNDEyOTU1OWNlZTc3YzY0Njg1OQ
+#EXTINF:-1 tvg-chno="49" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Exeter City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Rochdale 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Exeter City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Rochdale 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjQ4NDA6Y2RubGl2ZXR2LnR2OmFmMzI0YzVmYWVmMmM1MWEuNTAyYWI4MmUzMzg2MTQyZmRjYWE0NmJiZjgwYmIwZTVmMzFmMmU0YzMwMTVjMTFhZTBmZjUyN2U0Y2EyZjAwNQ
+#EXTINF:-1 tvg-chno="50" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Eyüpspor vs Galatasaray (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Eyüpspor vs Galatasaray (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f588/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNTg4OjE3OTcwNzY3MjcwMDE6Y2RubGl2ZXR2LnR2OjNkNjQ1NDNiNjE1YjUwZTYuYzJiN2YyNzA1MWE3YWQ5YmY3YjJkYTM1MDI5NzQ1MTVmYjZiMTEwYWFhZjg1NTAxMjA1Yzc1NjA1ZTMwNGY2MQ
+#EXTINF:-1 tvg-chno="51" tvg-id="Soccer.Dummy.us" tvg-name="[Football] FC Porto vs Balantuna (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] FC Porto vs Balantuna (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Porto%20Canal%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363fa9f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYTlmOjE3OTcwNzY3MjYyMTA6Y2RubGl2ZXR2LnR2OjljNzM0MmJkNTJjZGUzMGMuZTNiYzgyMWEwYWM3NWM4ZTlkZDZiODVhOGYwNGQwM2MxZTY4MDc3YWM5MzZiZjgwZDhlYTVkM2ViZTU5OTk2OQ
+#EXTINF:-1 tvg-chno="52" tvg-id="Soccer.Dummy.us" tvg-name="[Football] FCSB vs Sepsi (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] FCSB vs Sepsi (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363fd7d/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZDdkOjE3OTcwNzY3MzAwNjY6Y2RubGl2ZXR2LnR2OjRhNzljZWMxZjVjNjE4NGEuOGYxYzgwMjQ4NWU4MjAwM2VmNWI4NzU1ZjgxZDYzYWMwZjM3YzIzZDUyMThhYmQyOGU3ZDVjMzQxMzRjZGY5Zg
+#EXTINF:-1 tvg-chno="53" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Feirense vs União de Leiria (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Feirense vs União de Leiria (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%201%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363fa6f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYTZmOjE3OTcwNzY3MTQxNDc6Y2RubGl2ZXR2LnR2OjA2ZWZmOTBlNDk3ZTFlMGEuNmYyYWQ0OTkyODI5MDYxOTEyMDk1MmJkMDlmMDQ1ODFhNGQ5Zjk4MGVlMzBhZTc2ZGFjNmI5YmI4Njg4NmVmNA
+#EXTINF:-1 tvg-chno="54" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Fleetwood Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Swindon Town 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Fleetwood Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Swindon Town 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjQ2OTE6Y2RubGl2ZXR2LnR2OjM3YWQxZjIwNWJkMGZkZmIuOGE0ODc3MGU1M2MzZmMwZDNkZGNlMmM3ODgxMDZiODY0ZjRhYTc0ZWRhYjBkYmIzY2JhYjg2Yzg3OWI0ZTBkYg
+#EXTINF:-1 tvg-chno="55" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Fulham 󠁧󠁢󠁥󠁮󠁧󠁿 vs Brentford 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Fulham 󠁧󠁢󠁥󠁮󠁧󠁿 vs Brentford 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%204%20NZ&code=nz&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641045/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMDQ1OjE3OTcwNzY3MjU0MzU6Y2RubGl2ZXR2LnR2OjY5NmEwZjEyNzM4ODA4YWEuNjZmMzU5YjEyNzczYmQxZTI4MzM4ZDdkODZiMTU2MGM5ZGM4NmZlNmIzOTI5NWMzZmI2ZTY1OWQzZWM3MGUwNw
+#EXTINF:-1 tvg-chno="56" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Győri ETO vs Várda SE (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Győri ETO vs Várda SE (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Duna%20World%20HD%20HU&code=hu&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f99f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmOTlmOjE3OTcwNzY3Mjc0NjU6Y2RubGl2ZXR2LnR2OjZmNGVkNWFhNTI5OWE2NWQuMzk0MDYxMDZmYTNkYzg3M2VhMjcyZThhMjJlZDM2Yzc3OGE4ZTc1YjBhNTAwNWZiMTFkOWZhZDc0YTBlNTRjMg
+#EXTINF:-1 tvg-chno="57" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Hapoel Ramat Gan vs Maccabi Haifa (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Hapoel Ramat Gan vs Maccabi Haifa (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%204%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641357/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMzU3OjE3OTcwNzY3MjY2NzI6Y2RubGl2ZXR2LnR2OmYzZWM1NDZhNWU5ODBiZDEuNTFhN2VjYjQ5YzRjM2Y1MzIwY2ViZjEwNGMwODAzMTAzMTVhOTc3YTlhMmM5ZDRhN2Y4NDM0Nzg2MGZhYjU1Nw
+#EXTINF:-1 tvg-chno="58" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Heerenveen vs Go Ahead Eagle (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Heerenveen vs Go Ahead Eagle (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%201%20ULTRA%20%20HD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f7e8/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmN2U4OjE3OTcwNzY3Mjk1OTY6Y2RubGl2ZXR2LnR2OmM3Y2YyNjBkZWJiYzUxNTIuNGI2MDM2NzQ0OTgwMGQ3YjhiZTJkMDEyZTI2YjllNzBlYzUxNGZkODhlYjA1NzViNGIxMDgwYTBkYzc2OTM2YQ
+#EXTINF:-1 tvg-chno="59" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Hertha BSC vs Darmstadt 98 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Hertha BSC vs Darmstadt 98 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%203%20FHD%20DE&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzliOjE3OTcwNzY3MTQ3Mzk6Y2RubGl2ZXR2LnR2OmFiNjI2ZGE3YTk1MGFjYzAuMzBjOWM5YWE4ZDRlOTM4NmNhZDRiZmY4MmViYzdiNTVhZjZmZDllM2Y2NzhjNTM1YzNmNzNkZjQ0ZDRiNTk1Ng
+#EXTINF:-1 tvg-chno="60" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Hoffenheim W vs Hamburger SV W (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Hoffenheim W vs Hamburger SV W (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%202%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9b4/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWI0OjE3OTcwNzY3MTgwODU6Y2RubGl2ZXR2LnR2OjA5ZDRiODQ4MjM5Y2U3MDUuNDNmMWVhZmZkNzY2ZjRlMDY2ZGNjOTZlODU0NjNhYjJhYmMyY2UyNDA2NmFlNWU2ODAxZjJjNWM5ZWFjYWQwMg
+#EXTINF:-1 tvg-chno="61" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Holstein Kiel vs Hannover 96 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Holstein Kiel vs Hannover 96 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%204%20FHD%20DE&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79d/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzlkOjE3OTcwNzY3MTQ4ODM6Y2RubGl2ZXR2LnR2OjYzZWU0MzlmMTlhMWZmOTIuOTZiMDIxNzE4ZWQzMjliOGI1NzUwNzk5YTg2Y2U3ZWNjY2Q4ZThmMmNkMTIzZjI1MDQ1YTRmYWJmYTNkOWE3ZA
+#EXTINF:-1 tvg-chno="62" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Huddersfield Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Leyton Orient 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Huddersfield Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Leyton Orient 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjI5NTc6Y2RubGl2ZXR2LnR2OjRlNDg0ZjA0MTI0YjNkYWYuNjEyZjdlNzFiN2VjMmQ3NTFmZmFmMjA3MDYxMTdhZTlhNTMzNDIzNDQwY2Y2ZDAxYWYyMzAzMWJmMWRkMmMzMA
+#EXTINF:-1 tvg-chno="63" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Inter Kashi vs NorthEast United (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Inter Kashi vs NorthEast United (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=SONY%20TEN%202&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641118/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMTE4OjE3OTcwNzY3MjAxNTg6Y2RubGl2ZXR2LnR2OjUzYjE0YjBjMzdlZWQ2ZTYuOWE3YWJhNDRlODY3YTg3N2MyOTc2Mjg0N2Y3MGRjNzA2NDYxZmFmOWUzNzFiZjY0NmRlYjRiNDM2NmI3NGI4MA
+#EXTINF:-1 tvg-chno="64" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Ipswich Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Newcastle United 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Ipswich Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Newcastle United 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%203%20NZ&code=nz&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641043/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMDQzOjE3OTcwNzY3MjU1OTY6Y2RubGl2ZXR2LnR2OjQ5NjAxZTE4M2U0ODM5MzcuY2NlZDEyNDc1OGMzYzllMDkwNmQxMmIwODA5ZjI2NzdkMmRmMjc0Mjk1NDllNTkwNDJkYzE2ZmNiMzM5ZWRkYQ
+#EXTINF:-1 tvg-chno="65" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Keçiörengücü vs Mardin 1969 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Keçiörengücü vs Mardin 1969 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TRT%20Spor%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f5d2/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNWQyOjE3OTcwNzY3MTM2Nzg6Y2RubGl2ZXR2LnR2OmYxMjM3MTQwNzdmZmQ4MmMuZGJhNmY1MTJkMDJjYzU4N2FlYjcyMzFiZDVmNmMxODViNGFiMmEyZDI1N2Q4NzY2MjFkZWEyZjU0MWU2MjEwNA
+#EXTINF:-1 tvg-chno="66" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Köln vs RB Leipzig (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Köln vs RB Leipzig (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%202%20FHD%20DE&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9bd/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWJkOjE3OTcwNzY3MjA5MjM6Y2RubGl2ZXR2LnR2OmUwNGMyM2MzNzgyYWQyOWUuYTY5MmRkYjNjZjg1MzA5ZGJhOWNkMDM3OWQwMGRlZWVmNDhiYTE3YWM2OTU0ZWQwNzYwNTZlNTI0ODdiM2RiZA
+#EXTINF:-1 tvg-chno="67" tvg-id="Soccer.Dummy.us" tvg-name="[Football] La Roche VF vs Fleury 91 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] La Roche VF vs Fleury 91 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%20%2B9%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff2e/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjJlOjE3OTcwNzY3MTg4ODk6Y2RubGl2ZXR2LnR2OmE4NWM0NWYxNmU0NjlhMTEuOTA0YjhmNjhkZTZhY2EwODliNGRmNzI4MzBhYTVlNmJkNjcxOGI3OWM4ZjAwMjM0MTUyZTQwNzBkNWEzYWM5Zg
+#EXTINF:-1 tvg-chno="68" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Le Havre vs Le Man (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Le Havre vs Le Man (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%2B%206%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff1e/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjFlOjE3OTcwNzY3MzIwNjQ6Y2RubGl2ZXR2LnR2OmJlMzYyNGY5NGU3NWMzNTguY2Q5MmY1M2QyYmQwNzhlZGRmMDEwZjNkZWE5YzUzZmJiYjc2MTUwYjBmMDY1ZGE5MDMwNTQwOTQ4MzA3N2RkYQ
+#EXTINF:-1 tvg-chno="69" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Le Puy F.43 Auvergne vs Rouen (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Le Puy F.43 Auvergne vs Rouen (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%20%2B7%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff2b/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjJiOjE3OTcwNzY3MTkwNTY6Y2RubGl2ZXR2LnR2OjMxZGRhYmM1MzAwZjQ5MzAuMzVhN2UxNmM0NDVmZTE3OWIyMTMyMzkwZGYwY2E4MWE5ZDk5OTVmMzk4MzZjZTIzMjViY2EzZGU5ZGFkNGZlYw
+#EXTINF:-1 tvg-chno="70" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Lecce vs Sassuolo (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Lecce vs Sassuolo (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Serie%20A%3A%20Lecce%20vs%20Sassuolo%20%40%20Dec%2012%2011%3A30%20AM%20%3ANbc%20Sports%20%2009&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add8cd42d4a99e07393feba/playlist.m3u8?token=NmFkZDhjZDQyZDRhOTllMDczOTNmZWJhOjE3OTcwNzY3MjgzOTQ6Y2RubGl2ZXR2LnR2OjY0ZTU1MjgyOGRjOTYzNzIuNjQ2YzU5NWY1NzU1NTFhMGVmYjJkMWM5ODFiYjY5NWIwN2Y1NTQ1Mzk4MTgyMjRhMWJhZDhmYWJjYTkwZGRlMg
+#EXTINF:-1 tvg-chno="71" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Leoes Porto Salvo vs Electrico FC (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Leoes Porto Salvo vs Electrico FC (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2011%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363faa0/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYWEwOjE3OTcwNzY3MzE0Mzk6Y2RubGl2ZXR2LnR2OmUxMzk0NWU4ZGJjZTljNmIuOGFmZmNiYzFlZmZkZDRkNWM5ZmUxNDE0YzcwOWE3N2RmM2VlNmMwZmE5Y2FjODE2NDBmNTQ2YjdhZmExZDkwZA
+#EXTINF:-1 tvg-chno="72" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Levante vs Deportivo Alavé (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Levante vs Deportivo Alavé (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Match%20Football%202%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363e8e9/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNlOGU5OjE3OTcwNzY3MTc2Mjc6Y2RubGl2ZXR2LnR2OmNkYmZlNmFlODFhNDEwZTkuMDNmMTRjMWFlN2M0NTkxNmE4MzFlMzAxZjQxM2Q0ZWVmNTBjNzkwNDNkMjY4ZTJmYWE4YTM3OWQxYjE3YTZkMQ
+#EXTINF:-1 tvg-chno="73" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 vs Leeds United 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 vs Leeds United 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=USA%20Network%20US&code=us&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf63/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjYzOjE3OTcwNzY3MjU3NDc6Y2RubGl2ZXR2LnR2OmUxYTdjZDJhZGU1MjVmMGYuMDdmMmY5MGFjYzcxN2ZmY2Q3ZDgxY2VmY2ZkZDc3MjI2OGQzNmRjY2M4MjY4ZTcxYWQ2OGZhZTA4MmU2YmRhNg
+#EXTINF:-1 tvg-chno="74" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Lusitania FC Lourosa vs Tondela (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Lusitania FC Lourosa vs Tondela (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%204%20HD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363fa79/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYTc5OjE3OTcwNzY3Mjk3NTI6Y2RubGl2ZXR2LnR2Ojg1MmY5Mjk0ODQyMjNmOWQuMmYxZDlkZTg1MDQ0ZGY1ZWU3OGRkMmIyNjFmMDgyYjkzYzA3Y2U2MjEwMjE5YjU1YmY4MmM3ZTRjNmZjNzkzMA
+#EXTINF:-1 tvg-chno="75" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Luton Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Wigan Athletic 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Luton Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Wigan Athletic 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjMxMDI6Y2RubGl2ZXR2LnR2OjcyOTY3ZDIxODYxODk0YjUuYTVjYTQxN2QzMzFmNzhkMjBkMThhZTI1M2JiY2FkOTcxMGQxOTFkNjFiMDlhMTgxN2IxZDkxZDU3NjQ2MjUwYg
+#EXTINF:-1 tvg-chno="76" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Maccabi Tel Aviv vs Hapoel Katamon (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Maccabi Tel Aviv vs Hapoel Katamon (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%203%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641356/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMzU2OjE3OTcwNzY3MjgwOTM6Y2RubGl2ZXR2LnR2OmI1OTJhZmM5OTUxNTc2MDcuNDY5NzFjNGQwYjZhMTEwMmUwMDUwZmJjYzE1M2ZjMzJmOWI4NDczZWYwZTAwOWNjNWRkZjcxNTE3MzdjYTlkMw
+#EXTINF:-1 tvg-chno="77" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=NBC%20US&code=us&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cff6/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZmY2OjE3OTcwNzY3Mjg4NjI6Y2RubGl2ZXR2LnR2OjdkMmQ3NWY4ODYxMzRmZjcuYTI4NTI2ZTIzYTY3OTBhNjgxOTViNGU1NjgxMzI3NjFhNDAzZjAyNWE4MDNlOGJmNDM4NDYzYzhiZjE2YjM1Zg
+#EXTINF:-1 tvg-chno="78" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Manchester United U18 󠁧󠁢󠁥󠁮󠁧󠁿 vs Sunderland U18 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Manchester United U18 󠁧󠁢󠁥󠁮󠁧󠁿 vs Sunderland U18 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=MUTV%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8bf/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGJmOjE3OTcwNzY3MTYyMTk6Y2RubGl2ZXR2LnR2OmI0MGI0ZGVhMjc2MmVhNDAuZDRlNDdkMTYyODkwY2RhNmRmMzI3YTU0MmMyNTZkZWRiNDI1Nzk3YzFjMDJhMDczMmUzMTVjMGYwM2Y3N2IxYQ
+#EXTINF:-1 tvg-chno="79" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Mansfield Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Wycombe Wanderers 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Mansfield Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Wycombe Wanderers 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjMyNDg6Y2RubGl2ZXR2LnR2OjY2YjMxM2Q0MGVhYWU4NDcuOWYxN2I3OGQzYWU0NmFjYzRmNDJlNjljMDI5ZTFhYmFkNjJhNjZhZmVjNzc4MTRhZDM2N2Y5ZjVmMTk1ZWM2MA
+#EXTINF:-1 tvg-chno="80" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Marítimo vs Rio Ave (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Marítimo vs Rio Ave (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%202%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363fa72/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYTcyOjE3OTcwNzY3Mjk5MTA6Y2RubGl2ZXR2LnR2OmZhZGUwZWExODk4NjkwMjIuMDZjODZhNGNjMzBhZGYxZDJhNjIzNDQyYzYzMWRjMzk2ZTYzM2Q1YzFhYjEwNjYwZWFmOTRhMDRmZjRlNDU5YQ
+#EXTINF:-1 tvg-chno="81" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Melbourne Victory vs Newcastle Jet (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Melbourne Victory vs Newcastle Jet (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%202%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODkyOjE3OTcwNzY3MTMwNjE6Y2RubGl2ZXR2LnR2OmE4ZjE2ZTEwNjEyY2QzZTcuMjA3MzFkNDcyYTQwMjJkN2IxYmFhZTdkNjI3ODEzNjE0NWZjNzZkYmI1MDg2OTQ5ZTNmYjUxNzQzNjFhZjcwYw
+#EXTINF:-1 tvg-chno="82" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Metalul Buzău vs AFCM Reşiţa (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Metalul Buzău vs AFCM Reşiţa (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363fd7d/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZDdkOjE3OTcwNzY3MTMzNjA6Y2RubGl2ZXR2LnR2OjZmZmU1YWIzZDE1MTIwOWEuZTE4MjM4YjZlNWI0NDI3NjZlZjkyMmI3Yzg2YjQ1YWI5NDAyZWFiNmE3MDQyMDMwZjFjNTAxODE0OTJmMzZlMg
+#EXTINF:-1 tvg-chno="83" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Metz vs Reim (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Metz vs Reim (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%202%20FR%20FHD&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363df33/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNkZjMzOjE3OTcwNzY3MzA2NzQ6Y2RubGl2ZXR2LnR2OmNkMzBjYzNmMjRlMWQ1NTIuY2MwMzQzNTE1ZTlmYzc4NzQ4ZWExODgyNzg2NTg2YmNkZDUxNjI1NGM4MzBhNDA4MGYzZTU0OTZhODZiNTYxNg
+#EXTINF:-1 tvg-chno="84" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Milan W vs Fiorentina W (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Milan W vs Fiorentina W (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Soccer%20Plus%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf22/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjIyOjE3OTcwNzY3MTQyOTM6Y2RubGl2ZXR2LnR2OjVkMzlhMzZiYTgwMmQxZjIuOGMzYjIzZjU0N2Q1YzBjOTM2OTZiZGEyY2JkMGQ4ZTVlZTNhNTc4NmIxOWU0NjQ3OGM5NmQ2NzVjZjU3ZjVmZQ
+#EXTINF:-1 tvg-chno="85" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Milton Keynes Dons 󠁧󠁢󠁥󠁮󠁧󠁿 vs Cambridge United 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Milton Keynes Dons 󠁧󠁢󠁥󠁮󠁧󠁿 vs Cambridge United 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjMzOTI6Y2RubGl2ZXR2LnR2OjAwMjNkYjMwODA0ZmViMTYuZDUwNzljZTZlNTE4ZGRjNTZlMTc3MmIxY2EyZmVkOWY3ZWFiY2I0Nzk2OTU5ZDM4MWYzOTFkMjA2ZTE5Y2M1OA
+#EXTINF:-1 tvg-chno="86" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Motor Lublin vs Widzew Łódź (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Motor Lublin vs Widzew Łódź (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%203%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f415/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNDE1OjE3OTcwNzY3Mjc3NzE6Y2RubGl2ZXR2LnR2OjJmMjZmNjFiMDUzNWYyMTAuZmIwY2U4MGQ0ZjQ5ZTBiN2RkY2IyMmM3NDY5YzJhNGY2N2FhZGQxNzdiMWVmMTY3ZTAzMWJkZDBlNzRlMTE3MA
+#EXTINF:-1 tvg-chno="87" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Málaga vs Barcelona (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Málaga vs Barcelona (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%202%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9b4/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWI0OjE3OTcwNzY3MjkyOTQ6Y2RubGl2ZXR2LnR2OjJkNWM4NGI4YjA2YzBkMzYuMTgzNmY2MzIyN2FjYmE2N2FmNzcyMzk5N2RlODIwY2E2MDlkYmMwOTdmMTdlMjk3OTAzNjgyNGI0MmJmNjAwZQ
+#EXTINF:-1 tvg-chno="88" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Nea Salamina Famagusta vs Olympiakos Nicosia (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Nea Salamina Famagusta vs Olympiakos Nicosia (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%202%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e0736412c9/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMmM5OjE3OTcwNzY3Mjg3MTY6Y2RubGl2ZXR2LnR2Ojk1ODE3MzU1MThiODQ1MTcuNjQ1YWY4MmE2NTk2MWFhMDAxNjY4M2M1NTFmMjdmNmQwZjg0MDAyN2QzMTMxNGU4ZmNlZmNjMjg2ZDY1YWNkYg
+#EXTINF:-1 tvg-chno="89" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Nice vs Len (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Nice vs Len (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%2B%203%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff17/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjE3OjE3OTcwNzY3MzE5MDU6Y2RubGl2ZXR2LnR2OjQ3ZjA1MDIxOTFlZGQxMjEuZGY3OTQ3NGJjYjlhYzEyZTU3Yzg5YTBjMGIzOGQxMGM3OGRmMDRlZDlhODgyMmU1YWZhYmE0ZjM2OWU0NGM2MQ
+#EXTINF:-1 tvg-chno="90" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Nottingham Forest W 󠁧󠁢󠁥󠁮󠁧󠁿 vs Sunderland W 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Nottingham Forest W 󠁧󠁢󠁥󠁮󠁧󠁿 vs Sunderland W 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%201%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhmOjE3OTcwNzY3MTUxOTA6Y2RubGl2ZXR2LnR2OmQ4NGUxMDM2YjhkMzQwOWIuZTNiM2M0MzBmZGZmMmJjM2U2NGE3Mzc5ZDY5ZDQxOWM1Y2ZiY2ZmYWRmMTkxMjcyNWJiYmFjMjM2Yzk3NjNmOQ
+#EXTINF:-1 tvg-chno="91" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Notts County 󠁧󠁢󠁥󠁮󠁧󠁿 vs Plymouth Argyle 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Notts County 󠁧󠁢󠁥󠁮󠁧󠁿 vs Plymouth Argyle 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjM1MzU6Y2RubGl2ZXR2LnR2OjA1YzlhYTVmMjY4MTk2MjguYjFmY2MxOWM1MjAxYTQ4MjExZDE1YTEzYzI0MDBmYjhjY2VlZmYxNWEwNzEyMTFkY2E0N2E0NWFmNGYxNTg2NA
+#EXTINF:-1 tvg-chno="92" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Oldham Athletic 󠁧󠁢󠁥󠁮󠁧󠁿 vs Gillingham 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Oldham Athletic 󠁧󠁢󠁥󠁮󠁧󠁿 vs Gillingham 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjQ1NDY6Y2RubGl2ZXR2LnR2OjljNDI2MGRmNjk4MTYyNTIuOGQ4OWFiZGRjN2I2NjdjN2JkNmIzNGMzZTJmNGRhNmUzYjRlYmIyNzg4MDBhZDhjNTg2NDM4ZWMxNGI1MTg1Zg
+#EXTINF:-1 tvg-chno="93" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Oxford United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Blackpool 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Oxford United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Blackpool 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjM2ODA6Y2RubGl2ZXR2LnR2OjRjMzhiM2YxY2I0NThjN2EuZjM5ZmQ5ZmRkMDU0Zjc2Y2M3NDk4MWVmOTZhZGY2YzVkZDc4ODMxNDc4ZDNlMTVhMDk0ZTdkNzhmOTljMzE1Yg
+#EXTINF:-1 tvg-chno="94" tvg-id="Soccer.Dummy.us" tvg-name="[Football] PSG vs Pari (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] PSG vs Pari (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20HD%20US&code=us&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ceea/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWVhOjE3OTcwNzY3Mjc2MTI6Y2RubGl2ZXR2LnR2OjQ5ODQ4ZGExY2UwODU0OTIuMjFhYjg3YTA5Y2NkOGFlYjRkNDRhMjg5YjE0Njk3N2UyNWZmYTEzMGMyZmNiOTU3OWE4NWM2MTc0YWZmZTU1NQ
+#EXTINF:-1 tvg-chno="95" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Paderborn vs Elversberg (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Paderborn vs Elversberg (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%204%20FHD%20DE&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79d/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzlkOjE3OTcwNzY3MjEyMTE6Y2RubGl2ZXR2LnR2OjRhZWQ5OTAzYTg1M2ZhZTcuMDBmM2UxZWE5OGY1YTJkODQxM2I1NzIwY2QyZjk2MTVmZGY0YzlkZWE1MTk0MDFhY2I3MjZmMzc3ODAyN2I2Zg
+#EXTINF:-1 tvg-chno="96" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Paksi SE vs Nyíregyháza Spartacu (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Paksi SE vs Nyíregyháza Spartacu (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Duna%20World%20HD%20HU&code=hu&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f99f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmOTlmOjE3OTcwNzY3MTgyNDg6Y2RubGl2ZXR2LnR2OmE2MTFmODU0MjA2NGQ2ZmEuYWFlZWM1MjY5YTM4MmE1MTIyMjBkYjhjMzk0YWEyOWEwYjU2Y2ViYTZhN2UzYjMzYWY4MDg0NmU5NWQyMzY5NQ
+#EXTINF:-1 tvg-chno="97" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Palma Futsal vs Barcelona (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Palma Futsal vs Barcelona (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2011%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363faa0/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYWEwOjE3OTcwNzY3MTUwNDQ6Y2RubGl2ZXR2LnR2OmU2YjExY2M4YzNkYTRkY2QuYjI0OWYxOGU2NzQwZTI2NWQ0ZmFlMDc4Zjc4NWYwMmQyNDg5MTg0NzIxMzdlODA1MzRmZTdmYTJiMmRlZWIzNA
+#EXTINF:-1 tvg-chno="98" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Palmeiras vs Mamelodi Sundown (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Palmeiras vs Mamelodi Sundown (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%206%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363feff/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZWZmOjE3OTcwNzY3Mjg1NTk6Y2RubGl2ZXR2LnR2OjAzNjI0NzRmYzJjYmM5ZjIuNGQwZmZjNjczYzI0NDViNDE1ZTQ5ZTM3M2NlM2M5MWE4NmY5MmY2OTkzZDIzZTljM2YxY2NhNjk0OTAwNTRlYQ
+#EXTINF:-1 tvg-chno="99" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Pau vs Saint-Étienne (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Pau vs Saint-Étienne (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%202%20FR%20FHD&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363df33/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNkZjMzOjE3OTcwNzY3MTc3ODU6Y2RubGl2ZXR2LnR2OmUxOGJjMmM4OTdhNDJkNGYuNGY5NTQ5M2VhYjc0ZDIzM2ViNDJhOTdmMDA2NTkyM2EyMTRkZTBjMGExMjFhMGE2ZjFhNGFmOGMyMTE5ZWI3ZA
+#EXTINF:-1 tvg-chno="100" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Penafiel vs Leixõe (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Penafiel vs Leixõe (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%2B%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363fa6e/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYTZlOjE3OTcwNzY3MjAzMTM6Y2RubGl2ZXR2LnR2OmI1ZWU3NDk3MTY4N2FmOGMuMDA3N2YzMzdkNjNkOTgxMjJhYjQ3MGY1ZTFmYTMzYWJlYjI0OTEyZmVjMzMyMzFkMGE5NjJhYTFjMmJjODk5Mg
+#EXTINF:-1 tvg-chno="101" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Pendikspor vs Muğla (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Pendikspor vs Muğla (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TRT%20Spor%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f5d2/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNWQyOjE3OTcwNzY3MTczMDk6Y2RubGl2ZXR2LnR2OmE5MmNjYTI3MzdkNjExMzIuODE3NzljYTVhZThjNDFmYTkwYmU0ZDMwM2FiY2RiYTlhODg3MmYxZWZlMWU5ODhiM2RmZWEwMGIwNTVmZjI0Yg
+#EXTINF:-1 tvg-chno="102" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Perth Glory W vs Melbourne City W (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Perth Glory W vs Melbourne City W (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%208%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c8a0/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOGEwOjE3OTcwNzY3MTMyMDY6Y2RubGl2ZXR2LnR2OjM0MjNmNTExYmVmZjE2YWUuOGFiMGM2OWM0YWNkNmI5MzNjZjA3YTQ2MWY0ODg0ZDg5NTBhZDEwMDBhMTVkMzA0ZGUwNjVjMzYxY2MzMWFkMQ
+#EXTINF:-1 tvg-chno="103" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Peterborough United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Barnsley 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Peterborough United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Barnsley 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjM4MjQ6Y2RubGl2ZXR2LnR2OmQyOWRmNmIzNGY4MGFkNGMuYjI3ODU2OTVkOGMyYzFhNjViNTlkNzI3ZGFiZDBiZmQ4YjNiMzZlZTFkNjVjNTQ1OTE1YmIxMTAwZWZkMzgzZQ
+#EXTINF:-1 tvg-chno="104" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Portsmouth 󠁧󠁢󠁥󠁮󠁧󠁿 vs Birmingham City 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Portsmouth 󠁧󠁢󠁥󠁮󠁧󠁿 vs Birmingham City 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjIyMzM6Y2RubGl2ZXR2LnR2OjkyMjA4ZWIwODVhMDgxNjcuMmQ5YzA5NjkxYWQzNzk2MzMzNGY2MDU0NmNmMGE5MmI4NzRhNDdmODlhNjM5ZDRmOTUxNGNlNDg4MzFmMjA3OA
+#EXTINF:-1 tvg-chno="105" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Preston North End 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Preston North End 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MTU0ODk6Y2RubGl2ZXR2LnR2OmI1YWExNDBhOTg5MmJlY2UuNDA5ODQzOTJiMGVhOWU0ZGI5MTg5ODMyNDEwOGNkZGZiMWQxMGIzMDQ0ODY4ODAwZDYwMGU4YWRhYzMxYzAyZQ
+#EXTINF:-1 tvg-chno="106" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Queens Park Rangers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Watford 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Queens Park Rangers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Watford 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MTUzNDI6Y2RubGl2ZXR2LnR2OjUyMjZkZGY4NDgxNGM0YWEuODc3YTU0OWIzZTk5N2MyYzA3MDA5ZDgwZTY0YTM1NzYzM2NmZDE5ZDcyMWIzOWY4NDFkYjgwN2Q1MzRmMGM1Yw
+#EXTINF:-1 tvg-chno="107" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Quevilly Rouen vs Aubagne (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Quevilly Rouen vs Aubagne (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%20%2B8%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff2d/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjJkOjE3OTcwNzY3MTkyMTM6Y2RubGl2ZXR2LnR2Ojg1MzRiNjA0NWYwY2Q5ZWIuYjg5MGQwZGVjNDkyNTdjZDk4ZmUwMDhkODMzN2I2NTIyYzBhMjEyNzdlNzhiNzgzZGU0MGUzZTkyOTJmZTk5Mw
+#EXTINF:-1 tvg-chno="108" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Rapid Wien vs Ried (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Rapid Wien vs Ried (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%201%20FHD%20AT&code=at&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c800/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODAwOjE3OTcwNzY3MzA1MjA6Y2RubGl2ZXR2LnR2OmY0YzY2NzNlZmFjMDllZGYuZjZiOWU3ZTc0MmQ2OTljZThkYWE3ZjMzZDExNDc1M2NhYTE0YjA4NjhmMDgyY2Q0NmQ5YjVhMmRhODExNmZlNA
+#EXTINF:-1 tvg-chno="109" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Red Star vs Grenoble Foot 38 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Red Star vs Grenoble Foot 38 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%204%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363fef5/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZWY1OjE3OTcwNzY3MTc5NDA6Y2RubGl2ZXR2LnR2OmFhNzNhZTBhNjNjMTQyMTcuNDFiODZjY2EzNmJmNmFkOWI1MjAxNjc2YTk5NzljOTdmYjM2ODRjMjYwYmE4NzI3NTAwZTE2NTY5Yjk3MzNiNQ
+#EXTINF:-1 tvg-chno="110" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Roma W vs Inter Milano W (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Roma W vs Inter Milano W (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Soccer%20Plus%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf22/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjIyOjE3OTcwNzY3MjAwMDE6Y2RubGl2ZXR2LnR2OmJjNWU5Yzc5ZjczYWM4ODguYjk2Y2YzZDNhODQyZTBkOWZlNGE4ZGVmNTBkM2QyZDFmMmMzNzM2YWQ1NzZmZmNjOTM4ZDBiMzAwZTNjZWIyMA
+#EXTINF:-1 tvg-chno="111" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Rotherham United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Walsall 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Rotherham United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Walsall 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjQ0MDI6Y2RubGl2ZXR2LnR2OjBjNTYwMTA4YzI0OTcyNGQuOTk0MTYzMTYxNDg0MjFhNmFhMTU1MTFiOWRmN2YxNTVlMmU5YmE1Zjg5MTA0MWZiNDQ0NTY4ZWRhOTAxOGFkMw
+#EXTINF:-1 tvg-chno="112" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Salford City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Colchester United 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Salford City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Colchester United 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjQyNTg6Y2RubGl2ZXR2LnR2OmQyYTg3MzRlMjU5ZTNlNzIuYzVkYTVlOGFlNGM4NDgzYmI4YTY1NGIwODVmMTNjMWY4NDNkNTc4M2JmY2UxYTFlZDkyOGMwNzUxMTE1MmQxNQ
+#EXTINF:-1 tvg-chno="113" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Sheffield United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Burnley 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Sheffield United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Burnley 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjE5NDM6Y2RubGl2ZXR2LnR2OjNlZWFlMDMzMWFhNTI0MDkuNzAwZWJhYjkzNjhkMTU1YTg0YmYyYTdlYjFkNzA5MmY2MjdkOTU4ZDRjNzgyZDQ5ZmFmZDQzOGUwYWRkMjY1MA
+#EXTINF:-1 tvg-chno="114" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Shrewsbury Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Port Vale 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Shrewsbury Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Port Vale 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjQxMTQ6Y2RubGl2ZXR2LnR2OmZkMGEyMTIwOTE0Y2E5OGUuZjNmMDJiZDY0ZThiOTY1ZGUyZTM4MzEwNjkzZWE1MjUxOTE0N2U5MDBiOGNlM2I5NzA2YmQyOWM1MjQxMzdkNQ
+#EXTINF:-1 tvg-chno="115" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Sivasspor vs Fatih Karagümrük (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Sivasspor vs Fatih Karagümrük (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%20MAX%201%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f59e/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNTllOjE3OTcwNzY3MTM4MzQ6Y2RubGl2ZXR2LnR2OjQ3MTQ2MmM4ODU1MmQzOTAuNzEwMjYyMWI5YTUzZjM5Yzk5YzVhM2QyYmU5MGQxOTQ3ZWZiNTc0YjI1YTk5NWQ3ZmU0OWY1OGQyNWZjOTE5MQ
+#EXTINF:-1 tvg-chno="116" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Sporting vs Venda Nova (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Sporting vs Venda Nova (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%201%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363fa6f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmYTZmOjE3OTcwNzY3MzAyMjI6Y2RubGl2ZXR2LnR2Ojg5YjhlYjY2NjJiMTk0MjIuMWQ3MDcxMjIzZDdiYjhkMzkzODlmY2M5OWFiOTcwOGU2ZDAzY2JkZWNiNWUxOTBhZjQzYWE4NjkwM2I2NjI1Nw
+#EXTINF:-1 tvg-chno="117" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Stevenage 󠁧󠁢󠁥󠁮󠁧󠁿 vs Stockport County 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Stevenage 󠁧󠁢󠁥󠁮󠁧󠁿 vs Stockport County 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MTU3Nzk6Y2RubGl2ZXR2LnR2OjE2ZjYyOWNjNWEyMzViM2IuNDdlNTNmMTFjZWQzNDk1NTllMThiYWU2NzkwM2Q1MWJiMjU4ZDRiMDFiMTQzODU0ZGFhZDA1ZmRlZjllZDRmYQ
+#EXTINF:-1 tvg-chno="118" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Stoke City 󠁧󠁢󠁥󠁮󠁧󠁿 vs West Bromwich Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Stoke City 󠁧󠁢󠁥󠁮󠁧󠁿 vs West Bromwich Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Football%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhjOjE3OTcwNzY3MTYzNjQ6Y2RubGl2ZXR2LnR2OmNkNWM1Y2M3Njk1NDBiOTEuZmE1ZWU3NzgwYzUxYmZhMjc3MDY4OTE2NjRkYjI4NmI3OGExZDA5NjM1MTM5NGQzYzI3Mjk3ODdjNDJlOWY3NA
+#EXTINF:-1 tvg-chno="119" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Stuttgart vs Union Berlin (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Stuttgart vs Union Berlin (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Bundesliga%203%20FHD%20DE&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c79b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjNzliOjE3OTcwNzY3MjEwNjc6Y2RubGl2ZXR2LnR2OjNiZGExMGIwOGQ5M2UxOWMuMjJiNWRmMjA1NDhkNWNjYmRlOTQzNDc1M2YxY2YwY2VhZDA1YTg1YjY3Y2MwZTg2Zjk1MGJmZmEyOTZmYWJlYg
+#EXTINF:-1 tvg-chno="120" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Tranmere Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 vs York City 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Tranmere Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 vs York City 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MTYwNzA6Y2RubGl2ZXR2LnR2OjFkMmU3ZTFhY2JhMjg2Y2UuZDQ2OTY0ZmFjZDkzOTk0OTZjMWFkYzkxMzQyOTEyMDMyODU1ZWExMGY3MjA1MDFlNTRkODRiOGIwNmJiNWI0Ng
+#EXTINF:-1 tvg-chno="121" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Utrecht vs Fortuna Sittard (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Utrecht vs Fortuna Sittard (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f7d7/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmN2Q3OjE3OTcwNzY3MjY1MTI6Y2RubGl2ZXR2LnR2OjA2YjIyMWE3YTEzMTVmZDguMDMwMzg5NzdmYTdmM2NkMWNkYjljYjYxNmMwYzQyZjk0MWVkZTMzOWJiMTljZTdmZGNjNzI3ZmExZDdmY2M1Yw
+#EXTINF:-1 tvg-chno="122" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Vasas vs Újpest (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Vasas vs Újpest (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Duna%20World%20HD%20HU&code=hu&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f99f/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmOTlmOjE3OTcwNzY3MzAzNzU6Y2RubGl2ZXR2LnR2OmUwOGUyZjg3NGExMDJhZDMuYjAzMzA1MmUzZmUxYWMzMTg3ZDdkZGM4ZDkxNDBhM2RiZjNlYzI4YjBlZjM0M2I0NTk4OGU5YjNiZjZiNjU3Zg
+#EXTINF:-1 tvg-chno="123" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Versailles vs Concarneau (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Versailles vs Concarneau (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%2B%203%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff17/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjE3OjE3OTcwNzY3MTkzNzM6Y2RubGl2ZXR2LnR2OjcyNjFjMDJiODVkMTNiZDcuYThiMTNhNzZkNWRkMzNjYTc1OTRiNmMyZTI4MzRjOThkOWU4M2QwYzAyYzM0ZmY2NzQxMWY1MmFhMzZlNDVmMw
+#EXTINF:-1 tvg-chno="124" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Villarreal vs Rayo Vallecano (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Villarreal vs Rayo Vallecano (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%202%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9b4/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWI0OjE3OTcwNzY3MjYzNTU6Y2RubGl2ZXR2LnR2Ojk2NmFkMGVhMDk3ZWFmMGMuZmI1OGJjMGIwNzQwYWQ2NmM5YWYyNmViNjFiMWNkYTNjZTZlZTQzNDE2NTc1ZGU0MTk5MWZlMjNlZDExOTY0OA
+#EXTINF:-1 tvg-chno="125" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Villefranche vs Thionville Lusitano (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Villefranche vs Thionville Lusitano (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Ligue%201%20%2B10%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff2f/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjJmOjE3OTcwNzY3MTk1Mjk6Y2RubGl2ZXR2LnR2OmViY2VhNmU5NmYxZDAzY2UuOGI4YWFkZjJiNTI1OWI0OGFmYTUzYWFlM2EyYTE1NGRlMjEzZDc0ZTNiNmY3ZWQ5OWQxMTVkZTcwOTU4NzhiZA
+#EXTINF:-1 tvg-chno="126" tvg-id="Soccer.Dummy.us" tvg-name="[Football] WSG Tirol vs Rheindorf Altach (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] WSG Tirol vs Rheindorf Altach (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%201%20FHD%20AT&code=at&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c800/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODAwOjE3OTcwNzY3MjczMDI6Y2RubGl2ZXR2LnR2OjYwMWZlMDc5MDNiMjRiYTcuYzNlYjQzODc4MTY1ZjEzYjg2NzY3YTU1ZWQ1ZGFjZGY5ZGZjMzFkMjJhZTYxOTU3MWE1ZDI4NmIwN2U3ZmY0ZQ
+#EXTINF:-1 tvg-chno="127" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Werder Bremen W vs Eintracht Frankfurt W (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Werder Bremen W vs Eintracht Frankfurt W (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%202%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c9b4/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjOWI0OjE3OTcwNzY3MTM5ODQ6Y2RubGl2ZXR2LnR2OjljZDY5OTVjYTVhZDk0NjguNzNiYTVkYjVhNTYzNmYyM2U5MWMwODM0ZGQyMWJmZTIwOWZlNWJkNmY4MWMyYWQ4MDcyNTcyMTI5ZTg3NDA0MQ
+#EXTINF:-1 tvg-chno="128" tvg-id="Soccer.Dummy.us" tvg-name="[Football] West Ham United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Bristol City 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] West Ham United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Bristol City 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjE3OTg6Y2RubGl2ZXR2LnR2OmE2ZDAxMTJkMWIwYjJkODMuOTQyN2FmZmM2NDVlMmY1NTJhNDI3ZDRkMDc4MGQ3ZWYyNWY5MTg0NTg1NDgyYTI0ZWFhNGUzMGE5YmI3ZTE3MQ
+#EXTINF:-1 tvg-chno="129" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Wieczysta Kraków vs Radomiak Radom (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Wieczysta Kraków vs Radomiak Radom (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%203%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f415/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNDE1OjE3OTcwNzY3MTk2OTI6Y2RubGl2ZXR2LnR2Ojg5ZDg4YmZkYzAwNjEyNTkuZmJmMGRjZDNhYzIxNmZmODAwZWZkZjk4MzQwYzI4NWI3NzY3ODAzMTgwNGJkZTk0YWZjYTc3ZTdmOWZiYzdjZg
+#EXTINF:-1 tvg-chno="130" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Wolverhampton Wanderers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Millwall 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Wolverhampton Wanderers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Millwall 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c876/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODc2OjE3OTcwNzY3MjE2NTU6Y2RubGl2ZXR2LnR2OmU1YzAwYTFjNGJiZWUwNjguMDYwY2UxOGM2OWQ2YWMyNTQwMWJlNDJmZDcxMjE5MzM0YzQyNjQ4MjIwZGUyM2M0OTgwZDM5ZGQ5ZTAwNWE5ZA
+#EXTINF:-1 tvg-chno="131" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Young Boys vs Lausanne Sport (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Young Boys vs Lausanne Sport (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=SRF%20Zwei%20HD%20CH&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363ff86/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZjg2OjE3OTcwNzY3MzEyNzk6Y2RubGl2ZXR2LnR2OjZmN2Y1MmVkNTViYTM5NDkuYTdkZjgxNjcxOGY5MDNhYzg4Y2QxYmIzOTE4OWRlYzE2MGNmYmQzOTI4MjU0NTRiNmUzZDVhNzQzNjgyZGZiYg
+#EXTINF:-1 tvg-chno="132" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Śląsk Wrocław vs Górnik Zabrze (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Śląsk Wrocław vs Górnik Zabrze (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%203%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f415/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNDE1OjE3OTcwNzY3MzA5Nzc6Y2RubGl2ZXR2LnR2OjhhMmYzNmNiMTgxMTY5NWQuZDM4ZDk3NmEzZTg0YTllM2MwNzNlMTc3NThlNTg4ODg1Y2M3NGNlOTZhNmU3NTQ4MDBlYjc0ZDYwYzg5ZjJhMg
+#EXTINF:-1 tvg-chno="133" tvg-id="Live.Event.us" tvg-name="[Motorsport]  (CDNLIVE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="▷ Sukan 2",[Motorsport]  (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%203%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f491/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNDkxOjE3OTcwNzY3Mzg4MjU6Y2RubGl2ZXR2LnR2Ojg2ZjQxYjA5OGIwMTk3NjEuMzg1NDE4MzY3ZTNjOWE3OWI5NzFlZTQ3NmE1MTE5YmE2OWZhYzU0MzYyODFlYzUwYjFlYjgxZGYyY2UzYTFlMg
