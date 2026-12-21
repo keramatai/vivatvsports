@@ -320,11 +320,7 @@ https://amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv/playlist/amg0
 https://world.lls.pbs.org/index.m3u8
 
 
-#EXTINF:-1 tvg-chno="174" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] Melbourne Stars vs Brisbane Heat (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] Melbourne Stars vs Brisbane Heat (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20Extra%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-chno="174" tvg-id="Darts.Dummy.us" tvg-name="[Darts]  (CDNLIVE)" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png" group-title="▷ Sukan 2",[Darts]  (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Action%20HD%20UK&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4be/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGJlOjE3OTc4MzI1ODkxMDI6Y2RubGl2ZXR2LnR2OmNlYTY4MzgxYjIxMmM1ZDMuNTkxYmRkODdkOWFiZDRiMDVkMTc0YjJjZjYzOTRhZDNlYjUxNGU3MzVjN2UxMTM2NjdlZDA1ODkyNjE5NjUwZg
-#EXTINF:-1 tvg-chno="175" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Macarthur vs Central Coast Mariner (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Macarthur vs Central Coast Mariner (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%202%20HD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c891/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODkxOjE3OTc4MzI1ODg4MTQ6Y2RubGl2ZXR2LnR2OjQxODgxMmFlMmRlNDFmNDguNDkyNjdjNmM3MGU0MzY4YTg3YTAwN2FmOGJmMDcyNzk2MzMxOTRhYTVlODdmMzNhM2QzNThjNjQ4ZjYwMzMyNA
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c86c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODZjOjE3OTc4NTU3MDU4ODU6Y2RubGl2ZXR2LnR2OjUyZDAwMjAzNjlkYjMzYjcuZTFmYmU5NDgyN2IyOTMyNDEzNDk4Y2RlZWYyZjYyMjc4NWUwZmI2Y2MwMThmNDM2MWQwZWIwNTc3NWIwYjUxMg
