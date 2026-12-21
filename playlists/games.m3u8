@@ -1,5 +1,13 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/keramatai/vivatvsports/refs/heads/default/scripts/epg.xml"
 #EXTINF:-1 tvg-chno="1" tvg-id="Darts.Dummy.us" tvg-name="[Darts]  (CDNLIVE)" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png" group-title="▷ Sukan 2",[Darts]  (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Action%20HD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20HD%20UK&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c86c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODZjOjE3OTc4NTU3MDU4ODU6Y2RubGl2ZXR2LnR2OjUyZDAwMjAzNjlkYjMzYjcuZTFmYmU5NDgyN2IyOTMyNDEzNDk4Y2RlZWYyZjYyMjc4NWUwZmI2Y2MwMThmNDM2MWQwZWIwNTc3NWIwYjUxMg
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c854/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU0OjE3OTc4OTA2MDk0MzE6Y2RubGl2ZXR2LnR2OmJhY2ZhN2UxZmFkNTRjYTAuZmRlZDgzNTRiNmNmMmFhZDA3NGUyNmQ4ODgwZjRiMGJlNzk0ODQ2ODg5YTczMzFiZTVhY2IzYjZmZjdkZWMyMg
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Athletic Club vs Real Beti (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Athletic Club vs Real Beti (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%201%20Ireland%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363ca48/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjYTQ4OjE3OTc4OTA2MDkzMDc6Y2RubGl2ZXR2LnR2OjRhMjQ5ZjQ5OTAxYzM3YWUuMzcyMzM5YTk3NTExNTNmYjY2ZjA0MDUyMTViNGQxZmIzNTAwODU0ZDRiOTExMzU5NDNiN2QzMjYwOTQ2ZDBhOQ
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 vs Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 vs Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20HD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c854/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODU0OjE3OTc4OTA2MDkxODE6Y2RubGl2ZXR2LnR2OmFiNWU4MjczNDE5N2RlOTguNDQyNmViMzdkMDU3NDJmZDgzZmNjZWYzOWRmNDBiMThhMTAwODBmODViMGNjMWI2OWY1Y2JkZjhiZGQzMGY0ZQ
