@@ -1,13 +1,13 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/keramatai/vivatvsports/refs/heads/default/scripts/epg.xml"
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Bengaluru vs RoundGlass Punjab (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Bengaluru vs RoundGlass Punjab (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=SONY%20TEN%202&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-chno="1" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] India vs Sri Lanka (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] India vs Sri Lanka (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=ASTRO%20CRICKET%20HD&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641118/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMTE4OjE3OTc5MzgwNzQ4MjQ6Y2RubGl2ZXR2LnR2OmVlZjQxMTgyNDBmNzdiM2EuNWQyMTMxNGI3NmNiNGI3MzFjNGExZTI2MThjNjhkYWFiNzZkMzY1NTdhMjg1ODEzMTI0NmQyZjc1ODhhNjBjOA
-#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Goa vs Mohun Bagan (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Goa vs Mohun Bagan (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=SONY%20TEN%202&code=&user=cdnlivetv&plan=free
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641062/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMDYyOjE3OTc5NjY3Mjk1NTE6Y2RubGl2ZXR2LnR2OmY5ZTAyMWU3Yzg1YzRiYmYuODdmZmE4OGRkZDFiZTE4MjVmYzNlMmFkZGY1MDBkYWQwYTc1NWFkM2M5MTZiNmFkNzc1YmVhOTI1NGYzNzhkMw
+#EXTINF:-1 tvg-chno="2" tvg-id="Darts.Dummy.us" tvg-name="[Darts]  (CDNLIVE)" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png" group-title="▷ Sukan 2",[Darts]  (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Action%20HD%20UK&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641118/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMTE4OjE3OTc5MzgwNzQ5NzE6Y2RubGl2ZXR2LnR2OmI5MTM2Yzc5NTlmNjIwYzguZTk2YmQyZGQwZWQ1M2IzNDYwNmExOWZkMzEyNjk0ODRlZDQxZmU2OGZlYjZiZWQ2MjNhYzljZTUyNTMzNDJiZg
-#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Sporting Braga vs Academico Viseu (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Sporting Braga vs Academico Viseu (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%203%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c86c/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODZjOjE3OTc5NjY3Mjk2NjU6Y2RubGl2ZXR2LnR2OmFjYmNmNTZjYWU3OTEzZmEuZWYyZjA4YThiOGZhMWVjM2ViMjRmZTkwMWVmZGFmY2ZmZWM2YTIwZDI0YTlmNmQyZjI2ZjEwNjM4Y2Q3NjFlOQ
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Inter Milan vs Lazio (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Inter Milan vs Lazio (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%201%20Ireland%20UK&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add8cd82d4a99e073943794/playlist.m3u8?token=NmFkZDhjZDgyZDRhOTllMDczOTQzNzk0OjE3OTc5MzgwNzUzMjg6Y2RubGl2ZXR2LnR2OmIxMjM5Y2EwY2NjYjBmZTMuMjk3ZGY5NTI3MTIwZDk2NGQyNzM3ZjI4MTcyMmRmZTdkOWZjYzcwMTJkODYzYTYwZmIyMTU2OTQyMmE2NmE5Yg
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363ca46/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjYTQ2OjE3OTc5NjY3MjkxNzY6Y2RubGl2ZXR2LnR2OjFhZjc4NzY1NzgyZjgzODAuMTc3ODdiNDQ0NzEzZjNjY2VhMTU0NjBjZDYzMDE2NTNjMjFjYWM1YjdjYmM2MjBiMzE5MjhmNmI3ZWQ0NTAwNA
