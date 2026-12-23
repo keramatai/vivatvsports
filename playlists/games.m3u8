@@ -1,13 +1,5 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/keramatai/vivatvsports/refs/heads/default/scripts/epg.xml"
-#EXTINF:-1 tvg-chno="1" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] Adelaide Strikers vs Sydney Thunder (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] Adelaide Strikers vs Sydney Thunder (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Kifisia vs Kalamata (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Kifisia vs Kalamata (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%204%20HD%20CY&code=cy&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf58/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU4OjE3OTgwMDE5Nzg1ODQ6Y2RubGl2ZXR2LnR2Ojc1MTk1N2UyOTY3M2RiYjYuMzI2MTA1MjgyMDA4Njg2MzI2ZTZhZGM0Y2ZkNWNmOWI3ZWU3Y2ZkYTBjZGNjMTNjYTk0YTFiOTFmYjRhNTk3NQ
-#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Bandırmaspor vs Gençlerbirliği (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Bandırmaspor vs Gençlerbirliği (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=A%20SPOR%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f582/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNTgyOjE3OTgwMDE5NzcxMzQ6Y2RubGl2ZXR2LnR2Ojg5ZmI2ZWNhMzY1NTY0NDQuNjJjYjA5YTM2M2MwMTY0YmZkNDE5NTE5Yjg2OTllMTY4ODQ5NDYzNDVmODY3ZDA0MDg1MjMzOWEwMjg3YTZkOQ
-#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Sivasspor vs Samsunspor (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Sivasspor vs Samsunspor (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=A%20SPOR%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f582/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmNTgyOjE3OTgwMDE5NzcyODQ6Y2RubGl2ZXR2LnR2OmFhNWFkNmNmYTQwZjgxMTQuNDZiZWRmNGFkNmUzYjBjYzIxYzU5Y2Q4YjVhNTk1NWZhZWY5NmU2ZmMzZmRlM2I2MGYyZDYxYjE2Mzk4Y2I3ZA
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e0736412cb/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMmNiOjE3OTgwMjM1MDI0MzM6Y2RubGl2ZXR2LnR2OjViMjg3YjM3ZjJiY2YxMDMuODI1OTE0MzdlNjMyOTMzMmY5NDNlNWJlOTRlNWE4MzA1N2Y0NThmMzc0OGY4MzNhNDZiNGRhZTNkMmI4OTRjMQ
