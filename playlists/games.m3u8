@@ -1,2 +1,13 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/keramatai/vivatvsports/refs/heads/default/scripts/epg.xml"
-
+#EXTINF:-1 tvg-chno="1" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] India vs Sri Lanka (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] India vs Sri Lanka (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%202%20NZ&code=nz&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641041/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMDQxOjE3OTgzNTE4Mzg0NTc6Y2RubGl2ZXR2LnR2OmRkODRkNTlhMjY1MGE0MzYuODVjZTlkYTFmNDQzNjc1ZGY3NGMxOTViZTUyYzc2Y2RmMWRiNmRmZWM2YjYzNzA5ODBlMDA4YzJhMDk0ZTIxYw
+#EXTINF:-1 tvg-chno="2" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] South Africa vs England 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] South Africa vs England 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20Extra%20FHD%20US&code=us&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf57/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU3OjE3OTgzNTE4MzgzMTQ6Y2RubGl2ZXR2LnR2OjVhZGY1MjJlYTUwMDU3NDcuMGMyNmRlYzIyY2UyNzVkMzU1NWY1ZmQwMTM5YjdhMTYxYzI1ZTk2YTM3Y2M1NzI0Y2U4MTZhZWNkYzVjZmJhMw
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Coventry City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Coventry City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Foot%20SD%20FR&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b22d4a99e07363fead/playlist.m3u8?token=NmFkZDQwYjIyZDRhOTllMDczNjNmZWFkOjE3OTgzNTE4MzgwNDQ6Y2RubGl2ZXR2LnR2OjlhODAxYTg2YjdmNGI0NzEuNTU4ODJjN2VhZmQzNzFkODU2MzAxN2FiNjczMzFhZmVkOTMxNWM5MmRjYTBhOTBiMjI3Y2MyNmVlMjNkMGNjMA
