@@ -15673,1549 +15673,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/3/5/16171539.jpg" />
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/1/7/16180718.jpg" />
   </programme>
-  <channel id="Premier.Sports.1.HD.ie">
-    <display-name lang="en">Premier Sports 1 HD</display-name>
-    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/premier-sports-1-uk.png" />
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1317_f.png" />
-    </channel>
-  <channel id="Premier.Sports.2.HD.ie">
-    <display-name lang="en">Premier Sports 2 HD</display-name>
-    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/premier-sports-2-uk.png" />
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1321_f.png" />
-    </channel>
-  <programme start="20261227000000 +0000" stop="20261227003000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">UEFA Champions League Magazine</title>
-    <sub-title lang="en">Episode 15</sub-title>
-    <desc lang="en">We explore an extraordinary 24 hours in the life of Arsenal's Gabriel Magalhaes. Plus, rapper and Gunners fan Tinie Tempah heads to the Emirates for a visit from Real Madrid.</desc>
-    <credits>
-      <producer>Nairn Salter</producer>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34658286~~2FEP012753330474,imi:d882bf6be703718aa9725c15921171dc86d99c7f/posterTile?imageVersion=AQeajQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S26 E15</episode-num>
-  </programme>
-  <programme start="20261227003000 +0000" stop="20261227010000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Camp Nou</sub-title>
-    <desc lang="en">Temples of Sport is a series focusing on iconic sporting venues around the globe.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30237292~~2FEP042563870024,imi:d7ab7765303f42c97a6c7c046d9142b8541d58d1/posterTile?imageVersion=8WQGiA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E20</episode-num>
-  </programme>
-  <programme start="20261227010000 +0000" stop="20261227030000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">UEFA Champions League Football</title>
-    <sub-title lang="en">Arsenal v Real Madrid</sub-title>
-    <desc lang="en">The Emirates Stadium sets the stage for this exciting UEFA Champions League phase encounter between Arsenal and Real Madrid.</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34665797~~2FEP013081534644,imi:16e1e207454ff32e74cfdc7f983a609fc4feb662/posterTile?imageVersion=bjnf6w&amp;w=200" />
-    <country lang="en">DE</country>
-    <episode-num system="onscreen">S2026 E121044</episode-num>
-  </programme>
-  <programme start="20261227030000 +0000" stop="20261227033000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Sporting Countdowns</title>
-    <sub-title lang="en">Episode 2</sub-title>
-    <desc lang="en">Watch the latest episode in the Sporting Countdowns series.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Sports Talk</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22516352~~2FEP042518260005,imi:874cd9a512cd70cc4f26e68e34ef07ae567387d2/posterTile?imageVersion=HpAfTg&amp;w=200" />
-    <episode-num system="onscreen">S1 E2</episode-num>
-  </programme>
-  <programme start="20261227033000 +0000" stop="20261227040000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Sporting Greats</title>
-    <sub-title lang="en">Episode 2</sub-title>
-    <desc lang="en">Watch the very best Sports people look back over their careers.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Biography</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22516360~~2FEP012852210068,imi:d7571053a20cd8d62470fdcf425b7b028cfd3cd4/posterTile?imageVersion=tHcv1g&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S4 E2</episode-num>
-  </programme>
-  <programme start="20261227040000 +0000" stop="20261227060000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Dragons v Cardiff</sub-title>
-    <desc lang="en">Rodney Parade hosts this Boxing Day Welsh derby between Dragons and Cardiff in the URC.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769085~~2FEP015003242259,imi:3e594a0767b5deca22f3baee2e25349bcc1b307d/posterTile?imageVersion=Y8Iveg&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122759</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261227060000 +0000" stop="20261227080000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL Hockey Tampa Bay Lightning at Florida Panthers</title>
-    <sub-title lang="en">Tampa Bay Lightning at Florida Panthers</sub-title>
-    <desc lang="en">The Florida Panthers play host to the Tampa Bay Lightning at Amerant Bank Arena in this NHL regular season meeting.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34796974~~2FEP012830217648,imi:520468c575cafdaca37b9fe9d2fe925373d51499/posterTile?imageVersion=TKz4vw&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E862</episode-num>
-  </programme>
-  <programme start="20261227080000 +0000" stop="20261227100000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL Hockey Vancouver Canucks at Calgary Flames</title>
-    <sub-title lang="en">Vancouver Canucks at Calgary Flames</sub-title>
-    <desc lang="en">The Calgary Flames and the Vancouver Canucks do battle in this NHL regular season matchup from Scotiabank Saddledome.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34888915~~2FEP012830217659,imi:456cb6294c068b6c9343a4d748c5b723ec201cf4/posterTile?imageVersion=TKz4vw&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E865</episode-num>
-  </programme>
-  <programme start="20261227100000 +0000" stop="20261227103000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Lord's Cricket Ground</sub-title>
-    <desc lang="en">Temples of Sport is a series focusing on iconic sporting venues around the globe.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30236292~~2FEP042563870015,imi:77cd7005d6a80a5d6440bcdb8334d357930f745a/posterTile?imageVersion=1tZ4dQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E4</episode-num>
-  </programme>
-  <programme start="20261227103000 +0000" stop="20261227122500 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Scottish Premiership Football</title>
-    <sub-title lang="en">Kilmarnock v Rangers</sub-title>
-    <desc lang="en">Kilmarnock and Rangers face off in this William Hill Premiership matchup from BBSP Stadium, Rugby Park.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769177~~2FEP017811791714,imi:54e12352117bbace4896767562701e97a65a2f9f/posterTile?imageVersion=u6MO7Q&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122614</episode-num>
-  </programme>
-  <programme start="20261227122500 +0000" stop="20261227125500 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Top 14 Highlights</title>
-    <sub-title lang="en">Round 12</sub-title>
-    <desc lang="en">Highlights of the latest round from the Top 14.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34712702~~2FEP020003000400,imi:7d05a33f5b3d1874955f896e3c15c14259586143/posterTile?imageVersion=V9VpdQ&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122200</episode-num>
-  </programme>
-  <programme start="20261227125500 +0000" stop="20261227145500 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Live: Top 14</title>
-    <sub-title lang="en">Section Paloise v ASM Clermont</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34756538~~2FEP013757030836,imi:4489f45ce2aa022a8c5f848c147a5e0d7a1405b3/posterTile?imageVersion=rIB4YA&amp;w=200" />
-    <episode-num system="onscreen">S2026 E122736</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261227145500 +0000" stop="20261227170000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Live: Top 14</title>
-    <sub-title lang="en">RC Vannes v Stade Rochelais</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34796835~~2FEP013757030840,imi:ba12340c935de71a5de877e6056fe8531ac4a0bd/posterTile?imageVersion=JvFWEQ&amp;w=200" />
-    <episode-num system="onscreen">S2026 E122740</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261227170000 +0000" stop="20261227194000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Live: United Rugby Championship</title>
-    <sub-title lang="en">Ulster v Connacht</sub-title>
-    <desc lang="en">Ulster welcome Connacht to Affidea Stadium for this interprovincial URC clash.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769070~~2FEP014669432682,imi:4ee16963b3e0630681587768bb0be680fddb7709/posterTile?imageVersion=k22axw&amp;w=200" />
-    <episode-num system="onscreen">S2026 E122782</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261227194000 +0000" stop="20261227221500 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Live: United Rugby Championship</title>
-    <sub-title lang="en">Munster v Leinster</sub-title>
-    <desc lang="en">Thomond Park sets the stage for the latest instalment of the monumental interprovincial URC rivalry between Munster and Leinster.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769076~~2FEP014669432683,imi:abb976a1f54662db5769ff54ba64efab506c61a1/posterTile?imageVersion=pP7gLA&amp;w=200" />
-    <episode-num system="onscreen">S2026 E122783</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261227221500 +0000" stop="20261227223000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">LaLiga Highlights</title>
-    <sub-title lang="en">Real Club Deportivo de A Coruña v Real Madrid</sub-title>
-    <desc lang="en">LALIGA match highlights.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34712644~~2FEP016246732754,imi:3dcddabb59e0542954bff8f2558b46cc6192487f/posterTile?imageVersion=086ryw&amp;w=200" />
-    <country lang="en">QA</country>
-    <episode-num system="onscreen">S2026 E122254</episode-num>
-  </programme>
-  <programme start="20261227223000 +0000" stop="20261227230000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Wembley Stadium</sub-title>
-    <desc lang="en">A look at Wembley, the stadium that hosts domestic cup finals and the English national team home matches.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30237270~~2FEP042563870021,imi:1bf463a8e75222b6f7ddba57c884d1f4c3aa7a9f/posterTile?imageVersion=ACrrfA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E17</episode-num>
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Benetton v Zebre Parma</sub-title>
-    <desc lang="en">Benetton and Zebre Parma meet at Stadio Monigo in this Italian URC derby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769095~~2FEP015003242261,imi:f6e33bc70fa3065ea20e744eac9152f48d13f407/posterTile?imageVersion=Y8Iveg&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122761</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261228010000 +0000" stop="20261228020000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL Hockey Top 20 Centers</title>
-    <sub-title lang="en">Top 20 Centers</sub-title>
-    <desc lang="en">Watch all the best NHL post-season action, as The NHL Awards Show and Draft Day bring the season to its conclusion.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34146171~~2FEP012830217456,imi:78d2bc8ce6faa08e43731131df3ae2580bab52ab/posterTile?imageVersion=kYetgg&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E535</episode-num>
-  </programme>
-  <programme start="20261228020000 +0000" stop="20261228040000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Top 14</title>
-    <sub-title lang="en">Racing 92 v Stade Français Paris</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34756580~~2FEP013807481151,imi:8d1641c1399fede6494a506502bf21118b85c9a8/posterTile?imageVersion=Tt7k7Q&amp;w=200" />
-    <country lang="en">FR</country>
-    <episode-num system="onscreen">S2026 E122651</episode-num>
-  </programme>
-  <programme start="20261228040000 +0000" stop="20261228060000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Top 14</title>
-    <sub-title lang="en">Stade Toulousain v RC Toulon</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34756587~~2FEP013807481152,imi:8e777306a15cf04636f23b181c8771c6de3a6416/posterTile?imageVersion=Tt7k7Q&amp;w=200" />
-    <country lang="en">FR</country>
-    <episode-num system="onscreen">S2026 E122852</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261228060000 +0000" stop="20261228080000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Top 14</title>
-    <sub-title lang="en">Section Paloise v ASM Clermont</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34737700~~2FEP013807481149,imi:2481c74d7e9ec01a625fe2981c6b886f5ba116cd/posterTile?imageVersion=Tt7k7Q&amp;w=200" />
-    <country lang="en">FR</country>
-    <episode-num system="onscreen">S2026 E122649</episode-num>
-  </programme>
-  <programme start="20261228080000 +0000" stop="20261228100000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Premier League</title>
-    <sub-title lang="en">Tottenham Hotspur v Bournemouth</sub-title>
-    <desc lang="en">Tottenham Hotspur and Bournemouth meet in this Premier League St. Stephen's Day clash from Tottenham Hotspur Stadium.</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769131~~2FEP012806984888,imi:0127ebd367ed9fa403f396088f04c5ed49d4c790/posterTile?imageVersion=60uGuA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E538</episode-num>
-  </programme>
-  <programme start="20261228100000 +0000" stop="20261228120000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL Hockey Boston Bruins at New Jersey Devils</title>
-    <sub-title lang="en">Boston Bruins at New Jersey Devils</sub-title>
-    <desc lang="en">Prudential Center is the venue for this NHL regular season fixture between the New Jersey Devils and the Boston Bruins.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776159~~2FEP012830217633,imi:06954eaa2b13fbc2e592075bb6cbdced97da6145/posterTile?imageVersion=hGjLwQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E867</episode-num>
-  </programme>
-  <programme start="20261228120000 +0000" stop="20261228140000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Benetton v Zebre Parma</sub-title>
-    <desc lang="en">Benetton and Zebre Parma meet at Stadio Monigo in this Italian URC derby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769095~~2FEP015003242261,imi:2cf320d88ff72794cce93a328bd7b5356365a6b8/posterTile?imageVersion=Y8Iveg&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122761</episode-num>
-  </programme>
-  <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL On The Fly</title>
-    <sub-title lang="en">Episode 243</sub-title>
-    <desc lang="en">Enjoy all the highlights from the previous evening's NHL action and stay informed with comprehensive post-game analysis, scores, interviews and breaking news.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34758264~~2FEP039622671188,imi:904584259b5e6d4eecc6bf8e4dabe15173bf4d2c/posterTile?imageVersion=miWjmg&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E243</episode-num>
-  </programme>
-  <programme start="20261228150000 +0000" stop="20261228153000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL Hockey Road to the Winter Classic</title>
-    <sub-title lang="en">Road to the Winter Classic</sub-title>
-    <desc lang="en">Behind-the-scenes docuseries following NHL rivals on and off the ice as they prep for the Winter Classic, from dressing-room tension to the build of an outdoor rink.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34726731~~2FEP012830217627,imi:b9c591b96381889eb61c17cbc1292a57a52d4731/posterTile?imageVersion=qz4ngA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E809</episode-num>
-  </programme>
-  <programme start="20261228153000 +0000" stop="20261228160000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL Hockey Road to the Winter Classic</title>
-    <sub-title lang="en">Road to the Winter Classic</sub-title>
-    <desc lang="en">Behind-the-scenes docuseries following NHL rivals on and off the ice as they prep for the Winter Classic, from dressing-room tension to the build of an outdoor rink.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34726736~~2FEP012830217628,imi:3e5039348db7c949e06c7697bcedbedfe6f949fb/posterTile?imageVersion=qKs1yQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E833</episode-num>
-  </programme>
-  <programme start="20261228160000 +0000" stop="20261228163000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Sporting Greats</title>
-    <sub-title lang="en">Episode 1</sub-title>
-    <desc lang="en">Watch the very best sportspeople look back over their careers.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Biography</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22516357~~2FEP012852210067,imi:d7433da6d3f8c6009bc09f82695ee75184376bdb/posterTile?imageVersion=m3Pbgw&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S4 E1</episode-num>
-  </programme>
-  <programme start="20261228163000 +0000" stop="20261228183000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Top 14</title>
-    <sub-title lang="en">RC Vannes v Stade Rochelais</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34756575~~2FEP013807481150,imi:122b73d8e0e8c3b8f6da40b99da55d7d99854bc7/posterTile?imageVersion=Tt7k7Q&amp;w=200" />
-    <country lang="en">FR</country>
-    <episode-num system="onscreen">S2026 E122750</episode-num>
-  </programme>
-  <programme start="20261228183000 +0000" stop="20261228190000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Sporting Greats</title>
-    <sub-title lang="en">Episode 2</sub-title>
-    <desc lang="en">Watch the very best Sports people look back over their careers.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Biography</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22516360~~2FEP012852210068,imi:144e87313b425077d4dc7dbc6d6e3f51300852c6/posterTile?imageVersion=tHcv1g&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S4 E2</episode-num>
-  </programme>
-  <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Scottish Premiership Football</title>
-    <sub-title lang="en">Kilmarnock v Rangers</sub-title>
-    <desc lang="en">Kilmarnock and Rangers face off in this William Hill Premiership matchup from BBSP Stadium, Rugby Park.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769177~~2FEP017811791714,imi:57cd2c5035f461e492513076e27539bb8fbdd596/posterTile?imageVersion=u6MO7Q&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122614</episode-num>
-  </programme>
-  <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Munster v Leinster</sub-title>
-    <desc lang="en">Thomond Park sets the stage for the latest instalment of the monumental interprovincial URC rivalry between Munster and Leinster.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769103~~2FEP015003242264,imi:35f93c7f2bacdcec70c9dd519394c0652882073b/posterTile?imageVersion=7STJsw&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122864</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261228230000 +0000" stop="20261228233000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Sporting Greats</title>
-    <sub-title lang="en">Episode 5</sub-title>
-    <desc lang="en">Watch the very best sportspeople look back over their careers.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Biography</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22599661~~2FEP012852210071,imi:2c38829cb7c066b85b5ddbeea048a408c3f249c8/posterTile?imageVersion=JdTlWA&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S4 E5</episode-num>
-  </programme>
-  <programme start="20261228233000 +0000" stop="20261229003000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL Hockey Top 20 Defensemen</title>
-    <sub-title lang="en">Top 20 Defensemen</sub-title>
-    <desc lang="en">Watch all the best NHL post-season action, as The NHL Awards Show and Draft Day bring the season to its conclusion.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34146178~~2FEP012830217457,imi:1c50415be3244deac0ec855adc4dc4de8fba7569/posterTile?imageVersion=RoJO8Q&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E536</episode-num>
-  </programme>
-  <programme start="20261229003000 +0000" stop="20261229023000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL Hockey Boston Bruins at New Jersey Devils</title>
-    <sub-title lang="en">Boston Bruins at New Jersey Devils</sub-title>
-    <desc lang="en">Prudential Center is the venue for this NHL regular season fixture between the New Jersey Devils and the Boston Bruins.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776159~~2FEP012830217633,imi:c0cc3ffb39de15f021591e8e63728867dc1362b3/posterTile?imageVersion=hGjLwQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E867</episode-num>
-  </programme>
-  <programme start="20261229023000 +0000" stop="20261229030000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Alpe D'Huez</sub-title>
-    <desc lang="en">Explore the epic history of France's Alpe d'Huez. From its gruelling 21-hairpin Tour de France cycling climb to its massive Olympic winter sports legacy, former stars explore what makes this peak a true sports temple.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30236301~~2FEP042563870016,imi:b75ebb7ca1f55673c391485a32c3845b5484fa76/posterTile?imageVersion=OH9_Tg&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E1</episode-num>
-  </programme>
-  <programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Sporting Countdowns</title>
-    <sub-title lang="en">Episode 4</sub-title>
-    <desc lang="en">Watch the latest episode in the Sporting Countdowns series.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Sports Talk</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22599634~~2FEP042518260007,imi:b2b38e8d08a625cf2603262b882a0e6bfa4c7705/posterTile?imageVersion=j0mHtQ&amp;w=200" />
-    <episode-num system="onscreen">S1 E4</episode-num>
-  </programme>
-  <programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Sporting Greats</title>
-    <sub-title lang="en">Episode 3</sub-title>
-    <desc lang="en">Watch the very best Sports people look back over their careers.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Biography</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22516361~~2FEP012852210069,imi:553d9e58ca93dfb7dc3542d3b08fedb4e707f397/posterTile?imageVersion=JdTlWA&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S4 E3</episode-num>
-  </programme>
-  <programme start="20261229040000 +0000" stop="20261229080000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Benetton v Zebre Parma</sub-title>
-    <desc lang="en">Benetton and Zebre Parma meet at Stadio Monigo in this Italian URC derby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769095~~2FEP015003242261,imi:f00b978e95d178412923fa8a1d66c2fffb8a627e/posterTile?imageVersion=Y8Iveg&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122761</episode-num>
-  </programme>
-  <programme start="20261229080000 +0000" stop="20261229100000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Scottish Premiership Football</title>
-    <sub-title lang="en">Kilmarnock v Rangers</sub-title>
-    <desc lang="en">Kilmarnock and Rangers face off in this William Hill Premiership matchup from BBSP Stadium, Rugby Park.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769177~~2FEP017811791714,imi:9389d6bee009bb8b64d423a7da9586814ea92618/posterTile?imageVersion=u6MO7Q&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122614</episode-num>
-  </programme>
-  <programme start="20261229100000 +0000" stop="20261229103000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Top 14 Highlights</title>
-    <sub-title lang="en">Round 13</sub-title>
-    <desc lang="en">Highlights of the latest round from the Top 14.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34759533~~2FEP020003000409,imi:25df393305410a7241f3571ac311cf8074dd42e8/posterTile?imageVersion=52qcEw&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122909</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261229103000 +0000" stop="20261229123000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL Hockey Los Angeles Kings at Vancouver Canucks</title>
-    <sub-title lang="en">Los Angeles Kings at Vancouver Canucks</sub-title>
-    <desc lang="en">The Vancouver Canucks and the Los Angeles Kings collide in this NHL regular season clash at Rogers Arena.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776186~~2FEP012830217636,imi:134fbe90e3ff69d2ac43d2cde0697257cdb3400f/posterTile?imageVersion=uBf5OA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E874</episode-num>
-  </programme>
-  <programme start="20261229123000 +0000" stop="20261229143000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Munster v Leinster</sub-title>
-    <desc lang="en">Thomond Park sets the stage for the latest instalment of the monumental interprovincial URC rivalry between Munster and Leinster.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769103~~2FEP015003242264,imi:64da2a4319a5819520fbfd51527c45a7ff399f29/posterTile?imageVersion=7STJsw&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122864</episode-num>
-  </programme>
-  <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL On The Fly</title>
-    <sub-title lang="en">Episode 245</sub-title>
-    <desc lang="en">Enjoy all the highlights from the previous evening's NHL action and stay informed with comprehensive post-game analysis, scores, interviews and breaking news.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34758265~~2FEP039622671189,imi:f7bd2d1a993bd22abb20592611520d66d19aa10f/posterTile?imageVersion=0n2Jtg&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E245</episode-num>
-  </programme>
-  <programme start="20261229150000 +0000" stop="20261229153000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">This is Hockey</title>
-    <sub-title lang="en">Argentina</sub-title>
-    <desc lang="en">From a fledgling ice rink in the capital city to outdoor ponds at the End of the World, Argentina's ice hockey program is growing from Buenos Aires to Ushuaia as a defiant contrast to a soccer-dominated nation.</desc>
-    <date>2024</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F28800944~~2FEP054059450003,imi:550f03edddd775e146d7a18af9d55444978ccf53/posterTile?imageVersion=wKIjYw&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E21</episode-num>
-  </programme>
-  <programme start="20261229153000 +0000" stop="20261229163000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL Hockey Top 20 Centers</title>
-    <sub-title lang="en">Top 20 Centers</sub-title>
-    <desc lang="en">Watch all the best NHL post-season action, as The NHL Awards Show and Draft Day bring the season to its conclusion.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34146171~~2FEP012830217456,imi:5285efaa1b9c7503d44222aabbe4a7c6ebb192c0/posterTile?imageVersion=kYetgg&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E535</episode-num>
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229183000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Scottish Premiership Football</title>
-    <sub-title lang="en">Kilmarnock v Rangers</sub-title>
-    <desc lang="en">Kilmarnock and Rangers face off in this William Hill Premiership matchup from BBSP Stadium, Rugby Park.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769177~~2FEP017811791714,imi:28e097d19302a6233aa646f37ccbb7054b9f6823/posterTile?imageVersion=u6MO7Q&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122614</episode-num>
-  </programme>
-  <programme start="20261229183000 +0000" stop="20261229203000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Ulster v Connacht</sub-title>
-    <desc lang="en">Ulster welcome Connacht to Affidea Stadium for this interprovincial URC clash.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769100~~2FEP015003242263,imi:6e3499151ba45f952221aedb9f09dda23e430fd2/posterTile?imageVersion=cbCqAw&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122963</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261229203000 +0000" stop="20261229223000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Benetton v Zebre Parma</sub-title>
-    <desc lang="en">Benetton and Zebre Parma meet at Stadio Monigo in this Italian URC derby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769095~~2FEP015003242261,imi:a8fd6ca3397514dc3d6faf3d635471a7172b6907/posterTile?imageVersion=Y8Iveg&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122761</episode-num>
-  </programme>
-  <programme start="20261229223000 +0000" stop="20261229230000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Sporting Greats</title>
-    <sub-title lang="en">Episode 6</sub-title>
-    <desc lang="en">This captivating retrospective explores the monumental career and global impact of a legendary Formula 1 icon. Weaving classic archival race footage with expert commentary, the episode chronicles his rise to dominance, his unparalleled record-breaking achievements on the track, and the enduring legacy he built as a true champion of motorsport.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Biography</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22673807~~2FEP012852210072,imi:fd79d0476004c1f5e7aa1bcc28b8440b9d2dc2b4/posterTile?imageVersion=RpcJ3A&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S4 E6</episode-num>
-  </programme>
-  <programme start="20261229230000 +0000" stop="20261230010000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Top 14</title>
-    <sub-title lang="en">RC Vannes v Stade Rochelais</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34756575~~2FEP013807481150,imi:2de2d08937d913fe3836d21497098be4bdec3c0f/posterTile?imageVersion=Tt7k7Q&amp;w=200" />
-    <country lang="en">FR</country>
-    <episode-num system="onscreen">S2026 E122750</episode-num>
-  </programme>
-  <programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL Hockey Los Angeles Kings at Vancouver Canucks</title>
-    <sub-title lang="en">Los Angeles Kings at Vancouver Canucks</sub-title>
-    <desc lang="en">The Vancouver Canucks and the Los Angeles Kings collide in this NHL regular season clash at Rogers Arena.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776186~~2FEP012830217636,imi:442665b80114026b1191e80a592fb2e837e60938/posterTile?imageVersion=uBf5OA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E874</episode-num>
-  </programme>
-  <programme start="20261230030000 +0000" stop="20261230033000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Sporting Countdowns</title>
-    <sub-title lang="en">Episode 8</sub-title>
-    <desc lang="en">Watch the latest episode in the Sporting Countdowns series.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Sports Talk</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22756689~~2FEP042518260011,imi:7ac7ca308facf2f8e0bb8233425e83ce2e2d59ad/posterTile?imageVersion=He4IiQ&amp;w=200" />
-    <episode-num system="onscreen">S1 E8</episode-num>
-  </programme>
-  <programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Sporting Greats</title>
-    <sub-title lang="en">Episode 9</sub-title>
-    <desc lang="en">Watch the very best Sports people look back over their careers.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Biography</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22756707~~2FEP012852210075,imi:0c55d805391d5f4375509c89e958f7cb0ff33d12/posterTile?imageVersion=tHcv1g&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S4 E9</episode-num>
-  </programme>
-  <programme start="20261230040000 +0000" stop="20261230060000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Edinburgh v Glasgow Warriors</sub-title>
-    <desc lang="en">Edinburgh and Glasgow Warriors meet at Scottish Gas Murrayfield in the URC as they battle for the 1872 Cup in the first leg of their annual derby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769098~~2FEP015003242262,imi:2bec9ec7cc7c01c1e77ef7d48e3f92f03dfce787/posterTile?imageVersion=cbCqAw&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122962</episode-num>
-  </programme>
-  <programme start="20261230060000 +0000" stop="20261230080000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Ulster v Connacht</sub-title>
-    <desc lang="en">Ulster welcome Connacht to Affidea Stadium for this interprovincial URC clash.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769100~~2FEP015003242263,imi:886bad29b2f034dea698da81ac22666fd3d1993c/posterTile?imageVersion=cbCqAw&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122963</episode-num>
-  </programme>
-  <programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">UEFA Europa and Conference League Magazine</title>
-    <sub-title lang="en">Episode 8</sub-title>
-    <desc lang="en">A round-up of all the latest action and stories from the UEFA Europa League and Conference League.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34768164~~2FEP044273040125,imi:6767e919df197efa5e57a2c77a350e67d114b252/posterTile?imageVersion=vkZFrg&amp;w=200" />
-    <country lang="en">DE</country>
-    <episode-num system="onscreen">S26 E8</episode-num>
-  </programme>
-  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Top 14 Highlights</title>
-    <sub-title lang="en">Round 13</sub-title>
-    <desc lang="en">Highlights of the latest round from the Top 14.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34759533~~2FEP020003000409,imi:a32441d07eb6ee0a58041aba7c4242b7c7005642/posterTile?imageVersion=52qcEw&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122909</episode-num>
-  </programme>
-  <programme start="20261230093000 +0000" stop="20261230103000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">URC in 60</title>
-    <sub-title lang="en">Round 8</sub-title>
-    <desc lang="en">Watch all the highlights of the last round of URC.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776412~~2FEP066049380008,imi:d7aa06035e6288eff5cc70adf8660810e3ba5849/posterTile?imageVersion=ffuUtA&amp;w=200" />
-    <episode-num system="onscreen">S2026 E123008</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261230103000 +0000" stop="20261230123000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL Hockey Toronto Maple Leafs at Anaheim Ducks</title>
-    <sub-title lang="en">Toronto Maple Leafs at Anaheim Ducks</sub-title>
-    <desc lang="en">The Anaheim Ducks welcome the Toronto Maple Leafs to Honda Center in this NHL regular season fixture.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776200~~2FEP012830217638,imi:aef9db84a79a305345b8a7b7d14fa1a71de445b5/posterTile?imageVersion=hqxi3A&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E878</episode-num>
-  </programme>
-  <programme start="20261230123000 +0000" stop="20261230143000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Scottish Premiership Football</title>
-    <sub-title lang="en">Kilmarnock v Rangers</sub-title>
-    <desc lang="en">Kilmarnock and Rangers face off in this William Hill Premiership matchup from BBSP Stadium, Rugby Park.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769177~~2FEP017811791714,imi:9009faa947ac00ecb20715642320ad9b8e2c7df2/posterTile?imageVersion=u6MO7Q&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122614</episode-num>
-  </programme>
-  <programme start="20261230143000 +0000" stop="20261230153000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">NHL On The Fly</title>
-    <sub-title lang="en">Episode 246</sub-title>
-    <desc lang="en">Enjoy all the highlights from the previous evening's NHL action and stay informed with comprehensive post-game analysis, scores, interviews and breaking news.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34758266~~2FEP039622671190,imi:563e6320d8b796b20dd8763c50841332643e7781/posterTile?imageVersion=1IXvQw&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E246</episode-num>
-  </programme>
-  <programme start="20261230153000 +0000" stop="20261230163000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Scottish Football Social Club</title>
-    <desc lang="en">Watch the latest episode of The Scottish Football Social Club.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34787001~~2FEP052436400100,imi:896f831815c44246a98d2e35e0a4ba06e763419c/posterTile?imageVersion=5buszQ&amp;w=200" />
-    <country lang="en">GB</country>
-  </programme>
-  <programme start="20261230163000 +0000" stop="20261230183000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Copa del Rey</title>
-    <sub-title lang="en">Round of 32: Real Zaragoza v Barcelona</sub-title>
-    <desc lang="en">Coverage of the Copa del Rey.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34737681~~2FEP014071210261,imi:6ead15c44af4c93763bc3900ff481ee317bb7b2f/posterTile?imageVersion=DJAsXA&amp;w=200" />
-    <episode-num system="onscreen">S2026 E121561</episode-num>
-  </programme>
-  <programme start="20261230183000 +0000" stop="20261230184000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">LaLiga Highlights</title>
-    <sub-title lang="en">Celta Vigo v Atlético Madrid</sub-title>
-    <desc lang="en">LALIGA match highlights.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34712635~~2FEP016246732751,imi:f821cdca326967659429521b72c0fa476708aeec/posterTile?imageVersion=086ryw&amp;w=200" />
-    <country lang="en">QA</country>
-    <episode-num system="onscreen">S2026 E122251</episode-num>
-  </programme>
-  <programme start="20261230184000 +0000" stop="20261230185000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">LaLiga Highlights</title>
-    <sub-title lang="en">Deportivo Alavés v Elche CF</sub-title>
-    <desc lang="en">LALIGA match highlights.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34712637~~2FEP016246732752,imi:f1f4dfdf2395ce22eeeb19fe0ab12bb3a4107715/posterTile?imageVersion=086ryw&amp;w=200" />
-    <country lang="en">QA</country>
-    <episode-num system="onscreen">S2026 E122252</episode-num>
-  </programme>
-  <programme start="20261230185000 +0000" stop="20261230190000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">LaLiga Highlights</title>
-    <sub-title lang="en">Athletic Club v Real Betis</sub-title>
-    <desc lang="en">LALIGA match highlights.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34712646~~2FEP016246732755,imi:b7e00b678d09cfbc5c93a39e92aaecd45e14eabd/posterTile?imageVersion=086ryw&amp;w=200" />
-    <country lang="en">QA</country>
-    <episode-num system="onscreen">S2026 E122255</episode-num>
-  </programme>
-  <programme start="20261230190000 +0000" stop="20261230221500 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Live: Scottish Premiership Football</title>
-    <sub-title lang="en">Dundee United v Celtic</sub-title>
-    <desc lang="en">Dundee United welcome Celtic to CalForth Construction Arena at Tannadice Park for this William Hill Premiership clash.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769170~~2FEP017811761053,imi:2405de956bf7e3291a54fec2cd8574eecc14d3de/posterTile?imageVersion=I3i_yA&amp;w=200" />
-    <episode-num system="onscreen">S2026 E123053</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261230221500 +0000" stop="20261230223000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">LaLiga Highlights</title>
-    <sub-title lang="en">Real Club Deportivo de A Coruña v Real Madrid</sub-title>
-    <desc lang="en">LALIGA match highlights.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34712644~~2FEP016246732754,imi:a633bba3235b358f74e06b0612627a422f37b7fb/posterTile?imageVersion=086ryw&amp;w=200" />
-    <country lang="en">QA</country>
-    <episode-num system="onscreen">S2026 E122254</episode-num>
-  </programme>
-  <programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">Football's Greatest</title>
-    <sub-title lang="en">Episode 5</sub-title>
-    <desc lang="en">Watch the greatest players from past years talk about their careers.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22599685~~2FEP012859490085,imi:f1bcf2e391371a2f15f653729b83c0c83e32152c/posterTile?imageVersion=tvVQcQ&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S1 E5</episode-num>
-  </programme>
-  <programme start="20261230230000 +0000" stop="20261231010000 +0000" channel="Premier.Sports.1.HD.ie">
-    <title lang="en">UEFA Europa League Football</title>
-    <sub-title lang="en">Bournemouth v Viktoria Plzen</sub-title>
-    <desc lang="en">Bournemouth and Viktoria Plzen face off in this UEFA Europa League phase contest from the Vitality Stadium.</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34666007~~2FEP013472332188,imi:4e78afe5f14244eff6d901894f734006d8468b1c/posterTile?imageVersion=GswxOA&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E121288</episode-num>
-  </programme>
-  <programme start="20261227000000 +0000" stop="20261227030000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Live: NHL Hockey</title>
-    <sub-title lang="en">Toronto Maple Leafs at Montreal Canadiens</sub-title>
-    <desc lang="en">Centre Bell is the venue for this NHL regular season fixture between the Montreal Canadiens and the Toronto Maple Leafs.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34775928~~2FEP013520127311,imi:9739f87d9cc9dd76f17447885c5b16cf3661f2b9/posterTile?imageVersion=GBv6bA&amp;w=200" />
-    <episode-num system="onscreen">S2026 E122711</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261227030000 +0000" stop="20261227033000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">This is Hockey</title>
-    <sub-title lang="en">Argentina</sub-title>
-    <desc lang="en">From a fledgling ice rink in the capital city to outdoor ponds at the End of the World, Argentina's ice hockey program is growing from Buenos Aires to Ushuaia as a defiant contrast to a soccer-dominated nation.</desc>
-    <date>2024</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F28800944~~2FEP054059450003,imi:0de11e419cac37500c7f817cdb884dd8477a6d34/posterTile?imageVersion=wKIjYw&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E21</episode-num>
-  </programme>
-  <programme start="20261227033000 +0000" stop="20261227040000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">This is Hockey</title>
-    <sub-title lang="en">Chile</sub-title>
-    <desc lang="en">Modern-day ice hockey played in Santiago can trace its origin to hockey-style games practiced by the indigenous Mapuche community since the 16th century.</desc>
-    <date>2024</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F28800950~~2FEP054059450004,imi:0eade9925814c1a17a46ddffb119ae4dc849c7f4/posterTile?imageVersion=PNSxhQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E22</episode-num>
-  </programme>
-  <programme start="20261227040000 +0000" stop="20261227060000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Ospreys v Scarlets</sub-title>
-    <desc lang="en">Ospreys and Scarlets renew their West Wales rivalry in this Boxing Day URC clash from St Helen's.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769088~~2FEP015003242260,imi:bdf5c505aba8f10f10018160cebb3fab2b9c0b60/posterTile?imageVersion=Y8Iveg&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122760</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261227060000 +0000" stop="20261227080000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Top 14</title>
-    <sub-title lang="en">Clermont Auvergne v Montpellier Hérault Rugby</sub-title>
-    <desc lang="en">Clermont Auvergne welcome Montpellier to Stade Marcel Michelin for this TOP 14 clash.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34712667~~2FEP013807481146,imi:42ec02472f562a9acde45b46b44d71d139d588ff/posterTile?imageVersion=dIjHkg&amp;w=200" />
-    <country lang="en">FR</country>
-    <episode-num system="onscreen">S2026 E122046</episode-num>
-  </programme>
-  <programme start="20261227080000 +0000" stop="20261227100000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL Hockey Toronto Maple Leafs at Montreal Canadiens</title>
-    <sub-title lang="en">Toronto Maple Leafs at Montreal Canadiens</sub-title>
-    <desc lang="en">Centre Bell is the venue for this NHL regular season fixture between the Montreal Canadiens and the Toronto Maple Leafs.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776128~~2FEP012830217630,imi:e087937f9f2032cc304e722d83439c94c5aa52da/posterTile?imageVersion=TKz4vw&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E860</episode-num>
-  </programme>
-  <programme start="20261227100000 +0000" stop="20261227120000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Dragons v Cardiff</sub-title>
-    <desc lang="en">Rodney Parade hosts this Boxing Day Welsh derby between Dragons and Cardiff in the URC.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769085~~2FEP015003242259,imi:2d6d23a0350449bab6c4f7b5b02ae22aac59bbe5/posterTile?imageVersion=Y8Iveg&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122759</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261227120000 +0000" stop="20261227140000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Ospreys v Scarlets</sub-title>
-    <desc lang="en">Ospreys and Scarlets renew their West Wales rivalry in this Boxing Day URC clash from St Helen's.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769088~~2FEP015003242260,imi:44b33f78fa2df6eca5089ce72c68d6a2ceb9f7d2/posterTile?imageVersion=Y8Iveg&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122760</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261227140000 +0000" stop="20261227173000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Live: United Rugby Championship</title>
-    <sub-title lang="en">Edinburgh v Glasgow Warriors</sub-title>
-    <desc lang="en">Edinburgh and Glasgow Warriors meet at Scottish Gas Murrayfield in the URC as they battle for the 1872 Cup in the first leg of their annual derby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769063~~2FEP014669432681,imi:c6824f39aeaf9892055486b962efeef82f47895c/posterTile?imageVersion=NRh7Jw&amp;w=200" />
-    <episode-num system="onscreen">S2026 E122781</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261227173000 +0000" stop="20261227190000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Live: Top 14</title>
-    <sub-title lang="en">Racing 92 v Stade Français Paris</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34756553~~2FEP013757030837,imi:e53b99a228d0d0d8b9638fbd2b624beb6c454be7/posterTile?imageVersion=gpyFWA&amp;w=200" />
-    <episode-num system="onscreen">S2026 E122737</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261227190000 +0000" stop="20261227193000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">St. Andrews Golf Course</sub-title>
-    <desc lang="en">Temples of Sport is a series focusing on iconic sporting venues around the globe.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30237254~~2FEP042563870018,imi:4de2c9ef6bf3581e431e19a629b52bd31bfd3250/posterTile?imageVersion=tfiQmA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E14</episode-num>
-  </programme>
-  <programme start="20261227193000 +0000" stop="20261227200000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Alpe D'Huez</sub-title>
-    <desc lang="en">Explore the epic history of France's Alpe d'Huez. From its gruelling 21-hairpin Tour de France cycling climb to its massive Olympic winter sports legacy, former stars explore what makes this peak a true sports temple.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30236301~~2FEP042563870016,imi:d6dfdf8bb2d8e96f142faff220cbe9fe3b123147/posterTile?imageVersion=OH9_Tg&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E1</episode-num>
-  </programme>
-  <programme start="20261227200000 +0000" stop="20261227220000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Live: Top 14</title>
-    <sub-title lang="en">Stade Toulousain v RC Toulon</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34796944~~2FEP013757030841,imi:d1c758b2e6cc2a225d3cd743800d86eb45f801f4/posterTile?imageVersion=KVzhXQ&amp;w=200" />
-    <episode-num system="onscreen">S2026 E122741</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL On The Fly</title>
-    <sub-title lang="en">Episode 242</sub-title>
-    <desc lang="en">Enjoy all the highlights from the previous evening's NHL action and stay informed with comprehensive post-game analysis, scores, interviews and breaking news.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34738294~~2FEP039622671187,imi:a50cc84882ea4b7c9c4fd40d059841729bc619ba/posterTile?imageVersion=2xvrbg&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E242</episode-num>
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228020000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Live: NHL Hockey</title>
-    <sub-title lang="en">Edmonton Oilers at Columbus Blue Jackets</sub-title>
-    <desc lang="en">The Columbus Blue Jackets welcome the Edmonton Oilers to Nationwide Arena in this NHL regular season fixture.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34775951~~2FEP013520127314,imi:74592a5de8b6e623be4f9866761b527b4f49a2e6/posterTile?imageVersion=doGv2w&amp;w=200" />
-    <episode-num system="onscreen">S2026 E122714</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261228020000 +0000" stop="20261228023000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">This is Hockey</title>
-    <sub-title lang="en">Jamaica</sub-title>
-    <desc lang="en">Jamaica has exported a vibrant culture and is home to legendary athletes in all sports around the world, including the first Jamaican-born NHL player Graeme Townshend, and Karl Subban, father of PK, Malcolm, and Jordan, all drafted to the NHL.</desc>
-    <date>2024</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F28800957~~2FEP054059450005,imi:ee25c407a67a0e1003f82e6b8c4fbe842ce8ea08/posterTile?imageVersion=nvGAJg&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E23</episode-num>
-  </programme>
-  <programme start="20261228023000 +0000" stop="20261228030000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">This is Hockey</title>
-    <sub-title lang="en">Mexico</sub-title>
-    <desc lang="en">The standard-bearer of ice hockey in Latin America with approximately ten hockey rinks across the country, Mexico has felt the weight of their crown in developing the game with just a small group of passionate hockey enthusiasts leading the charge.</desc>
-    <date>2024</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F28801001~~2FEP054059450009,imi:34ab3ae3901606979273433abe75b061c5cf170c/posterTile?imageVersion=PXG2mA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E30</episode-num>
-  </programme>
-  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Top 14</title>
-    <sub-title lang="en">Stade Toulousain v RC Toulon</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34756587~~2FEP013807481152,imi:ef3fc8d3841cc9b5c778f1b476f9b0b91ecdcdc9/posterTile?imageVersion=Tt7k7Q&amp;w=200" />
-    <country lang="en">FR</country>
-    <episode-num system="onscreen">S2026 E122852</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261228050000 +0000" stop="20261228053000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Ascot Racecourse</sub-title>
-    <desc lang="en">Temples of Sport is a series focusing on iconic sporting venues around the globe.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30236306~~2FEP042563870017,imi:1307552d092cea28540650ddff21e62a9525060d/posterTile?imageVersion=I0eBtg&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E3</episode-num>
-  </programme>
-  <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">St. Andrews Golf Course</sub-title>
-    <desc lang="en">Temples of Sport is a series focusing on iconic sporting venues around the globe.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30237254~~2FEP042563870018,imi:77a042035812ba54614620a8d4280c2a99280698/posterTile?imageVersion=tfiQmA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E14</episode-num>
-  </programme>
-  <programme start="20261228060000 +0000" stop="20261228080000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Top 14</title>
-    <sub-title lang="en">Section Paloise v ASM Clermont</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34737700~~2FEP013807481149,imi:91b35d581b7a395609985f82bd9f5653f095a237/posterTile?imageVersion=Tt7k7Q&amp;w=200" />
-    <country lang="en">FR</country>
-    <episode-num system="onscreen">S2026 E122649</episode-num>
-  </programme>
-  <programme start="20261228080000 +0000" stop="20261228100000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL Hockey Philadelphia Flyers at Chicago Blackhawks</title>
-    <sub-title lang="en">Philadelphia Flyers at Chicago Blackhawks</sub-title>
-    <desc lang="en">The Chicago Blackhawks and the Philadelphia Flyers collide in this NHL regular season clash at United Center.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776141~~2FEP012830217631,imi:e3847695faa051abfcbac724c87489cc5ffec3da/posterTile?imageVersion=hGjLwQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E861</episode-num>
-  </programme>
-  <programme start="20261228100000 +0000" stop="20261228103000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Alpe D'Huez</sub-title>
-    <desc lang="en">Explore the epic history of France's Alpe d'Huez. From its gruelling 21-hairpin Tour de France cycling climb to its massive Olympic winter sports legacy, former stars explore what makes this peak a true sports temple.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30236301~~2FEP042563870016,imi:74dc4182acbe30788d424d63a51279ac52573730/posterTile?imageVersion=OH9_Tg&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E1</episode-num>
-  </programme>
-  <programme start="20261228103000 +0000" stop="20261228123000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Dragons v Cardiff</sub-title>
-    <desc lang="en">Rodney Parade hosts this Boxing Day Welsh derby between Dragons and Cardiff in the URC.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769085~~2FEP015003242259,imi:1b01bf1d8c85074c7c657728bd6ac5f2cd204e06/posterTile?imageVersion=Y8Iveg&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122759</episode-num>
-  </programme>
-  <programme start="20261228123000 +0000" stop="20261228143000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Ospreys v Scarlets</sub-title>
-    <desc lang="en">Ospreys and Scarlets renew their West Wales rivalry in this Boxing Day URC clash from St Helen's.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769088~~2FEP015003242260,imi:45df76c07611b0b89dbe9b21e0b275a064a2a3e8/posterTile?imageVersion=Y8Iveg&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122760</episode-num>
-  </programme>
-  <programme start="20261228143000 +0000" stop="20261228150000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Football's Greatest</title>
-    <sub-title lang="en">Episode 1</sub-title>
-    <desc lang="en">Watch the greatest players from past years talk about their careers.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22516297~~2FEP012859490081,imi:6fd05f9b0e4ef62855de1178f31283e4bc85010b/posterTile?imageVersion=SXNGIA&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S1 E1</episode-num>
-  </programme>
-  <programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Top 14</title>
-    <sub-title lang="en">Section Paloise v ASM Clermont</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34737700~~2FEP013807481149,imi:e1846fe704dbdc48241fd3c07e02864b0cd8fd88/posterTile?imageVersion=Tt7k7Q&amp;w=200" />
-    <country lang="en">FR</country>
-    <episode-num system="onscreen">S2026 E122649</episode-num>
-  </programme>
-  <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL Hockey Edmonton Oilers at Columbus Blue Jackets</title>
-    <sub-title lang="en">Edmonton Oilers at Columbus Blue Jackets</sub-title>
-    <desc lang="en">The Columbus Blue Jackets welcome the Edmonton Oilers to Nationwide Arena in this NHL regular season fixture.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776149~~2FEP012830217632,imi:fb37fa9cd79326bcd83649a856225d25acf2d5a2/posterTile?imageVersion=hGjLwQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E866</episode-num>
-  </programme>
-  <programme start="20261228190000 +0000" stop="20261228220000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Live: NHL Hockey</title>
-    <sub-title lang="en">Vegas Golden Knights at Minnesota Wild</sub-title>
-    <desc lang="en">The Minnesota Wild and the Vegas Golden Knights face off in this NHL regular season clash from Grand Casino Arena.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34775974~~2FEP013520127316,imi:9cdb1e5cd2ef4e41ffa634c85dac7141ed91cb6e/posterTile?imageVersion=f5xG1g&amp;w=200" />
-    <episode-num system="onscreen">S2026 E122816</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261228220000 +0000" stop="20261228223000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Royal Birkdale Golf Course</sub-title>
-    <desc lang="en">Temples of Sport is a series focusing on iconic sporting venues around the globe.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30237277~~2FEP042563870022,imi:e8074ae0657a9eec37985f7b03d4a4c7fdc0dfc2/posterTile?imageVersion=CsmPKg&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E18</episode-num>
-  </programme>
-  <programme start="20261228223000 +0000" stop="20261228230000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Wembley Stadium</sub-title>
-    <desc lang="en">A look at Wembley, the stadium that hosts domestic cup finals and the English national team home matches.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30237270~~2FEP042563870021,imi:1f53609c5b070dc54adf3c22ab18d8d690bd833b/posterTile?imageVersion=ACrrfA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E17</episode-num>
-  </programme>
-  <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL Hockey Top 20 Defensemen</title>
-    <sub-title lang="en">Top 20 Defensemen</sub-title>
-    <desc lang="en">Watch all the best NHL post-season action, as The NHL Awards Show and Draft Day bring the season to its conclusion.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34146178~~2FEP012830217457,imi:f92f51a83e4b0fda9bc241c3f6628bf0a7981767/posterTile?imageVersion=RoJO8Q&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E536</episode-num>
-  </programme>
-  <programme start="20261229000000 +0000" stop="20261229030000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Live: NHL Hockey</title>
-    <sub-title lang="en">Edmonton Oilers at Washington Capitals</sub-title>
-    <desc lang="en">Coverage of the NHL season 2026/27.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34775983~~2FEP013520127317,imi:67673ad44cc151290e04a24fef4024cbb933470d/posterTile?imageVersion=nB1IQA&amp;w=200" />
-    <episode-num system="onscreen">S2026 E122917</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">This is Hockey</title>
-    <sub-title lang="en">Chile</sub-title>
-    <desc lang="en">Modern-day ice hockey played in Santiago can trace its origin to hockey-style games practiced by the indigenous Mapuche community since the 16th century.</desc>
-    <date>2024</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F28800950~~2FEP054059450004,imi:03c22edbd7750189edb0807b8efa7a886bf97163/posterTile?imageVersion=PNSxhQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E22</episode-num>
-  </programme>
-  <programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">This is Hockey</title>
-    <sub-title lang="en">Puerto Rico</sub-title>
-    <desc lang="en">The Puerto Rico Ice Hockey Federation sounds illogical but not to its leader and members who have enjoyed success and a growing interest on the island, which even hosted an NHL game in 2006. The issue is getting an ice surface back on the island.</desc>
-    <date>2024</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F28800973~~2FEP054059450006,imi:d940d5b6e438de962e817de8b91c55c9211e64a9/posterTile?imageVersion=ajLTzw&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E24</episode-num>
-  </programme>
-  <programme start="20261229040000 +0000" stop="20261229060000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL Hockey Vegas Golden Knights at Minnesota Wild</title>
-    <sub-title lang="en">Vegas Golden Knights at Minnesota Wild</sub-title>
-    <desc lang="en">The Minnesota Wild and the Vegas Golden Knights face off in this NHL regular season clash from Grand Casino Arena.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776168~~2FEP012830217634,imi:ea3b714d1b12d46e29551379cd7c5ed7422c4a38/posterTile?imageVersion=uBf5OA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E872</episode-num>
-  </programme>
-  <programme start="20261229060000 +0000" stop="20261229080000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Top 14</title>
-    <sub-title lang="en">RC Vannes v Stade Rochelais</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34756575~~2FEP013807481150,imi:d8858ca8df1e1ccff10f055ee965b55a0d508415/posterTile?imageVersion=Tt7k7Q&amp;w=200" />
-    <country lang="en">FR</country>
-    <episode-num system="onscreen">S2026 E122750</episode-num>
-  </programme>
-  <programme start="20261229080000 +0000" stop="20261229100000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL Hockey Vegas Golden Knights at Minnesota Wild</title>
-    <sub-title lang="en">Vegas Golden Knights at Minnesota Wild</sub-title>
-    <desc lang="en">The Minnesota Wild and the Vegas Golden Knights face off in this NHL regular season clash from Grand Casino Arena.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776168~~2FEP012830217634,imi:ad837eab9df5bd56b08ae4c8b5a02cafba26476b/posterTile?imageVersion=uBf5OA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E872</episode-num>
-  </programme>
-  <programme start="20261229100000 +0000" stop="20261229103000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Anfield</sub-title>
-    <desc lang="en">A look at Anfield, one of football's most iconic venues and the home of Liverpool FC.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30237267~~2FEP042563870020,imi:855725d42fec39e223e299aca63db8a8367ec85a/posterTile?imageVersion=5F6qcQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E16</episode-num>
-  </programme>
-  <programme start="20261229103000 +0000" stop="20261229123000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Edinburgh v Glasgow Warriors</sub-title>
-    <desc lang="en">Edinburgh and Glasgow Warriors meet at Scottish Gas Murrayfield in the URC as they battle for the 1872 Cup in the first leg of their annual derby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769098~~2FEP015003242262,imi:abc7e8aee72a0ca914af33426b9b8ec223f4591f/posterTile?imageVersion=cbCqAw&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122962</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261229123000 +0000" stop="20261229143000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Dragons v Cardiff</sub-title>
-    <desc lang="en">Rodney Parade hosts this Boxing Day Welsh derby between Dragons and Cardiff in the URC.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769085~~2FEP015003242259,imi:8a3263a1176100347a73b1536378d1a8553581bc/posterTile?imageVersion=Y8Iveg&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122759</episode-num>
-  </programme>
-  <programme start="20261229143000 +0000" stop="20261229163000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Scottish League Cup</title>
-    <sub-title lang="en">Final: Hibernian v Rangers</sub-title>
-    <desc lang="en">Hibernian and Rangers battle it out for silverware in the Premier Sports Cup Final at Barclays Hampden.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34668665~~2FEP015937270228,imi:b63d5571924c8c3c26c6ec8a11a93fe6a013af09/posterTile?imageVersion=MCNogw&amp;w=200" />
-    <episode-num system="onscreen">S2026 E121428</episode-num>
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Football's Greatest</title>
-    <sub-title lang="en">Episode 2</sub-title>
-    <desc lang="en">Watch the greatest players from past years talk about their careers.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22516298~~2FEP012859490082,imi:6ce28c94b71bbb8c4788936e64ade201668056b4/posterTile?imageVersion=WmM_bQ&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S1 E2</episode-num>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Top 14</title>
-    <sub-title lang="en">RC Vannes v Stade Rochelais</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34756575~~2FEP013807481150,imi:31a5d18f3fc05cbbb2f4cd037c0074121719d6b1/posterTile?imageVersion=Tt7k7Q&amp;w=200" />
-    <country lang="en">FR</country>
-    <episode-num system="onscreen">S2026 E122750</episode-num>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Elite Ice Hockey League</title>
-    <sub-title lang="en">Dundee Stars v Glasgow Clan</sub-title>
-    <desc lang="en">Coverage of the EIHL.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776431~~2FEP013883270376,imi:311d313516647f68d5a04f3aea41ddaa3b2f9038/posterTile?imageVersion=8dwV0Q&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122976</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Football's Greatest</title>
-    <sub-title lang="en">Episode 3</sub-title>
-    <desc lang="en">Watch the greatest players from past years talk about their careers.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22516299~~2FEP012859490083,imi:b1dfff3da9b46c48fd5233d1c1a87116d6507940/posterTile?imageVersion=z41ziQ&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S1 E3</episode-num>
-  </programme>
-  <programme start="20261229213000 +0000" stop="20261229220000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Football's Greatest</title>
-    <sub-title lang="en">Episode 4</sub-title>
-    <desc lang="en">Watch the greatest players from past years talk about their careers.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22599682~~2FEP012859490084,imi:70652be3d6394131bb5cea89261863aaf9a69e73/posterTile?imageVersion=2GOY_w&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S1 E4</episode-num>
-  </programme>
-  <programme start="20261229220000 +0000" stop="20261230000000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL Hockey Edmonton Oilers at Washington Capitals</title>
-    <sub-title lang="en">Edmonton Oilers at Washington Capitals</sub-title>
-    <desc lang="en">Coverage of the NHL season 2026/27.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776180~~2FEP012830217635,imi:8849af6176b40d3a54b7316563ae3a9bc776f7a9/posterTile?imageVersion=uBf5OA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E873</episode-num>
-  </programme>
-  <programme start="20261230000000 +0000" stop="20261230030000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Live: NHL Hockey</title>
-    <sub-title lang="en">Columbus Blue Jackets at Montreal Canadiens</sub-title>
-    <desc lang="en">Coverage of the NHL season 2026/27.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776004~~2FEP013520127319,imi:4e38fce55bc5669574d872f1bc9bde5ab4e82d56/posterTile?imageVersion=3fr9_A&amp;w=200" />
-    <episode-num system="onscreen">S2026 E123019</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261230030000 +0000" stop="20261230033000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">This is Hockey</title>
-    <sub-title lang="en">Puerto Rico</sub-title>
-    <desc lang="en">The Puerto Rico Ice Hockey Federation sounds illogical but not to its leader and members who have enjoyed success and a growing interest on the island, which even hosted an NHL game in 2006. The issue is getting an ice surface back on the island.</desc>
-    <date>2024</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F28800973~~2FEP054059450006,imi:30b0853df23b6b9aefa21e3ee21b2e520f2518dd/posterTile?imageVersion=ajLTzw&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E24</episode-num>
-  </programme>
-  <programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">This is Hockey</title>
-    <sub-title lang="en">Mexico</sub-title>
-    <desc lang="en">The standard-bearer of ice hockey in Latin America with approximately ten hockey rinks across the country, Mexico has felt the weight of their crown in developing the game with just a small group of passionate hockey enthusiasts leading the charge.</desc>
-    <date>2024</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F28801001~~2FEP054059450009,imi:146348334019a49fa74f3c7075b3b9341f1a4287/posterTile?imageVersion=PXG2mA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E30</episode-num>
-  </programme>
-  <programme start="20261230040000 +0000" stop="20261230060000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Edinburgh v Glasgow Warriors</sub-title>
-    <desc lang="en">Edinburgh and Glasgow Warriors meet at Scottish Gas Murrayfield in the URC as they battle for the 1872 Cup in the first leg of their annual derby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769098~~2FEP015003242262,imi:fe1f9f5960143cf734bed2daf3effa4cfa03a5ba/posterTile?imageVersion=cbCqAw&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122962</episode-num>
-  </programme>
-  <programme start="20261230060000 +0000" stop="20261230080000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Top 14</title>
-    <sub-title lang="en">Racing 92 v Stade Français Paris</sub-title>
-    <desc lang="en">Coverage of the Top 14, the top-tier league in French rugby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34756580~~2FEP013807481151,imi:0abdabcbce122c41b07881fbc26134f81098aa7e/posterTile?imageVersion=Tt7k7Q&amp;w=200" />
-    <country lang="en">FR</country>
-    <episode-num system="onscreen">S2026 E122651</episode-num>
-  </programme>
-  <programme start="20261230080000 +0000" stop="20261230100000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL Hockey Columbus Blue Jackets at Montreal Canadiens</title>
-    <sub-title lang="en">Columbus Blue Jackets at Montreal Canadiens</sub-title>
-    <desc lang="en">Coverage of the NHL season 2026/27.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776194~~2FEP012830217637,imi:4f7fe3d9bab4891ec4bc75105dad0667fe9f9f3b/posterTile?imageVersion=hqxi3A&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E877</episode-num>
-  </programme>
-  <programme start="20261230100000 +0000" stop="20261230103000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Ascot Racecourse</sub-title>
-    <desc lang="en">Temples of Sport is a series focusing on iconic sporting venues around the globe.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30236306~~2FEP042563870017,imi:fc081e447603ef0500e087b3e1b6dfe37fd9fce4/posterTile?imageVersion=I0eBtg&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E3</episode-num>
-  </programme>
-  <programme start="20261230103000 +0000" stop="20261230123000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Copa del Rey</title>
-    <sub-title lang="en">Round of 32: Reus FCR v Real Sociedad</sub-title>
-    <desc lang="en">Coverage of the Copa del Rey.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34737686~~2FEP014071210262,imi:a1fc1b808db53fff89a18f9503cd8b11f53d7c2f/posterTile?imageVersion=DJAsXA&amp;w=200" />
-    <episode-num system="onscreen">S2026 E121762</episode-num>
-  </programme>
-  <programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Football's Greatest</title>
-    <sub-title lang="en">Episode 7</sub-title>
-    <desc lang="en">Watch the greatest players from past years talk about their careers.</desc>
-    <date>2022</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F22673777~~2FEP012859490087,imi:bcbca49092386972f0a17115b608a729944cc1bf/posterTile?imageVersion=2GOY_w&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S1 E7</episode-num>
-  </programme>
-  <programme start="20261230130000 +0000" stop="20261230150000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">United Rugby Championship</title>
-    <sub-title lang="en">Edinburgh v Glasgow Warriors</sub-title>
-    <desc lang="en">Edinburgh and Glasgow Warriors meet at Scottish Gas Murrayfield in the URC as they battle for the 1872 Cup in the first leg of their annual derby.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Rugby Union</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34769098~~2FEP015003242262,imi:6625284cc48389be40d64e1965bc7cbd12fe1128/posterTile?imageVersion=cbCqAw&amp;w=200" />
-    <country lang="en">GB</country>
-    <episode-num system="onscreen">S2026 E122962</episode-num>
-  </programme>
-  <programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Melbourne Cricket Ground</sub-title>
-    <desc lang="en">Temples of Sport is a series focusing on iconic sporting venues around the globe.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30237280~~2FEP042563870023,imi:7d2e9e5672620c4272384905b94edd976cb83723/posterTile?imageVersion=6trKIQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E19</episode-num>
-  </programme>
-  <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Temples of Sport</title>
-    <sub-title lang="en">Wembley Stadium</sub-title>
-    <desc lang="en">A look at Wembley, the stadium that hosts domestic cup finals and the English national team home matches.</desc>
-    <date>2025</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Documentary</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F30237270~~2FEP042563870021,imi:736430e25b91c139550da6732795d147ba5e1a96/posterTile?imageVersion=ACrrfA&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">S2 E17</episode-num>
-  </programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL Hockey Stanley Cup Film 2026</title>
-    <sub-title lang="en">Stanley Cup Film 2026</sub-title>
-    <desc lang="en">Watch all the best NHL post-season action, as The NHL Awards Show and Draft Day bring the season to its conclusion.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34137451~~2FEP012830217453,imi:6d85e297794c58a94e932aa71eb99ec9da5519e1/posterTile?imageVersion=vh77yQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E546</episode-num>
-  </programme>
-  <programme start="20261230170000 +0000" stop="20261230171500 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">LaLiga Highlights</title>
-    <sub-title lang="en">Deportivo Alavés v Elche CF</sub-title>
-    <desc lang="en">LALIGA match highlights.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34712637~~2FEP016246732752,imi:00d53220bf6c5d878ee999452dc21ddcdadcd9a1/posterTile?imageVersion=086ryw&amp;w=200" />
-    <country lang="en">QA</country>
-    <episode-num system="onscreen">S2026 E122252</episode-num>
-  </programme>
-  <programme start="20261230171500 +0000" stop="20261230191500 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL Hockey Columbus Blue Jackets at Montreal Canadiens</title>
-    <sub-title lang="en">Columbus Blue Jackets at Montreal Canadiens</sub-title>
-    <desc lang="en">Coverage of the NHL season 2026/27.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776194~~2FEP012830217637,imi:a6d93037ecbb148b473b781edeabcabcd756b4ef/posterTile?imageVersion=hqxi3A&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E877</episode-num>
-  </programme>
-  <programme start="20261230191500 +0000" stop="20261230221500 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">Live: Elite Ice Hockey League</title>
-    <sub-title lang="en">Glasgow Clan v Belfast Giants</sub-title>
-    <desc lang="en">Braehead Arena hosts this Motorpoint Elite League clash between the Glasgow Clan and the Belfast Giants.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34776440~~2FEP013882410166,imi:8729762e8bc8151cad464ad7a6e34b4c626fe8f1/posterTile?imageVersion=KAksww&amp;w=200" />
-    <episode-num system="onscreen">S2026 E123066</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme start="20261230221500 +0000" stop="20261230224500 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL Hockey Road to the Winter Classic</title>
-    <sub-title lang="en">Road to the Winter Classic</sub-title>
-    <desc lang="en">Behind-the-scenes docuseries following NHL rivals on and off the ice as they prep for the Winter Classic, from dressing-room tension to the build of an outdoor rink.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34726738~~2FEP012830217629,imi:7c1557fa9defb3dc651701cd3f7108f52b553380/posterTile?imageVersion=fIrphw&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E859</episode-num>
-  </programme>
-  <programme start="20261230224500 +0000" stop="20261230230000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">LaLiga Highlights</title>
-    <sub-title lang="en">Getafe CF v Levante UD</sub-title>
-    <desc lang="en">LALIGA match highlights.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Soccer</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34712641~~2FEP016246732753,imi:ab1722e2f2bbc0861ccd63cc7ff9b1afe66fb5bb/posterTile?imageVersion=086ryw&amp;w=200" />
-    <country lang="en">QA</country>
-    <episode-num system="onscreen">S2026 E122253</episode-num>
-  </programme>
-  <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="Premier.Sports.2.HD.ie">
-    <title lang="en">NHL Hockey Top 20 Wings</title>
-    <sub-title lang="en">Top 20 Wings</sub-title>
-    <desc lang="en">Watch all the best NHL post-season action, as The NHL Awards Show and Draft Day bring the season to its conclusion.</desc>
-    <date>2026</date>
-    <category lang="en">Sport</category>
-    <category lang="en">Ice Hockey</category>
-    <icon src="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/intent/crid:~~2F~~2Fgn.tv~~2F34146167~~2FEP012830217455,imi:040f7825a2cb11fddc2b28a8ac860c32c318ed8d/posterTile?imageVersion=RakoDQ&amp;w=200" />
-    <country lang="en">US</country>
-    <episode-num system="onscreen">E534</episode-num>
-  </programme>
   <channel id="plex.tv.ION.plex">
     <display-name lang="en">ION</display-name>
     <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/ion-television-us.png" />
@@ -36484,11 +34941,6 @@
     <icon src="http://dtil.tmsimg.com/assets/s59976_ll_h15_aa.png?w=360&amp;h=270" />
     <display-name lang="en">ESPNEWS HD</display-name>
   </channel>
-  <channel id="NFL.RedZone.HD.us2">
-    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nfl-red-zone-us.png" />
-    <icon src="http://dtil.tmsimg.com/assets/s65025_ll_h9_aa.png?w=360&amp;h=270" />
-    <display-name lang="en">NFL RedZone HD</display-name>
-  </channel>
   <channel id="Revolt.HD.us2">
     <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/revolt-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s83098_ll_h15_ac.png?w=360&amp;h=270" />
@@ -36500,7 +34952,7 @@
     <display-name lang="en">ACE TV</display-name>
   </channel>
   <channel id="CBS.Sports.Network.HD.us2">
-    <icon src="https://images.open-epg.com/45504.png" />
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cbs-sports-network-us.png" />
     <icon src="http://dtil.tmsimg.com/assets/s59250_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">CBS Sports Network HD</display-name>
   </channel>
@@ -36588,6 +35040,11 @@
     <icon src="https://images.open-epg.com/56346.png" />
     <icon src="http://dtil.tmsimg.com/assets/s101364_ll_h15_ac.png?w=360&amp;h=270" />
     <display-name lang="en">PBS KIDS HD</display-name>
+  </channel>
+  <channel id="FS2.HD.us2">
+    <icon src="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-sports-2-us.png" />
+    <icon src="http://dtil.tmsimg.com/assets/s59305_ll_h15_aa.png?w=360&amp;h=270" />
+    <display-name lang="en">FS2 HD</display-name>
   </channel>
   <channel id="Laff.us2">
     <icon src="https://dtil.tmsimg.com/assets/GNLZZGG002NRDSC.png?w=512&amp;h=270" />
@@ -73419,6 +71876,699 @@
     <icon src="http://dtil.tmsimg.com/assets/p17519019_b_h10_aa.jpg?w=960&amp;h=540" />
     <premiere lang="en" />
   </programme>
+  <programme channel="FS2.HD.us2" start="20261226060000 +0000" stop="20261226070000 +0000">
+    <title lang="en">The Auto Show</title>
+    <sub-title lang="en">Los Angeles 2026</sub-title>
+    <desc lang="en">A look at leading car manufacturers debuting new and updated models.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto</category>
+    <icon src="http://dtil.tmsimg.com/assets/p12409410_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="FS2.HD.us2" start="20261226070000 +0000" stop="20261226080000 +0000">
+    <title lang="en">NHRA Sportsman Series</title>
+    <sub-title lang="en">2026 Lucas Oil Series - Champions Edition</sub-title>
+    <desc lang="en">Join NHRA as we honor the champions of every 2026 Lucas Oil Drag Racing Series category and relive the thrilling performances, unforgettable victories and standout moments from the season's biggest Sportsman specialty events.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11680006_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E16</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261226080000 +0000" stop="20261226090000 +0000">
+    <title lang="en">NHRA Sportsman Series</title>
+    <sub-title lang="en">Top 10 Moments of Lucas Oil Series</sub-title>
+    <desc lang="en">Join NHRA as we celebrate the champions of the 2026 Lucas Oil Drag Racing Series and look back at the defining moments that led to championship glory.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11680006_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E15</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261226090000 +0000" stop="20261226120000 +0000">
+    <title lang="en">NHRA Drag Racing</title>
+    <desc lang="en">In-N-Out Burger Pomona Dragstrip.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Drag racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003RT89P.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261226120000 +0000" stop="20261226130000 +0000">
+    <title lang="en">Suárez</title>
+    <desc lang="en">Set against NASCAR's historic 2025 Mexico City race, this story follows Daniel's emotional homecoming as he returns to the country that shaped him, racing not just for victory, but for something far greater.</desc>
+    <date>2026</date>
+    <category lang="en">Special</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34065727_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+  </programme>
+  <programme channel="FS2.HD.us2" start="20261226130000 +0000" stop="20261226140000 +0000">
+    <title lang="en">We've Lost Dale Earnhardt: 25 Years Later</title>
+    <desc lang="en">In the 25 years since the death of Dale Earnhardt, much about NASCAR has changed... and much has stayed the same. Earnhardt's friends, competitors, and fans, as well as current drivers, reflect on the Intimidator's life, legacy, and lasting impact.</desc>
+    <date>2026</date>
+    <category lang="en">Special</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p32145567_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261226140000 +0000" stop="20261226170000 +0000">
+    <title lang="en">2026 Daytona 500</title>
+    <desc lang="en">Daytona International Speedway meets Speedweeks for the 68th Daytona 500. This 200-lap classic features a 41-car field led by two-time defending winner William Byron and reigning Cup Series champion Kyle Larson on the 2.5-mile superspeedway.</desc>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p31991996_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />  <rating system="Krajowa Rada Radiofonii i Telewizji">
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme channel="FS2.HD.us2" start="20261226170000 +0000" stop="20261226180000 +0000">
+    <title lang="en">All In: Indycar</title>
+    <sub-title lang="en">The Echoes of Expectations</sub-title>
+    <desc lang="en">Alex Palou starts his title defense with a win at St. Petersburg while rookie Mick Schumacher and veteran Graham Rahal face the shared weight of their legendary family names. At Barber, Scott McLaughlin survives a massive crash in a high-stakes season. Alex Palou wins St. Petersburg. Rookie Schumacher and veteran Rahal face family pressure.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33059936_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E4</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261226180000 +0000" stop="20261226183000 +0000">
+    <title lang="en">All In: Indycar</title>
+    <sub-title lang="en">The McLaren Hot Seat</sub-title>
+    <desc lang="en">As Arrow McLaren navigates the $20 million Alex Palou fallout, newcomer Nolan Siegel steps into the spotlight under intense F1-level pressure. Zak Brown demands perfection on the streets of Long Beach while Pato O'Ward and Christian Lundgaard hunt for a championship edge. Arrow McLaren faces pressure as Nolan Siegel rises, with Pato O'Ward seeking a championship edge.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33059936_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E5</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261226183000 +0000" stop="20261226193000 +0000">
+    <title lang="en">All In: Indycar</title>
+    <sub-title lang="en">The Road to the 500</sub-title>
+    <desc lang="en">As the calendar turns to May, the stakes have never been higher across the paddock. From the Indy Road Course to the greatest spectacle in racing, the Indianapolis 500, "All In" brings you inside the most pressure packed month of the season.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33059936_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E8</episode-num>
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+  </programme>
+  <programme channel="FS2.HD.us2" start="20261226193000 +0000" stop="20261226200000 +0000">
+    <title lang="en">All In: Indycar</title>
+    <sub-title lang="en">The Apex of Silly Season</sub-title>
+    <desc lang="en">In the aftermath of the Indy 500, Santino Ferrucci tries to live up to the name of AJ Foyt Racing, Felix Rosenqvist announces his decision from Meyer Shank Racing, and multi-race winner Christian Lundgaard discovers that winning may not be enough to keep his seat at Arrow McLaren.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33059936_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E12</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261226200000 +0000" stop="20261226203000 +0000">
+    <title lang="en">All In: Indycar</title>
+    <sub-title lang="en">The Great Danes</sub-title>
+    <desc lang="en">Danish drivers Christian Rasmussen and Christian Lundgaard are superstars in the making—each with their own unique skill sets on Ovals and Road Courses; as Rasmussen battles to turn his season around, Lundgaard blocks out the noise surrounding his surprising departure from Arrow McLaren.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33059936_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E16</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261226203000 +0000" stop="20261226210000 +0000">
+    <title lang="en">All In: Indycar</title>
+    <sub-title lang="en">The American Dream</sub-title>
+    <desc lang="en">As motorsports history unfolds within the nation's capital, superstar in the making, David Malukas, readies himself for one of the biggest tests of his young career.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33059936_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E18</episode-num>
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="FS2.HD.us2" start="20261226210000 +0000" stop="20261226213000 +0000">
+    <title lang="en">All In: Indycar</title>
+    <sub-title lang="en">The Future Starts Now</sub-title>
+    <desc lang="en">After capturing his 5th NTT IndyCar Series Championship in Milwaukee, the final race of the season at Laguna Seca has turned into a celebration of Alex Palou's dominance. All eyes turn to the Battle for P2, where the next challenger hopes to emerge.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33059936_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E20</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261226213000 +0000" stop="20261226220000 +0000">
+    <title lang="en">IndyCar Racing</title>
+    <desc lang="en">Six Oscar Mayer Wienermobiles race in the second annual Wienie 500 at Indianapolis Motor Speedway. Each car represents a different favorite hot dog - Corn Dog, Chi Dog, N.Y. Dog, Chili Dog, Seattle Dog and Slaw Dog, the reigning champion.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p32687708_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261226220000 +0000" stop="20261227010000 +0000">
+    <title lang="en">The 110th Running of the Indianapolis 500</title>
+    <desc lang="en">The IndyCar Series runs its crown jewel event, the 110th Indianapolis 500.</desc>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p32415235_b_h8_aa.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227010000 +0000" stop="20261227030000 +0000">
+    <title lang="en">IndyCar Racing</title>
+    <desc lang="en">The inaugural Freedom 250 Grand Prix of Washington, D.C., begins at National Mall Street Circuit. Álex Palou, Pato O'Ward, Will Power and 22 drivers take on the 1.7-mile layout down Constitution Avenue and around the National Mall.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p737330_b_h8_ai.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227030000 +0000" stop="20261227040000 +0000">
+    <title lang="en">Golf Internet Invitational 2026</title>
+    <desc lang="en">The Internet Invitational field in 2026 has expanded to 64 players, again featuring content creators, predominantly YouTube golfers but also former professional athletes. From Big Cedar Lodge in Ridgedale, Mo.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Classic Sport Event</category>
+    <category lang="en">Golf</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34375251_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227040000 +0000" stop="20261227050000 +0000">
+    <title lang="en">Golf Internet Invitational 2026</title>
+    <desc lang="en">The Internet Invitational field in 2026 has expanded to 64 players, again featuring content creators, predominantly YouTube golfers but also former professional athletes. From Big Cedar Lodge in Ridgedale, Mo.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Classic Sport Event</category>
+    <category lang="en">Golf</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34375251_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227050000 +0000" stop="20261227080000 +0000">
+    <title lang="en">Greatest Games: College Football</title>
+    <desc lang="en">Quarterback Devon Dampier accounted for four touchdowns and running back Daniel Bray rushed for 197 yards to keep No. 2 Utah undefeated.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Classic Sport Event</category>
+    <category lang="en">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18195036_b_h10_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E8</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227080000 +0000" stop="20261227110000 +0000">
+    <title lang="en">Greatest Games: College Football</title>
+    <desc lang="en">Both teams combined for 1,114 yards of offense, with Iowa State quarterback Jaylen Raynor throwing for three touchdowns and running in one, while Oklahoma State quarterback Drew Mestemaker threw five touchdown passes.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Classic Sport Event</category>
+    <category lang="en">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18195036_b_h10_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E5</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227110000 +0000" stop="20261227140000 +0000">
+    <title lang="en">Greatest Games: College Football</title>
+    <desc lang="en">Purdue running back Fame Ijeboi pounded out 114 rushing yards and three touchdowns, sparking a 10-point fourth-quarter rally that sent the game to overtime.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Classic Sport Event</category>
+    <category lang="en">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18195036_b_h10_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E2</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227140000 +0000" stop="20261227150000 +0000">
+    <title lang="en">College Football</title>
+    <desc lang="en">The No. 5 Indiana Hoosiers host the No. 4 Ohio State Buckeyes for a top-five Big Ten conference showdown. The Hoosiers and Buckeyes are both 3-0 in league play. Indiana relies on Josh Hoover to lead the team, while Julian Sayin leads Ohio State.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG0036YV5J.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227150000 +0000" stop="20261227153000 +0000">
+    <title lang="en">Stihl Timbersports</title>
+    <desc lang="en">From Virginia Beach, Va. - The top female athletes in Canada &amp; U.S. compete to see who will raise the North American Women's Cup.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Anthology</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8367265_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+  </programme>
+  <programme channel="FS2.HD.us2" start="20261227153000 +0000" stop="20261227160000 +0000">
+    <title lang="en">Stihl Timbersports</title>
+    <desc lang="en">From Virginia Beach, Va - The Top Male Athletes in Canada &amp; U.S. compete in a test of strength and speed to see who will come out on top.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Anthology</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8367265_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227160000 +0000" stop="20261227163000 +0000">
+    <title lang="en">Stihl Timbersports</title>
+    <sub-title lang="en">Women's World Championship</sub-title>
+    <desc lang="en">From Budapest, Hungary - The best in the world compete across 4 disciplines to see which athlete and country will be crowned champion.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8367265_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227163000 +0000" stop="20261227170000 +0000">
+    <title lang="en">Stihl Timbersports</title>
+    <sub-title lang="en">World Trophy</sub-title>
+    <desc lang="en">From Budapest, Hungary - The world is the stage for athletes to compete head-to-head - who will rise to the top in the Ultimate Test in Lumberjack Competition.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8367265_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227170000 +0000" stop="20261227180000 +0000">
+    <title lang="en">Golf Internet Invitational 2026</title>
+    <desc lang="en">The Internet Invitational field in 2026 has expanded to 64 players, again featuring content creators, predominantly YouTube golfers but also former professional athletes. From Big Cedar Lodge in Ridgedale, Mo.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Classic Sport Event</category>
+    <category lang="en">Golf</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34375251_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227180000 +0000" stop="20261227190000 +0000">
+    <title lang="en">Golf Internet Invitational 2026</title>
+    <desc lang="en">The Internet Invitational field in 2026 has expanded to 64 players, again featuring content creators, predominantly YouTube golfers but also former professional athletes. From Big Cedar Lodge in Ridgedale, Mo.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Classic Sport Event</category>
+    <category lang="en">Golf</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34375251_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227190000 +0000" stop="20261227220000 +0000">
+    <title lang="en">NHRA Drag Racing</title>
+    <desc lang="en">Coverage of drag racing action from the National Hot Rod Association.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Drag racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8154699_b_h8_af.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261227220000 +0000" stop="20261228010000 +0000">
+    <title lang="en">NHRA Drag Racing</title>
+    <desc lang="en">From Indianapolis.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Drag racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003NZV74.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228010000 +0000" stop="20261228040000 +0000">
+    <title lang="en">NHRA Drag Racing</title>
+    <desc lang="en">In-N-Out Burger Pomona Dragstrip.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Drag racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003RT89P.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228040000 +0000" stop="20261228050000 +0000">
+    <title lang="en">NHRA Sportsman Series</title>
+    <sub-title lang="en">Top 10 Moments of Lucas Oil Series</sub-title>
+    <desc lang="en">Join NHRA as we celebrate the champions of the 2026 Lucas Oil Drag Racing Series and look back at the defining moments that led to championship glory.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11680006_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E15</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228050000 +0000" stop="20261228060000 +0000">
+    <title lang="en">Pokerstars Big Game on Tour</title>
+    <sub-title lang="en">Episode 6</sub-title>
+    <desc lang="en">Comedian Tony Hinchcliffe headlines in Vegas, playing poker with stars and a new Loose Cannon.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Poker</category>
+    <icon src="http://dtil.tmsimg.com/assets/p27097493_b_h8_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S3 E6</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228060000 +0000" stop="20261228070000 +0000">
+    <title lang="en">Pokerstars Big Game on Tour</title>
+    <sub-title lang="en">Episode 7</sub-title>
+    <desc lang="en">Tony Hinchcliffe and Doug Polk's rivalry heats up in Vegas poker, with others joining the fray.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Poker</category>
+    <icon src="http://dtil.tmsimg.com/assets/p27097493_b_h8_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S3 E7</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228070000 +0000" stop="20261228080000 +0000">
+    <title lang="en">Pokerstars Big Game on Tour</title>
+    <sub-title lang="en">Episode 8</sub-title>
+    <desc lang="en">The Loose Cannon has tripled his stack, facing top pros and comedian Tony Hinchcliffe in 100 hands of high stakes Hold'em.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Poker</category>
+    <icon src="http://dtil.tmsimg.com/assets/p27097493_b_h8_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S3 E8</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228080000 +0000" stop="20261228090000 +0000">
+    <title lang="en">Pokerstars Big Game on Tour</title>
+    <sub-title lang="en">Episode 9</sub-title>
+    <desc lang="en">Tony Hinchcliffe gets starstruck by Antonio Esfandiari, as The Magician finds himself in a head-to-head battle against Doug Polk for table dominance; the pressure is on Loose Cannon Scott to lock down his profit, and on Etay to get out of the hole.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Poker</category>
+    <icon src="http://dtil.tmsimg.com/assets/p27097493_b_h8_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S3 E9</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228090000 +0000" stop="20261228100000 +0000">
+    <title lang="en">Pokerstars Big Game on Tour</title>
+    <sub-title lang="en">Episode 10</sub-title>
+    <desc lang="en">It's the final session of this high-stakes cash game in Las Vegas; will Loose Cannon Scott Gaughan be returning to Canada with a six-figure profit? Can Doug Polk and Esther Taylor get out of the red? Is comedian Tony Hinchcliffe going to make quads again?</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Poker</category>
+    <icon src="http://dtil.tmsimg.com/assets/p27097493_b_h8_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S3 E10</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228100000 +0000" stop="20261228103000 +0000">
+    <title lang="en">Major League Table Tennis</title>
+    <desc lang="en">Coverage of the American professional table tennis league.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Table tennis</category>
+    <icon src="http://dtil.tmsimg.com/assets/p25256475_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228103000 +0000" stop="20261228110000 +0000">
+    <title lang="en">Major League Table Tennis</title>
+    <desc lang="en">Coverage of the American professional table tennis league.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Table tennis</category>
+    <icon src="http://dtil.tmsimg.com/assets/p25256475_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228110000 +0000" stop="20261228140000 +0000">
+    <title lang="en">Bassmaster Elite Series</title>
+    <desc lang="en">Coverage of professional bass fishing tournaments.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Fishing</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003NZHW5.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228140000 +0000" stop="20261228170000 +0000">
+    <title lang="en">Bassmaster Elite Series</title>
+    <desc lang="en">Coverage of professional bass fishing tournaments.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Fishing</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003NZJN3.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228170000 +0000" stop="20261228180000 +0000">
+    <title lang="en">United Football League</title>
+    <desc lang="en">The DC Defenders welcome the Louisville Kings for a regular-season UFL showdown. First-place DC (5-1) and quarterback Jordan Ta'amu look to extend a five-game winning streak against Chandler Rogers and a struggling Louisville (2-4).</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG0033S64Q.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228180000 +0000" stop="20261228210000 +0000">
+    <title lang="en">United Football League</title>
+    <desc lang="en">The St. Louis Battlehawks host the Louisville Kings for the United Football League semifinals at The Dome at America's Center. St. Louis ranks second in the UFL. The winner of this playoff clash advances directly to the 2026 UFL Championship Game.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Playoff sports</category>
+    <category lang="en">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG0034X19Y.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228210000 +0000" stop="20261228220000 +0000">
+    <title lang="en">Golf Internet Invitational 2026</title>
+    <desc lang="en">The Internet Invitational field in 2026 has expanded to 64 players, again featuring content creators, predominantly YouTube golfers but also former professional athletes. From Big Cedar Lodge in Ridgedale, Mo.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Classic Sport Event</category>
+    <category lang="en">Golf</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34375251_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228220000 +0000" stop="20261228230000 +0000">
+    <title lang="en">Golf Internet Invitational 2026</title>
+    <desc lang="en">The Internet Invitational field in 2026 has expanded to 64 players, again featuring content creators, predominantly YouTube golfers but also former professional athletes. From Big Cedar Lodge in Ridgedale, Mo.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Classic Sport Event</category>
+    <category lang="en">Golf</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34375251_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261228230000 +0000" stop="20261229000000 +0000">
+    <title lang="en">Wild World of Western Sports</title>
+    <sub-title lang="en">First Nations Rodeo &amp; Relay Races</sub-title>
+    <desc lang="en">The first stop on the worldwide western journey is the First Nations Rodeo and Relay Races from the world-famous Calgary Stampede grounds in Alberta, Canada.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Rodeo</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33462599_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229000000 +0000" stop="20261229010000 +0000">
+    <title lang="en">Wild World of Western Sports</title>
+    <sub-title lang="en">World Team Reining Continental Championships</sub-title>
+    <desc lang="en">Wild World of Western Sports heads to Paris, France for the World Reining Horse Continental Championships of Europe.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Rodeo</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33462599_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229010000 +0000" stop="20261229020000 +0000">
+    <title lang="en">Wild World of Western Sports</title>
+    <sub-title lang="en">Cloverdale Rodeo and Country Fair</sub-title>
+    <desc lang="en">Wild World's 3rd stop takes the audience back to the north to the spectacular Canadian province of British Columbia for the Cloverdale Rodeo and Country Fair.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Rodeo</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33462599_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229020000 +0000" stop="20261229030000 +0000">
+    <title lang="en">Wild World of Western Sports</title>
+    <sub-title lang="en">United States National Chuckwagon Races and Bull Riding</sub-title>
+    <desc lang="en">40 years and running the National Chuckwagon Races is a sporting event that moves at its own pace; in a world where everything is designed to be flashy and fast - these races remind us that ole sturdy and reliable wagons can still go pretty fast too.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Rodeo</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33462599_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229030000 +0000" stop="20261229040000 +0000">
+    <title lang="en">Wild World of Western Sports</title>
+    <sub-title lang="en">The Breakwave</sub-title>
+    <desc lang="en">Wild World heads as far west in the continental United States as possible with a one-of-a-kind rodeo right on the beautiful coastline of California; the Pacific Ocean is the ultimate western backdrop for breakaway roping and saddle bronc riding.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Rodeo</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33462599_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229040000 +0000" stop="20261229050000 +0000">
+    <title lang="en">Wild World of Western Sports</title>
+    <sub-title lang="en">Mexican Federation Rodeo Finals</sub-title>
+    <desc lang="en">We head south of the border to Chihuahua, Mexico, for the Finals of Mexican Rodeo.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Rodeo</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33462599_b_h8_ab.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229050000 +0000" stop="20261229053000 +0000">
+    <title lang="en">Stihl Timbersports</title>
+    <desc lang="en">From Virginia Beach, Va - The Top Male Athletes in Canada &amp; U.S. compete in a test of strength and speed to see who will come out on top.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Anthology</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8367265_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229053000 +0000" stop="20261229060000 +0000">
+    <title lang="en">Stihl Timbersports</title>
+    <sub-title lang="en">Women's World Championship</sub-title>
+    <desc lang="en">From Budapest, Hungary - The best in the world compete across 4 disciplines to see which athlete and country will be crowned champion.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8367265_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229060000 +0000" stop="20261229063000 +0000">
+    <title lang="en">Stihl Timbersports</title>
+    <sub-title lang="en">World Trophy</sub-title>
+    <desc lang="en">From Budapest, Hungary - The world is the stage for athletes to compete head-to-head - who will rise to the top in the Ultimate Test in Lumberjack Competition.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8367265_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229063000 +0000" stop="20261229070000 +0000">
+    <title lang="en">Stihl Timbersports</title>
+    <desc lang="en">From Virginia Beach, Va and Milwaukee, Wis - the first Showdown on U.S. soil to see which athlete climbs to the top of the podium in a test of power and speed.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Anthology</category>
+    <icon src="http://dtil.tmsimg.com/assets/p8367265_b_h10_ah.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229070000 +0000" stop="20261229073000 +0000">
+    <title lang="en">The Joel Klatt Show: A College Football Podcast</title>
+    <sub-title lang="en">College Football Playoff Quarterfinals Preview</sub-title>
+    <desc lang="en">Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.</desc>
+    <credits>
+      <actor>Joel Klatt</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Sports talk</category>
+    <category lang="en">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26575653_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E139</episode-num>
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="FS2.HD.us2" start="20261229073000 +0000" stop="20261229080000 +0000">
+    <title lang="en">The Gronk &amp; Jules Show</title>
+    <sub-title lang="en">NFL Week 16 Reaction</sub-title>
+    <desc lang="en">Rome Odunze discusses his recent success, the team's chemistry and life in Chicago before the hosts break down the upcoming Thursday Night Football matchup.</desc>
+    <credits>
+      <actor>Rob Gronkowski</actor>
+      <actor>Julian Edelman</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34014267_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E31</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>18+</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+  </programme>
+  <programme channel="FS2.HD.us2" start="20261229080000 +0000" stop="20261229090000 +0000">
+    <title lang="en">NHRA Sportsman Series</title>
+    <sub-title lang="en">Jegs All Stars</sub-title>
+    <desc lang="en">Nine Lucas Oil Series classes compete for the drive to the championship at over 60 events nationally to culminate in a world championship in Pomona, Calif.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11680006_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E12</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229090000 +0000" stop="20261229100000 +0000">
+    <title lang="en">NHRA Sportsman Series</title>
+    <sub-title lang="en">Las Vegas</sub-title>
+    <desc lang="en">Nine Lucas Oil Series classes compete for the drive to the championship at over 60 events nationally to culminate in a world championship in Pomona, Calif.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11680006_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E13</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229100000 +0000" stop="20261229110000 +0000">
+    <title lang="en">NHRA Sportsman Series</title>
+    <sub-title lang="en">Top 10 Moments of Lucas Oil Series</sub-title>
+    <desc lang="en">Join NHRA as we celebrate the champions of the 2026 Lucas Oil Drag Racing Series and look back at the defining moments that led to championship glory.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11680006_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E15</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229110000 +0000" stop="20261229120000 +0000">
+    <title lang="en">NHRA Sportsman Series</title>
+    <sub-title lang="en">Pomona</sub-title>
+    <desc lang="en">Nine Lucas Oil Series classes compete for the drive to the championship at over 60 events nationally to culminate in a world championship in Pomona, Calif.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Auto racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11680006_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E14</episode-num>
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229120000 +0000" stop="20261229150000 +0000">
+    <title lang="en">NHRA Drag Racing</title>
+    <desc lang="en">In-N-Out Burger Pomona Dragstrip.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Drag racing</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003RT89P.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229150000 +0000" stop="20261229153000 +0000">
+    <title lang="en">The Joel Klatt Show: A College Football Podcast</title>
+    <sub-title lang="en">College Football Playoff Quarterfinals Preview</sub-title>
+    <desc lang="en">Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.</desc>
+    <credits>
+      <actor>Joel Klatt</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Sports talk</category>
+    <category lang="en">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26575653_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E139</episode-num>
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme channel="FS2.HD.us2" start="20261229153000 +0000" stop="20261229160000 +0000">
+    <title lang="en">The Gronk &amp; Jules Show</title>
+    <sub-title lang="en">NFL Week 16 Reaction</sub-title>
+    <desc lang="en">Rome Odunze discusses his recent success, the team's chemistry and life in Chicago before the hosts break down the upcoming Thursday Night Football matchup.</desc>
+    <credits>
+      <actor>Rob Gronkowski</actor>
+      <actor>Julian Edelman</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34014267_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E31</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>18+</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+  </programme>
+  <programme channel="FS2.HD.us2" start="20261229160000 +0000" stop="20261229180000 +0000">
+    <title lang="en">Summer of '94</title>
+    <desc lang="en">Chronicling the rise of the U.S. Men's National Soccer Team's ahead of the 1994 FIFA World Cup.</desc>
+    <date>2026</date>
+    <category lang="en">Special</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Event</category>
+    <icon src="http://dtil.tmsimg.com/assets/p32688323_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229180000 +0000" stop="20261229200000 +0000">
+    <title lang="en">CONCACAF Nations League Soccer</title>
+    <desc lang="en">League A, Quarterfinal, 1st Leg.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003RJMM4.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229200000 +0000" stop="20261229220000 +0000">
+    <title lang="en">UEFA Nations League Soccer</title>
+    <desc lang="en">League A, Group 3.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003J9C5Y.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261229220000 +0000" stop="20261230000000 +0000">
+    <title lang="en">UEFA Nations League Soccer</title>
+    <desc lang="en">League A, Group 1.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003JCYKZ.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261230000000 +0000" stop="20261230020000 +0000">
+    <title lang="en">UEFA Nations League Soccer</title>
+    <desc lang="en">League A, Group 1.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003JF28J.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
+  <programme channel="FS2.HD.us2" start="20261230020000 +0000" stop="20261230040000 +0000">
+    <title lang="en">UEFA Nations League Soccer</title>
+    <desc lang="en">League A, Group 4.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003JDEHB.jpg?w=960&amp;h=540" />
+    <previously-shown />  <rating system="Medierådet">
+      <value>A</value>
+    </rating>
+  </programme>
+  <programme channel="FS2.HD.us2" start="20261230040000 +0000" stop="20261230050000 +0000">
+    <title lang="nl">UEFA Nations League Magazine</title>
+    <sub-title lang="nl">League Phase Review</sub-title>
+    <desc lang="en">The official magazine show highlighting matches, star players, team previews and exclusive interviews surrounding the UEFA Nations League.</desc>
+    <date>2026</date>
+    <category lang="nl">Series</category>
+    <category lang="nl">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34039377_b_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />  <rating system="Kijkwijzer">
+      <value>AL</value>
+    </rating>
+  </programme>
+  <programme channel="FS2.HD.us2" start="20261230050000 +0000" stop="20261230060000 +0000">
+    <title lang="en">Golf Internet Invitational 2026</title>
+    <desc lang="en">The Internet Invitational field in 2026 has expanded to 64 players, again featuring content creators, predominantly YouTube golfers but also former professional athletes. From Big Cedar Lodge in Ridgedale, Mo.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Classic Sport Event</category>
+    <category lang="en">Golf</category>
+    <icon src="http://dtil.tmsimg.com/assets/p34375251_b_h8_ac.jpg?w=960&amp;h=540" />
+    <previously-shown /></programme>
   <programme channel="Positiv.TV.us2" start="20261226050000 +0000" stop="20261226070000 +0000">
     <title lang="en">Standing Against the World</title>
     <desc lang="en">The exploding popularity of Darwinian Evolution has now convinced the majority of young adults to reject the Bible as the Word of God. Kevin Sorbo journeys with John Lennox to explore what we can do to save the ones we love.</desc>
@@ -78849,132 +77999,6 @@
       <value>L</value>
     </rating>
   </programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261226030000 +0000" stop="20261226110000 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261226110000 +0000" stop="20261226190000 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261226190000 +0000" stop="20261227030000 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261227030000 +0000" stop="20261227130000 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261227130000 +0000" stop="20261227174500 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261227174500 +0000" stop="20261227180000 +0000">
-    <title lang="en">Live: NFL RedZone Countdown</title>
-    <desc lang="en">A countdown clock displays the time until the start of the game coverage.</desc>
-    <date>2017</date>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p14533409_b_h8_ac.jpg?w=960&amp;h=540" />
-    <premiere lang="en" />
-  </programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261227180000 +0000" stop="20261228003000 +0000">
-    <title lang="en">Live: NFL RedZone</title>
-    <sub-title lang="en">Week 16</sub-title>
-    <desc lang="en">Join Scott Hanson for live coverage of all the best NFL action from across the country and every touchdown from every game.</desc>
-    <credits>
-      <actor>Scott Hanson</actor>
-    </credits>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p7830290_b_h8_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">E17</episode-num>
-    <premiere lang="en" />
-  </programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261228003000 +0000" stop="20261228050000 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261228050000 +0000" stop="20261228130000 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261228130000 +0000" stop="20261228210000 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261228210000 +0000" stop="20261229050000 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261229050000 +0000" stop="20261229130000 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261229130000 +0000" stop="20261229210000 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261229210000 +0000" stop="20261230050000 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
-  <programme channel="NFL.RedZone.HD.us2" start="20261230050000 +0000" stop="20261230130000 +0000">
-    <title lang="en">Every Sunday Afternoon</title>
-    <desc lang="en">Follow every NFL football game as teams enter the RedZone.</desc>
-    <date>2023</date>
-    <category lang="en">Special</category>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p25599658_b_h8_ac.jpg?w=960&amp;h=540" />
-    <previously-shown /></programme>
   <programme channel="FS1.HD.us2" start="20261226060000 +0000" stop="20261226063000 +0000">
     <title lang="en">NHRA in 30</title>
     <sub-title lang="en">They Walked Away 7</sub-title>
