@@ -1,2 +1,9 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/keramatai/vivatvsports/refs/heads/default/scripts/epg.xml"
-
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c853/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODUzOjE3OTg0MTkxMjE4ODk6Y2RubGl2ZXR2LnR2OmQwNWU4NGUxYmUxYmZhMTQuYjc0ODFiZjMxYzYxNDM5MWIyZTIyY2YxYzYzMjNhMTZmMmE1ZDI2YTM2NDE1MDdkZmIwN2RjYTlmNzcxNTNkNw
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Widad Témara vs Ittihad Tanger (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Widad Témara vs Ittihad Tanger (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Tamazight%20TV&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b02d4a99e07363e7ca/playlist.m3u8?token=NmFkZDQwYjAyZDRhOTllMDczNjNlN2NhOjE3OTg0MTkxMjE3NzE6Y2RubGl2ZXR2LnR2OjcwMTI1N2YwMjMyZjhkODguZWNiM2E3MTJiNjFhZjdjMWEyODk2ZDM0NTgxMzU5MmIxNDM3YTkxMTQ4N2FkYWMxMTQ4OTg1ODBkMjdhMTA0OA
