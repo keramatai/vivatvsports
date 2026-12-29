@@ -1,5 +1,13 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/keramatai/vivatvsports/refs/heads/default/scripts/epg.xml"
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Leeds United 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Leeds United 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%203%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-chno="1" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] Australia vs New Zealand (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] Australia vs New Zealand (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=FloCricket%2028%20%7C%202026%20New%20Zealand%20vs%20Australia%20-%20Cricket%E2%93%A7%20%7C%20Tue%20Dec%2029%202026%206%3A30PM%20ET&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641356/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMzU2OjE3OTg1NDkxODQxMDI6Y2RubGl2ZXR2LnR2OjM4Nzc0NTRhNzFjMjAyZGUuMzAwN2I5YTExZjlhN2Q5YjA1NDIzYzdiMDU5NmFlN2FkYmY3ZWJjNDdjYjEyNDQ1NzUxNjMwNWU3YmVhNjdhZg
+https://cdnlivetv.tv/secure/api/v1/6b28b2532d4a99e073a10f08/playlist.m3u8?token=NmIyOGIyNTMyZDRhOTllMDczYTEwZjA4OjE3OTg1NzgxMjQxMzg6Y2RubGl2ZXR2LnR2Ojg3MzlhMTVkN2ZhNzI5N2EuNDU2Y2E5YThmNTI1ZjJhN2Y5ZjI3ZTA4N2NkMmNjOGY1OThkYWRlYmU3M2JkNzFhYTNhOWRiMWI5MDAzZDRhMw
+#EXTINF:-1 tvg-chno="2" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] South Africa W vs India W (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] South Africa W vs India W (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf58/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU4OjE3OTg1NzgxMjM3NDk6Y2RubGl2ZXR2LnR2OjJhOGEyYmU1ZWI3MTQxMTAuZjM1ZWMzMWMyOTg0MzQwZjRkMTA5NTY0NGUwZDRmNDlhMjc2MzI1YzUzNzUwYTkxMWI0YjQ4MjNjMDcyMzU1Ng
+#EXTINF:-1 tvg-chno="3" tvg-id="Darts.Dummy.us" tvg-name="[Darts]  (CDNLIVE)" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png" group-title="▷ Sukan 2",[Darts]  (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Arena%20HD%20UK&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c869/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY5OjE3OTg1NzgxMjQzMTI6Y2RubGl2ZXR2LnR2OmRjZjlkOGMzZTEzZTk1ZDAuZDczM2E3NmEwNTllNGUxMzNhMGUzYzY0M2NlNDk1ZjczZjVhYzI5YjYwMzJmOGYxMjhlYTE2MmNhMTIzNjg0Nw
