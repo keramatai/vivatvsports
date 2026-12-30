@@ -1,9 +1,5 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/keramatai/vivatvsports/refs/heads/default/scripts/epg.xml"
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%204%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Dundee United 󠁧󠁢󠁳󠁣󠁴󠁿 vs Celtic 󠁧󠁢󠁳󠁣󠁴󠁿 (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Dundee United 󠁧󠁢󠁳󠁣󠁴󠁿 vs Celtic 󠁧󠁢󠁳󠁣󠁴󠁿 (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%201%20Ireland%20FHD%20UK&code=&user=cdnlivetv&plan=free
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e0736412cb/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMmNiOjE3OTg2NDI5NDU4NDA6Y2RubGl2ZXR2LnR2OjM4Njc3NGU5Y2MwYzI0Y2UuZjBmZWI5NDY0ODQ0MGVlZWUyNmIwNjBiNzE2YWNmMTQwZGE1ZTA0ZjczNjVjYmMwMDg5OTE4MGY3YzM1NGI0Yw
-#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Hapoel Ramat Gan vs Hapoel Tel Avi (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Hapoel Ramat Gan vs Hapoel Tel Avi (CDNLIVE)
-#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%204%20HD%20IL&code=il&user=cdnlivetv&plan=free
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40b32d4a99e073641357/playlist.m3u8?token=NmFkZDQwYjMyZDRhOTllMDczNjQxMzU3OjE3OTg2NDI5NDU2NTg6Y2RubGl2ZXR2LnR2OjU5MTM1M2U0NjRmMzVjNmIuMzczYjQ0ZmYzNzdkOWNiNDVjNDAzOGZmOGNkN2M5ZDYwZGE2Yzk1NjkyMTRiYjhlMzA3NmZhZGJhMmJlNGJhMQ
+https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363ca48/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjYTQ4OjE3OTg2NzAyNTY5MjY6Y2RubGl2ZXR2LnR2OjkyN2Y5ZTc0MmRlMzQzMjguMzdhYTg3MzA1YTYxMGNhMjllOTM4YjhmYTkzMjE1NzVjODE2Y2MxMWIxMWFlMThlMDg4NmJiNTI5M2FiYTQxNQ
