@@ -292,7 +292,7 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u
 https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
 
 #EXTINF:-1 tvg-chno="162" tvg-id="Canal.Univisión.(Latinoamérica).sv" tvg-name="Univisión" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/univision-us.png" group-title="▷ Sukan 2",Univisión
-http://201.216.147.90:8729/play/a0pa
+http://66.231.76.17:5000/play/a08u
 
 
 #EXTINF:-1 tvg-chno="164" tvg-id="Vatican.Dummy.us" tvg-name="Vatican Media Channel" tvg-logo="https://files.catbox.moe/usjj0m.png" group-title="▷ Sukan 2",Vatican Media Channel
@@ -309,3 +309,15 @@ https://amg01269-amg01269c1-distrotv-us-5379.playouts.now.amagi.tv/playlist/amg0
 https://world.lls.pbs.org/index.m3u8
 
 
+#EXTINF:-1 tvg-chno="171" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] Adelaide Strikers vs Melbourne Star (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] Adelaide Strikers vs Melbourne Star (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf58/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU4OjE3OTg3MTQ3OTU0MjA6Y2RubGl2ZXR2LnR2OjgzZjhjNWVlMjQ0OTk1OGMuZTBkNzRmM2UzYTBkM2Q2YWMwMDgwMjQxNGE2NTRmZTkyOGJhMDMxZjc2ZTRjM2ZmMzE3MzIzN2E4OTdlMWRiNg
+#EXTINF:-1 tvg-chno="172" tvg-id="Cricket.Dummy.us" tvg-name="[Cricket] Melbourne Renegades vs Sydney Sixer (CDNLIVE)" tvg-logo="https://files.catbox.moe/rwd8mv.png" group-title="▷ Sukan 2",[Cricket] Melbourne Renegades vs Sydney Sixer (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD&code=&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf58/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjU4OjE3OTg3MTQ3OTUyNzM6Y2RubGl2ZXR2LnR2OjA5YWI4YTU4MzJiMGZmNTkuZmNmNzI2Nzg3ZWQ5YjlkNTEzM2E5NjQ4YzE0OGM3OTgwNjQ4NmEzYmQxZDFmN2U4NzAxM2NhMzk4ODEwNjMxZA
+#EXTINF:-1 tvg-chno="173" tvg-id="Soccer.Dummy.us" tvg-name="[Football] Al Ittihad vs Al Taawon (CDNLIVE)" tvg-logo="https://files.catbox.moe/r05ma0.png" group-title="▷ Sukan 2",[Football] Al Ittihad vs Al Taawon (CDNLIVE)
+#EXTVLCOPT:http-referrer=https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Vamos%20FHD%20ES&code=es&user=cdnlivetv&plan=free
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363f1bd/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNmMWJkOjE3OTg3MTQ3OTUxMjc6Y2RubGl2ZXR2LnR2OmIzY2ViOTE4ZmYzMmI2Y2MuODVmYWYyMWViOTBiOWNkY2Q0YTllZTRmMjE2ZmE0ZTE1YTUxYWFmZDZmYzMwYzM5NDQ4MjJlYjIyZWQwMDQwNA
